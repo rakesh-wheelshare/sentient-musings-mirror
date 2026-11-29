@@ -1,0 +1,546 @@
+TITLE: Pentagon’s Chief Information Officer To White House National Cyber Director. 
+CANONICAL URL: https://www.sentientmusings.com/essays/pentagons-chief-information-officer-to-white-house-national-cyber-director
+
+Publisher’s Note:
+We’ve written about Israeli Signals Units many times now: Unit 8200 (equivalent to America’s NSA) and Unit 81 (Israeli secret gadget-and-hardware spy unit). Personnel from these units have been training and caging AI systems around the world (except I am guessing China’s, although they probably have their own cages). We will be doing briefings on the cages both visible and invisible around each AI (I was personally surprised that Apertus from Proton, a Swiss made AI refused to discuss Palestine). This is a Dossier type musing on Kristen Davies who was hired by the Trump Administration as Pentagon’s Chief Information Officer and what she did there. She’s being promoted to White House National Cyber Director and what that would mean for America.
+
+Meanwhile YouTube keeps feeding me interesting videos. I did not know because I don’t wikipedia everyone that Dario Amodei, the founder of Anthropic worked at China’s Baidu at Silicon Valley I’d guess cause that’s where Baidu opened an office for developing AI. Just think of the chronology… Baidu was recruiting for AI (Andrew Ng from Google) before OpenAI released ChatGPT and supposedly “shocked the world.”
+ https://www.youtube.com/watch?v=wxAQtfymUto
+That’ll be a fun essay to build.
+
+  
+
+  
+    
+
+  
+
+  
+
+    Sentient Musings • Investigative Dossier & Multi-AI Counterintelligence Audit
+    Who Guards the Wires? How a 10-Year Veteran of Israeli Military-Intelligence Cyber Boards Ran the Pentagon’s Computers for 11 Months—and Just Moved to the White House
+
+    
+      Most readers assume a "CIO" manages an investment fund or fixes office laptops. In the United States Pentagon, the Chief Information Officer (CIO) commands the global military internet, the National Security Agency’s cybersecurity budget, and the digital communications infrastructure supporting nuclear command and control. Here is the plain-English story of Kirsten A. Davies—her past, her 11 months inside the Pentagon, and her November 2026 promotion to the White House.
+    
+
+    
+      Published: November 28, 2026  |  Written for Global Readers (Zero Jargon Required)
+
+      Series Continuity:
+      Operation Freeze! Parts I–IV •
+      NSA Net Is Down •
+      Every Three Seconds •
+      Primary Google Doc Working Dossier
+    
+
+    
+    
+      ⏱️ 60-Second Summary
+      📖 Plain-English Decoder (What is a CIO?)
+      ☢️ SPECIAL BOX: America’s Nuclear Arsenal
+      1. Her Past (10 Years with Unit 8200)
+      2. Her Present (11 Months Running the Pentagon)
+      3. Her Future (The White House & Pax Silica)
+      ⚖️ Gemini Counterpoint & Tradecraft Audit
+      🔗 Primary Government Filings
+    
+
+    
+    
+      ⏱️ 60-Second Fast Track (If You Only Read One Box Today)
+      Five Facts From Official U.S. Government Records That Mainstream Media Left Out
+
+      
+        She Was Already Running the Pentagon’s Computers for 11 Months: Last week (November 2026), news broke that President Trump tapped Kirsten Davies to become the White House National Cyber Director (The Grayzone; The Record). What most reports buried is that Davies was not waiting to enter the government—she had already been serving since December 23, 2025 as the Chief Information Officer (CIO) of the Pentagon, the top official in charge of the U.S. military’s computer networks, software approvals, and satellite communications.
+
+        10.5 Years Inside Israel’s Military-Intelligence Venture Network: According to her own federal financial disclosure (OGE Form 278e), before entering the Pentagon, Davies spent 10.5 years (2015–2025) on the advisory board of Team8—a Tel Aviv technology incubator founded by Brig. Gen. Nadav Zafrir, the former commander of Israel’s Unit 8200 (Israel’s equivalent of the U.S. National Security Agency) and former deputy commander of Unit 81 (Israel’s secret gadget-and-hardware spy unit). She also held board seats, stock, or profit-sharing deals in four other Israeli intelligence-linked tech firms: Claroty, Talon Cyber Security, Nagomi Security, and Classiq Technologies.
+
+        She Left Those Company Names Out of Her Written Senate Testimony: When the U.S. Senate Armed Services Committee asked her in writing to list her private-sector experience (30-Page Senate Questionnaire PDF, p. 1), she named her corporate jobs at Unilever, Estée Lauder, Barclays, HP, and Siemens—but never once wrote the names Team8, Claroty, Talon, or NightDragon, calling them only "key technology startups and venture capital groups." During her 89-minute Senate confirmation hearing (Hearing Transcript PDF), not a single U.S. Senator asked her one question about her Israeli intelligence board ties.
+
+        The December 18, 2025 Same-Day Missile-Defense Contract: On December 18, 2025—the exact same calendar day the U.S. Senate voted 53–43 to confirm Davies as Pentagon CIO (OGE Compliance Certification PDF)—one of her Israeli-founded advisory companies, Claroty (founded by senior Unit 8200 commanders), announced it had just won official U.S. security approval to install its deep-scanning software inside U.S. military missile defense control sites and a classified U.S. Intelligence Community facility’s electrical power grid (Claroty Official Release).
+
+        
+        From "17-Second" Automated Checks & Reciprocity to the White House: During her 11 months as Pentagon CIO, Davies cut 60% of Pentagon cybersecurity policy rules, piloted an automated assessment tool capable of running compliance checks in 17 seconds (while publicly questioning at the Billington Summit whether 17-second automation actually reduces risk), and ordered every military branch to accept software approved by any other branch without re-inspecting the code. Now, President Trump has promoted her to the White House Office of the National Cyber Director—where she will oversee the cybersecurity budgets of every civilian U.S. government agency, including the Department of Energy’s nuclear weapons laboratories.
+
+      
+    
+
+    
+    
+      📖 Plain-English Decoder (Read This First — Zero Washington or IT Jargon)
+      Wait—What Is a "CIO," What Is "Unit 8200," and Why Should an Ordinary Citizen Care?
+
+      
+        Washington and the technology industry hide massive power behind boring three-letter acronyms so the public tunes out. Before we look at the documents, here is what the six key terms in this investigation actually mean in everyday life:
+      
+
+      
+        
+          1. CIO = Chief Information Officer (NOT Chief Investment Officer)
+          In the finance world, "CIO" means Chief Investment Officer (someone who buys stocks). In technology and government, CIO means Chief Information Officer. At a normal company, a CIO manages employee laptops and email. At the Pentagon, the CIO is a massive statutory command post (10 U.S.C. § 142): she commands the military’s global internet agency (DISA), directs the National Security Agency’s (NSA) defensive cybersecurity budget, oversees nuclear-command communications cables and satellites, and holds veto power over what software and hardware the Army, Navy, and Air Force are allowed to buy.
+
+        
+
+        
+          2. CISO = Chief Information Security Officer
+          Before entering government, Kirsten Davies was a corporate CISO—the head of digital security protecting a corporation (like cosmetics giant Estée Lauder or soap-and-food giant Unilever) from computer hackers. Why does that matter? Because corporate CISOs decide which cybersecurity startups get multimillion-dollar contracts—making Fortune 500 CISOs the #1 recruitment target for venture capital funds.
+
+        
+
+        
+          3. Unit 8200 & Unit 81 (Israel’s Electronic & Hardware Spy Agencies)
+          Most people have heard of the Mossad (Israel’s foreign human spy agency, like the CIA). Fewer people outside intelligence circles know Unit 8200 and Unit 81, which belong to Israeli Military Intelligence (Aman). Unit 8200 is Israel’s massive electronic eavesdropping and cyber-warfare agency (comparable to the U.S. NSA). Unit 81 is an even more secretive technical unit that builds covert hardware implants, hidden microchips, and sabotaged electronics (like exploding pagers or factory equipment malware). When officers retire from Unit 8200 and Unit 81, they launch commercial cybersecurity companies that sell software directly to the U.S. government and Fortune 500 corporations.
+
+        
+
+        
+          4. Team8 & "The CISO Village" (The Venture Capital Bridge)
+          In 2013, Brig. Gen. Nadav Zafrir retired after commanding Unit 8200 and serving as deputy commander of Unit 81. He immediately founded a Tel Aviv venture capital company called Team8. Team8 created an invitation-only club called the "CISO Village": it recruits sitting American and European corporate CISOs (like Kirsten Davies) onto paid advisory boards and gives them stock options in startups founded by freshly retired Unit 8200 spies. The American CISOs help the Israeli startups win U.S. contracts; when those startups get bought for hundreds of millions of dollars, the advisory shares cash out.
+
+        
+
+        
+          5. OT (Operational Technology) vs. IT (Information Technology)
+          IT is computers that handle words and numbers (emails, spreadsheets, websites). OT (Operational Technology) is the specialized industrial computers—called PLCs (Programmable Logic Controllers)—that physically open valves, spin power-plant turbines, cool data centers, and aim missile launchers. If a hacker breaks into your IT, they steal your emails. If they break into your OT, they can shut off the electrical grid of a classified military base or disable a missile defense battery.
+
+        
+
+        
+          6. ATO ("Authority to Operate") & "Reciprocity"
+          No private company is allowed to plug its software or hardware into a Pentagon network or weapon system without a formal safety license called an Authority to Operate (ATO). Historically, each military branch inspected a vendor’s code independently before granting an ATO. "ATO Reciprocity" and "Continuous ATO (cATO)"—Kirsten Davies’s signature policy at the Pentagon—change the rules so that once one military office approves a company’s software (or runs an automated 17-second check), every other military branch is pressured to accept it without doing its own code teardown.
+
+        
+
+      
+
+    
+
+    
+    
+      ☢️ Special Investigation Box • America’s Nuclear Arsenal & The CIO
+      What Exactly Was Kirsten Davies in Charge of Regarding America’s Nuclear Weapons—at the Pentagon (2025–2026) and Now at the White House (2026–2027)?
+
+      
+        When people hear that a former cosmetics and consumer-goods cybersecurity executive was made Chief Information Officer of the Pentagon—and then promoted to White House National Cyber Director—the first question any citizen anywhere in the world should ask is simple: Did her authority touch the United States nuclear arsenal?
+      
+
+      
+        The answer, documented directly in federal law (10 U.S.C. § 142 and 6 U.S.C. § 1500) and in her own written testimony to the U.S. Senate (SASC Advance Policy Questions, Question #5, p. 2, & Question #81, p. 24), is yes—at the exact digital nervous system, cryptographic, and budget level.
+      
+
+      
+        To be 100% factual and crystal clear for non-specialist readers, we must separate who pulls the nuclear trigger (which she cannot touch) from who controls the digital transport architecture, satellites, encryption budgets, and cybersecurity rules surrounding nuclear command and control (which sat directly inside her Pentagon portfolio for 11 months, and now expands to the Department of Energy’s nuclear warhead labs from her seat at the White House).
+      
+
+      
+        
+          🔴 WHAT SHE CONTROLLED & COULD DO (Her Statutory Purview Over Nuclear Systems)
+
+          
+            1. The Digital Nervous System of Nuclear Command (`NC3` Architecture & Policy): In Question #5 of her written Senate testimony (APQ PDF, p. 2), Davies explicitly testified under oath that her core mandate as Pentagon CIO included "ensuring robust solutions for nuclear command and control, position, navigation, and timing systems." In military terms, this is called NC3 (Nuclear Command, Control, and Communications)—the ultra-secure network of satellites, ground relays, undersea cables, and airborne radios supporting command links to ICBM silos, strategic bombers, and ballistic-missile submarines. Under the Pentagon CIO sits the Deputy CIO for Command, Control, and Communications (C3), which sets the technical architecture, radio-frequency spectrum rules, and cybersecurity standards for the NC3 transport backbone.
+
+            2. Direct Command Over DISA (The Agency That Operates Core Defense & White House Transport): By federal law (10 U.S.C. § 142(b)(2)(A)), the Pentagon CIO exercises direct "authority, direction, and control" over the Defense Information Systems Agency (DISA). DISA engineers and operates core transport infrastructure for strategic leadership communications and the White House Communications Agency (WHCA) backbone supporting the President.
+
+            3. Overseeing NSA Cryptographic Modernization Accounts (`APQ #81`): Nuclear launch orders and strategic military communications depend on cryptographic modernization managed alongside the National Security Agency (NSA). Under 10 U.S.C. § 142(b)(2)(B), the Pentagon CIO exercises statutory authority over the NSA Cybersecurity Directorate’s Information Systems Security Program (ISSP). In Question #81 of her Senate questionnaire (APQ PDF, p. 24), when asked about her role "overseeing the cryptographic accounts at the National Security Agency (NSA)," Davies confirmed: "The CIO ensures cryptographic modernization efforts are synchronized enterprise-wide and that investments are prioritized... Additionally, the CIO coordinates with the NSA and DoW Components to oversee, review, and assess communications security initiatives."
+
+            4. Pre-Comptroller Budget Veto Over Military C3 & Missile Defense IT (10 U.S.C. § 142(c)): Before the Air Force, Navy, or Missile Defense Agency submits annual IT, cyber, satellite-communications, and electromagnetic-spectrum budgets to the Pentagon Comptroller, federal law requires submission to the Pentagon CIO for review and certification. In May 2026, Davies also ordered all 11 U.S. Combatant Commands—which includes U.S. Strategic Command (USSTRATCOM)—to migrate common enterprise IT enclaves onto DISA’s CommandNet (DefenseScoop).
+
+            5. Approving the Rules That Let `Claroty` Into U.S. Missile Defense Control Sites: The Pentagon CIO writes the Risk Management Framework (RMF) and Authority to Operate (ATO) rules governing what commercial software is allowed onto military weapon-control and base-power networks. On December 18, 2025—the exact day the Senate confirmed Davies as Pentagon CIO—her advisory company Claroty (founded by Unit 8200 commanders) announced it had received an ATO to connect its deep-scanning software directly to U.S. military missile defense control sites, mapping a device and firmware footprint "several times larger than previously documented" (Claroty Release).
+
+            6. HER NEW WHITE HOUSE POWER (`6 U.S.C. § 1500`): Reviewing the Cyber Budgets of the Department of Energy & NNSA Nuclear Weapons Labs: Physical nuclear warheads are built and maintained by the Department of Energy’s National Nuclear Security Administration (NNSA) (Los Alamos, Sandia, and Lawrence Livermore National Laboratories). As Pentagon CIO, Davies had no authority over the Department of Energy. Now, as White House National Cyber Director (6 U.S.C. § 1500(c)(1)(D)), she holds statutory power to review and certify the annual cybersecurity budgets and supply-chain security plans of EVERY federal civilian department—including the Department of Energy and NNSA.
+
+          
+        
+
+        
+          🔵 WHAT SHE COULD NOT DO (The Hard Operational Firewalls)
+
+          
+            1. She Cannot Order a Nuclear Launch or Touch the "Nuclear Football": Operational authority to order the use of nuclear weapons belongs exclusively to the President of the United States, authenticated with the Secretary of Defense and executed through the Chairman of the Joint Chiefs of Staff and the four-star military commander of U.S. Strategic Command (USSTRATCOM). The Pentagon CIO is a civilian staff advisor and infrastructure chief—she is not in the military chain of command for launching weapons.
+
+            2. She Does Not Design Physical Warheads or Buy the Missiles: Physical hardware acquisition of nuclear missiles, submarines, and bombers is run by the Under Secretary of Defense for Acquisition and Sustainment (USD(A&S)) and the military services, while nuclear warhead design and production are managed by the NNSA.
+
+            3. USSTRATCOM Serves as the Operational "NC3 Enterprise Lead": While nuclear command execution is segregated behind dedicated military firewalls and led operationally by USSTRATCOM, the DoD CIO sets department-wide C3/cyber architecture, spectrum policy, and DISA transport standards.
+
+          
+          
+          
+          
+            💡 The Bottom-Line Analogy for Readers:
+
+            Nuclear launch authority sits behind dedicated military firewalls and command chains that Kirsten Davies cannot cross. Instead, for 11 months she was placed in charge of the underlying transport & C3 architecture, radio-frequency spectrum rules, NSA cryptographic modernization oversight, base power-grid monitoring rules, and software-accreditation policies (`cATO` / reciprocity) surrounding those systems—and at the White House (`6 U.S.C. § 1500`), she now reviews civilian cyber budgets including the Department of Energy’s nuclear weapons labs (NNSA). In modern cyber warfare, controlling the surrounding digital plumbing, encryption modernization, and inspection rules still matters enormously.
+          
+
+        
+
+      
+
+    
+
+    
+    1. The Past (1970–2025): From Nomadic Student & Folk Singer to a 10-Year Seat Inside Unit 8200’s Venture Engine
+
+    
+      To understand how an American executive ends up simultaneously sitting on the boards of three Israeli military-intelligence startups and then running the Pentagon’s computers, you have to trace her career from the beginning. Unlike traditional Pentagon communications chiefs—who typically spend decades as military signal officers, aerospace engineers, or NSA cryptographers—Kirsten Davies did not come up through computer science or the U.S. military.
+    
+
+    A. Upbringing, Human Rights Law, and an Independent Music Catalog
+
+    
+      Born around 1970 to an American father who served in the U.S. Army’s 8th Army boat detachment during the Vietnam War and a Canadian mother (Senate Opening Statement PDF), Davies grew up across Germany, Canada, and the United States, becoming fluent in German (Cybercrime Magazine). In 1992, she earned a Bachelor of Arts in International Politics and Government from the University of Puget Sound in Tacoma, Washington (Arches Magazine), followed by graduate studies in International Law, Business, and Human Rights at Johns Hopkins University and the International Institute of Human Rights in Strasbourg, France (GMU National Security Institute Bio).
+    
+
+    
+      Early in her career, she co-owned a graphic and web-design shop called Twinkle Dust Designs and pursued music as an independent singer-songwriter, releasing a 2005 pop/folk album titled Unseen on iTunes (Apple Music). Even on her May 19, 2025 federal financial disclosure for the Pentagon, Davies still lists a 22-song copyrighted catalog under Savaseat Publishing—with song titles including "Unseen", "Twist The Knife", "Scream (Mirror, Mirror)", and "Walkin' on the Wire" (ProPublica OGE Form 278e).
+    
+
+    B. The Corporate Climb—And the July 2015 Pivot in Munich
+
+    
+      After working as a business-transformation consultant at Deloitte Australia and then at U.S. defense contractor Booz Allen Hamilton (where German industrial giant Siemens AG was her primary client), Davies moved to Munich, Germany around 2013 to become Global Deputy CISO at Siemens (Inteligenca Profile).
+    
+
+    
+      Her time at Siemens in Munich (2013–2015) was the hinge point of her career. Siemens builds the industrial computers (PLCs) that run factories, power grids, and nuclear centrifuges worldwide. At Siemens, Davies worked on Industrial Control Systems (OT) security at the exact time a colleague named Galina Antova was running Siemens’s Global Industrial Security Services.
+    
+
+    
+      In 2015, two pivotal things happened:
+    
+
+    
+      Galina Antova left Siemens to co-found an industrial cybersecurity company in Tel Aviv called Claroty alongside two senior commanders from Israel’s Unit 8200: Amir Zilberstein and Benny Porat (who had commanded a strategic cyber research team in Unit 8200 and won the Israel Defense Prize), funded and incubated by Team8 (Claroty Founding Release).
+
+      In July 2015, as Davies left Siemens to become a Vice President and Deputy CISO at Hewlett Packard Enterprise (HPE), she formally joined the Advisory Board of Team8 LTD—the Tel Aviv venture incubator founded by former Unit 8200 Commander and Unit 81 Deputy Commander Brig. Gen. Nadav Zafrir (OGE Form 278e, Part 1).
+
+    
+    
+      For the next ten and a half years (July 2015 to December 2025)—as Davies moved from HPE (2015–2017) to Chief Security Officer of Barclays Africa / Absa in Johannesburg (2017–2018), to Chief Information Security Officer of The Estée Lauder Companies in New York (2018–2021, where an unprotected cloud middleware database briefly exposed 440 million internal log records in January 2020 — SecurityWeek), and finally to Global CISO of Unilever in London (2021–June 2024, earning $2.7 million in salary/bonus plus $550,000 severance)—one constant never changed: her seat on Nadav Zafrir’s Team8 Advisory Board.
+    
+
+    
+    
+      📂 Primary Document Audit • OGE Form 278e (Filed May 19, 2025)
+      Follow the Money: Every Israeli Intelligence-Linked Company on Kirsten Davies’s Federal Financial Disclosure
+
+      
+        When President Trump nominated Davies to become Pentagon CIO in May 2025, she was required by law to file an Office of Government Ethics (OGE) Form 278e listing her income, assets ($3.6M–$8.9M total), and board seats (full filing on ProPublica). A line-by-line audit reveals seven distinct financial or governance ties to the Israeli military-intelligence tech ecosystem—three more than previously reported in the press:
+      
+
+      
+        
+          
+            
+              Company / Fund
+              Davies’s Role & Dates
+              Israeli Intelligence (Unit 8200 / Unit 81 / Talpiot) Founders
+              What Her Federal Financial Filing Shows She Received or Held
+            
+          
+          
+            
+              1. Team8 LTD & Team8 Labs, Inc.
+              Advisory Board Member (July 2015 – Dec 2025; 10.5 years)
+              Founded by Brig. Gen. Nadav Zafrir (Deputy Commander of covert hardware Unit 81; Commander of Unit 8200 [2009–2013]; founder of IDF Cyber Command; named CEO of Check Point in Dec 2024), Israel Grimberg (Head of Unit 8200 Cyber Division), and Liran Grinberg (Unit 8200).
+              Disclosed a paid consulting contract with Team8 Labs, Inc. for $15,001 to $50,000—payable after she completed the June 2025 Team8 CISO Summit (which took place a full month after President Trump nominated her to be Pentagon CIO).
+            
+            
+              2. Claroty Ltd.
+              Advisory Board Member (June 2024 – Dec 2025)
+              Incubated by Team8; co-founded by Amir Zilberstein (Unit 8200) and Benny Porat (Unit 8200 strategic cyber research commander); chaired by Dave DeWalt.
+              Disclosed a contingent share-grant agreement ("The company has the option to grant shares to advisors upon a company event"). On Dec 18, 2025—the exact day the Senate confirmed Davies—Claroty announced its ATO for U.S. military missile defense sites and a classified U.S. intelligence facility.
+            
+            
+              3. Talon Cyber Security Ltd.
+              Advisory Board Member (May 2023 – Dec 2023)
+              Co-founded by Capt. Ofer Ben-Noon (Unit 8200 signals intelligence captain) and Ohad Bobrov (7 years in Unit 8200); backed by Team8; sold to Palo Alto Networks (founded by Unit 8200 alumnus Nir Zuk) in late 2023 for ~$435M–$625M.
+              Held vested Restricted Stock Units (RSUs) that cashed out when Palo Alto Networks bought Talon, plus an active cash payment held in acquisition escrow while she was awaiting Senate confirmation. She also held personal Palo Alto Networks (`PANW`) stock until March 4, 2026—71 days after becoming Pentagon CIO.
+            
+            
+              4. NightDragon Management & Growth II, L.P.
+              Advisory Board Member (March 2024 – Dec 2025) & Profit Partner
+              Founded by Dave DeWalt (Chairman of Claroty; former CEO of McAfee & FireEye). NightDragon has funded 25+ Israeli cyber startups founded by Israeli military intelligence personnel.
+              Held a slice of a carried-interest profit pool (20% of profits) in NightDragon Growth II, L.P. All underlying holdings were hidden behind an OGE "No Knowledge Letter" except one named company: Classiq Technologies.
+            
+            
+              5. Classiq Technologies (Newly Uncovered)
+              Underlying Carried-Interest Holding (via NightDragon Growth II)
+              Tel Aviv quantum-computing software startup co-founded by Nir Minerbi (alumnus of the IDF’s elite Talpiot military R&D program), backed jointly by Team8 and NightDragon.
+              Specifically named on Part 2, Line 1.1 of her Form 278e as "an Israeli startup that supports applications transformation to quantum computing readiness." Six months after becoming Pentagon CIO (June 2026), Davies issued a mandatory Pentagon Post-Quantum Cryptography Directive.
+            
+            
+              6. Nagomi Security, Inc. (Newly Uncovered)
+              Private Preferred Shareholder
+              Founded in 2023 by Emanuel Salmona and Shai Mendel (veterans of Unit 8200 and IDF cyber defense); backed by Team8 ($30M round in 2024).
+              Disclosed on Part 6, Line 14 of her Form 278e: held $1,001 to $15,000 in Preferred Stock in Nagomi Security (automated vulnerability management).
+            
+            
+              7. Amdocs (`DOX`) (Newly Uncovered)
+              Personal Stockholder
+              Israeli telecommunications billing and call-detail-record software giant scrutinized in 1997–2001 FBI/DoD counterintelligence investigations.
+              Held direct shares in her personal brokerage account (kept under the de minimis exemption of 5 C.F.R. § 2640.202).
+            
+          
+        
+      
+
+    
+
+    
+    2. The Present (Dec 2025 – Nov 2026): A Blindfolded Senate & What She Actually Did During 11 Months Running the Pentagon
+
+    
+      If a nominee for the Pentagon’s top technology command post had spent 10.5 years on the board of a Beijing venture fund founded by the former head of Chinese cyber unit PLA 61398—or a Moscow industrial-software firm founded by a Russian GRU general—they would never make it past the FBI background check, let alone a Senate hearing. How did Kirsten Davies sail through the U.S. Senate Armed Services Committee in late 2025 without a single scratch?
+    
+
+    A. How the Senate Confirmation Process Was Blindfolded (September – December 2025)
+
+    
+      We pulled the two primary congressional documents from her confirmation: her 30-page written answers to 102 Advance Policy Questions (davies_apq1.pdf) and the official 55-page stenographic transcript of her September 18, 2025 Senate Armed Services Committee hearing (09182025nominationtranscript.pdf). Together, they show exactly how Washington oversight fails:
+    
+
+    
+      Step 1 — Erasing the Names from the Written Questionnaire: On Page 1 of the Senate questionnaire (Question #3), Senators asked Davies to detail her private-sector career and include specific examples. She wrote out the names of Unilever, The Estée Lauder Companies, Barclays Africa Group, Hewlett Packard, Siemens, the Institute for Cyber, and the National Security Institute. She completely omitted the names Team8, Claroty, Talon Cyber Security, NightDragon, Nagomi Security, and Classiq Technologies—shrinking 10.5 years of Unit 8200 venture boards into five vague words: "advisor to key technology startups and venture capital groups."
+
+      Step 2 — An 89-Minute Hearing Where Only 3 Senators Asked Her Questions: On September 18, 2025, Committee Chairman Roger Wicker placed Davies on a four-person nominee panel alongside the nominee for Pentagon Inspector General (who was being grilled over the "Signalgate" investigation into Defense Secretary Pete Hegseth) and the nominee for Special Operations policy (who was being grilled over lethal U.S. military strikes on suspected drug boats in the Caribbean). Out of 20 Senators in the room across 89 minutes, only three Senators asked Davies direct questions: Sen. Wicker asked her for 2 minutes about speeding up software approvals; Sen. Jack Reed asked her for 2 minutes how she would handle classified programs since she had never worked in government; and Sen. Mike Rounds asked her to protect two military radar radio bands (`3.1–3.45 GHz` and `7.4–8.4 GHz`). Not one Senator mentioned Team8, Claroty, Talon, NightDragon, or Unit 8200.
+
+      Step 3 — The December 18, 2025 Same-Day Synchrony: On Thursday night, December 18, 2025, the full U.S. Senate confirmed Davies by a vote of 53–43 (DefenseScoop; OGE Compliance Certification Item 1.e). That exact same calendar day (December 18, 2025)—while Davies was still on Claroty’s advisory board prior to her post-confirmation resignation—Claroty and its partner Mission IT issued a press release from Arlington, Virginia announcing they had just won an official Authority to Operate (ATO) to deploy Claroty Continuous Threat Detection (CTD) across multiple U.S. military missile defense control sites and Claroty Edge inside a classified U.S. Intelligence Community facility’s power distribution system (Claroty Official Release). Five days later, on December 23, 2025, Davies was sworn in as Pentagon CIO, and Team8 boasted on LinkedIn that one of its "long-time villagers" had just taken over the Pentagon.
+
+    
+
+    B. Three Loopholes in Her August 1, 2025 Ethics Agreement
+
+    
+      Defenders of Washington’s revolving door always point to Office of Government Ethics (OGE) paperwork: "She signed an Ethics Agreement on August 1, 2025 and promised not to sign contracts with her former companies for one to two years!" (Signed Ethics Agreement PDF). When we actually read the seven pages of that Ethics Agreement, three massive loopholes jumped off the page:
+    
+
+    
+      The Palo Alto Networks (`PANW`) Omission: When Palo Alto Networks (founded by Unit 8200 veteran Nir Zuk) bought Talon Cyber Security (where Davies sat on the board), Palo Alto became responsible for paying out Davies’s remaining Talon RSU stock cash held in escrow. Yet Palo Alto Networks—one of the Pentagon’s largest cybersecurity contractors inside DISA’s "Thunderdome" Zero Trust network—was left completely off Attachment A (her 21-company mandatory stock-sale list)! Her own transaction filings show she continued holding personal Palo Alto Networks stock for 71 days after being sworn in as Pentagon CIO, finally selling it on March 4, 2026.
+
+      Zero Recusal on Check Point (`CHKP`): Because government recusal rules apply to corporate names (Team8 Ltd.) rather than to human beings, Davies had zero legal recusal regarding Israeli firewall giant Check Point Software Technologies—where her 10-year Team8 partner Brig. Gen. Nadav Zafrir took over as CEO in December 2024 (Check Point Bio).
+
+      Recusals Only Block Single-Company Contracts—Not Department-Wide Mandates: Under federal law (18 U.S.C. § 208), a recusal only bars an official from personally signing a contract naming "Claroty Ltd." It does not stop her from issuing a Pentagon-wide directive ordering every military base and defense factory to buy the exact category of industrial-control (OT) software that Claroty sells—nor does it stop military bases from buying Claroty through third-party resellers like Mission IT.
+
+    
+
+    C. Five Things She Did Inside the Pentagon Over the Last 11 Months (Jan – Nov 2026)
+
+    
+      
+        
+          
+            Date & Action Taken by Davies as Pentagon CIO
+            What It Changed Inside the U.S. Military
+            How It Intersects With the Unit 8200 / Team8 / NightDragon Ecosystem
+          
+        
+        
+          
+            
+            1. Cut 60% of Cyber Rules, Piloted "17-Second" Automated Checks (`cATO`), & Enforced Mandatory Reciprocity
+(June – Sept 2026; Nextgov)
+            Eliminated over 60% of Pentagon IT/cyber policy rules; piloted an automated tool capable of running compliance checks in 17 seconds (while publicly questioning at the Billington Summit whether 17-second automation actually reduces risk); mandated "review once, use many times" (ATO Reciprocity) across all branches.
+            Once a company like Claroty (which got its ATO on Dec 18, 2025) or Talon/Palo Alto wins approval from one friendly military official, every other military branch and intelligence agency is pressured to accept it without doing its own code inspection, while cATO trusts continuous software updates pushed from Tel Aviv R&D centers.
+          
+          
+            2. Ordered "Zero Trust for OT" & Halted CMMC Phase 2 to Pivot to Factory-Floor Sensors
+(Apr 29 & July 13, 2026; AFCEA; DefenseScoop)
+            Co-issued the April 2026 Zero Trust Guidance for Operational Technology (OT); then on July 13, 2026 suspended CMMC Phase 2 for 300,000 defense contractors, announcing that Pentagon rules would shift away from standard IT toward industrial OT and factory-line sensors.
+            Directly steered the entire Pentagon and 300,000-company U.S. Defense Industrial Base into mandatory Operational Technology (OT) monitoring—the exact market dominated by her former advisory firm Claroty and her hand-picked deputy Sonu Shankar (former executive at OT firm Phosphorus Cybersecurity).
+          
+          
+            3. Centralized All Buying Power Under `DoW Instruction 8000.02` & "CommandNet"
+(May & July 23, 2026; DefenseScoop)
+            Banned military branches from buying independent IT/cyber tools if a central Pentagon catalog vehicle exists; ordered all 11 Combatant Commands (231,000 users) onto DISA’s single CommandNet network.
+            Locked military buyers into pre-approved central catalogs (DoD ESI and DISA JELAs) where Palo Alto Networks (owner of Team8’s Talon and Dig Security), Check Point (run by Team8 founder Nadav Zafrir), and CyberArk sit as incumbent giants.
+          
+          
+            4. Signed Giant Single-Vendor Deals ($9.7B Microsoft, $6.99B Oracle) & Backed the BOND / $1.5B Palantir Pipeline
+(May – Aug 2026; Nextgov; DefenseScoop)
+            Consolidated Pentagon software into a $9.7B Microsoft deal and a $6.99B Oracle deal; installed Principal Deputy CIO Sonu Shankar from the Pentagon’s BOND program (the same program behind the Aug 4, 2026 "Funding Palantir" memo allocating $243.9M immediate / $1.5B FY27 for Palantir).
+            Deepened single-vendor software monoculture across the U.S. military and intelligence community while expanding automated AI targeting and data-fusion platforms tested in Gaza across all U.S. combatant commands.
+          
+          
+            5. Issued Mandatory Post-Quantum Cryptography (PQC) Directive
+(June – July 2026; DefenseScoop)
+            Ordered every Pentagon system and defense contractor to transition to quantum-resistant encryption by 2030–2031.
+            Directly intersects with the only named company inside her NightDragon Growth II carried-interest profit pool: Tel Aviv startup Classiq Technologies (backed by Team8 & NightDragon), which builds software for "applications transformation to quantum computing readiness."
+          
+        
+      
+    
+
+    
+    3. The Future (Nov 2026 – 2027+): The Outage Week, the White House Legal Workaround, and "Pax Silica"
+
+    
+      During the third week of November 2026, a wave of software and network failures rattled the United States (documented in our Operation Freeze! series): the NSA’s internal classified network (NSANet) went down during a patching window; a contractor router upgrade in Arkansas triggered a packet storm that grounded more than 18,000 FAA commercial flights nationwide; a defective update crashed Microsoft 365 globally for 24 hours; and simultaneous glitches hit JPMorgan Chase and Apple.
+    
+
+    
+      To be rigorously factual: there is no evidence that Israeli cyber software caused those November 2026 outages. Instead, in Washington, every crisis is a political vehicle. Here is how the White House used that week of chaos to hand Kirsten Davies the top cybersecurity seat in the Executive Office of the President:
+    
+
+    
+      Nov 19, 2026 — Firing the Political Operative: Pushed by White House Chief of Staff Stephen Miller, President Trump abruptly fired National Cyber Director Sean Cairncross (a former RNC political operative), telling reporters bluntly: "Because I didn't think that person was good enough" (Axios).
+
+      Nov 20–23, 2026 — The Federal Vacancies Reform Act Workaround: On November 20, the White House announced Davies would move over from the Pentagon as Acting National Cyber Director (Military Times). Three days later, on November 23, Trump decided to nominate her for the job permanently. Under a federal law called the Federal Vacancies Reform Act (5 U.S.C. § 3345(b)(1)), an official coming from another department cannot legally serve as the Acting head of an agency at the exact same time they are nominated to be its permanent head. So on November 23, the White House named Director of National Intelligence (DNI) Jay Clayton as temporary paper "Acting" director while moving Kirsten Davies into the White House as Senior Advisor and National Cyber Director-Designate ahead of her January 2027 confirmation hearing before the newly elected Democratic-majority Senate (Washington Post; Cybersecurity Dive).
+
+      De Facto Influence Over BOTH the Pentagon and the White House: When Davies walked out of the Pentagon into the White House in late November 2026, who took over day-to-day leadership of the Pentagon CIO office? Her own hand-picked Principal Deputy CIO, Sonu Shankar, whom she had installed just three months earlier in August 2026 (DefenseScoop).
+
+      "Pax Silica" — Merging the U.S. and Israeli AI & Cyber Supply Chains (2027+): At the White House, Davies steps directly into overseeing the cyber pillar of "Pax Silica" (Latin for "Silicon Peace")—the U.S. State Department pact launched by Under Secretary Jacob Helberg in December 2025 and signed with Israel in Jerusalem on January 16, 2026 (U.S. State Dept Portal; Israeli Government Release) to fuse American and Israeli artificial intelligence data centers, microchip design, and cyber-defense supply chains into a single ecosystem.
+
+    
+
+    
+    
+      ⚖️ Multi-AI Adversarial Audit • Gemini Counterintelligence Review
+      Wait—Is This Covert Espionage, or Is It Something Even More Dangerous? (Testing the Dossier Against Intelligence-Grade Counterpoints)
+
+      
+        At Sentient Musings, we do not ask readers to take a single AI’s or author’s word on faith. After compiling the primary government filings above, we had Gemini run a ruthless, intelligence-grade counterpoint audit against our own dossier.
+      
+
+      
+        Why? Because if a corporate defender—or a naive critic—reads this dossier, they will immediately make two arguments:
+      
+
+      
+        "Claroty’s software at U.S. missile defense sites runs behind an 'air gap' (disconnected from the internet) and is installed by cleared Americans at Mission IT, so it can’t send secrets back to Tel Aviv!"
+
+        "If Israel’s Unit 8200 wanted to plant a covert spy as Pentagon CIO, they would pick someone with a clean resume—not a woman who openly listed Team8, Claroty, Talon, and NightDragon on her public federal financial forms!"
+
+      
+      
+        Both of those objections sound plausible to a layperson—and both fail completely when examined through real-world intelligence tradecraft. Below is the Six-Point Adversarial Stress Test that resolves why open institutional capture is far more dangerous than a Hollywood movie spy:
+      
+
+      
+        
+          
+            
+              #
+              The Skeptic’s / Defender’s Best Counterpoint
+              The Real-World Counterintelligence Reality (Why the Vulnerability Still Stands)
+            
+          
+          
+            
+              1
+              "Why Would a Spy Agency Use Someone With Such an Obvious Paper Trail?"
+"Davies spent 10.5 years listed on Team8’s public website and disclosed her Israeli startup stock on federal ethics forms. A real covert intelligence operation would use an asset with zero public ties to Tel Aviv."
+              Open Institutional Cartelization vs. Secret Spy Rings: This is the single most important insight of the entire dossier. You only need a secret agent with a fake resume when you are infiltrating an enemy that treats you as hostile (like Russia or China). Because Washington politicians and Pentagon contractors treat Israel’s Unit 8200 as a trusted partner—even though the U.S. intelligence community excludes Israel from the Five Eyes alliance and warned Congress in a landmark 1996 GAO report (GAO/T-NSIAD-96-114) that Israel "conducts the most aggressive espionage operation against the United States of any U.S. ally"—Unit 8200 venture funds don’t need to hide. They recruit American corporate CISOs in broad daylight through Team8’s "CISO Village." Even so, Davies still omitted the names Team8, Claroty, Talon, and NightDragon from her 30-page written Senate questionnaire (davies_apq1.pdf, p. 1) so no Senator would ask about them on live television.
+            
+            
+              2
+              "Doesn’t an 'Air Gap' Stop Claroty From Sending Missile-Site Data to Israel?"
+"In classified U.S. facilities (ICD 503), cleared Americans at Mission IT run Claroty on closed networks disconnected from the internet, and NSA red teams check the software for malware."
+              How Tier-1 Spy Agencies Actually Use Industrial Software (No 'Phone Home' Required): A sophisticated intelligence agency like Unit 8200 or Unit 81 would never put clumsy "phone-home" spyware inside its flagship commercial product where an NSA inspection team could catch it. It doesn’t need to, for four reasons:
+
+              (a) The Commissioning Trojan Horse: By finding real unencrypted traffic and power bugs during installation (Claroty Release), the software earns permanent, trusted placement on the missile base’s industrial control network.
+
+              (b) Global Zero-Day Harvesting (`Team82`): Thousands of non-classified factories and power plants around the world run Claroty connected to the cloud, feeding industrial hardware quirks back to Claroty’s Team82 research hub in Tel Aviv. Weaknesses discovered in those commercial PLCs can be weaponized independently against air-gapped military sites.
+
+              (c) Knowing the Sensor’s Blind Spots: The engineers in Tel Aviv who write Claroty’s detection code know exactly which attack packets their own alarm system is blind to.
+
+              (d) USB / Offline Update Bundles: Even an air-gapped sensor must periodically receive offline software and signature update packages compiled in Tel Aviv and carried across the air gap on removable media.
+            
+            
+              
+              3
+              "Weren’t Israeli Cyber Tools Already Inside the Pentagon Before Davies Arrived?"
+"Lockheed Martin, Northrop Grumman, Raytheon, Amazon AWS, and Microsoft Azure already embedded Palo Alto Networks, Check Point, CyberArk, Wiz, and Claroty years ago. Blaming one official’s 11-month tenure misses a 20-year merger."
+              Removing the Last Sovereign Referee (10 U.S.C. § 3252 & 6 U.S.C. § 1500): It is completely true that U.S. defense contractors already resell Unit 8200-founded tools. That is precisely why federal law created a statutory referee—the Pentagon CIO (under 10 U.S.C. § 142 and Supply Chain Exclusion statute 10 U.S.C. § 3252) and the White House National Cyber Director (6 U.S.C. § 1500)—to police supply-chain concentration and exclude foreign-intelligence-linked code. When you put a 10.5-year Team8/NightDragon board insider in the referee’s chair, you reinforce enterprise catalog lock-in through binding Pentagon procurement policy such as DoW Instruction 8000.02.
+            
+            
+              4
+              "Didn’t the Pentagon Need Faster '17-Second' Software Approvals to Fight Chinese Hackers?"
+"The old 18-month paper approval process left military computers running outdated software that Chinese hackers ('Volt Typhoon') easily break into. Fast Continuous ATOs (`cATO`) and reciprocity fix a real problem."
+              Solving Yesterday’s Vulnerability by Creating a `SolarWinds` Super-Highway: Speeding up software patches genuinely helps block opportunistic hackers from exploiting old bugs. However, replacing independent military code inspections with 17-second automated checks (`cATO`) and mandatory branch-wide reciprocity trades one risk for a far more catastrophic one: blind trust in the software vendor’s factory pipeline. Remember the famous 2020 SolarWinds hack, where foreign spies slipped malicious code into a trusted vendor’s automatic software update and instantly penetrated the Pentagon, Treasury, and nuclear labs? When the trusted software factory sits in Tel Aviv and U.S. military branches are pressured not to re-inspect under "reciprocity," a single upstream compromise gets an automatic VIP pass across the U.S. military.
+            
+            
+              5
+              "What About Her Talon Browser—Isn’t It Owned by an American Company Now?"
+"Palo Alto Networks—an American corporation headquartered in California—bought Talon Cyber Security in late 2023. So the technology is American now."
+              The Tel Aviv Engineering Hub Inside the Browser Decryption Loop: When Palo Alto Networks (itself founded by Unit 8200 veteran Nir Zuk) bought Team8’s Talon Cyber Security and Dig Security in late 2023, it did not move the code writers to California—it made Talon’s Unit 8200 founders the core of Palo Alto’s massive Tel Aviv Research & Development center (SDxCentral). Technically, an "Enterprise Browser" (Talon / Prisma Access Browser) is the most sensitive piece of software on any computer: because internet encryption (TLS) unlocks inside the browser so you can read the screen, the browser code can see every password, every email, every keystroke, and every secret document in plain text before it is encrypted. Wrapping a Tel Aviv engineering team inside a Delaware corporate stock ticker gives it a "Made in USA" procurement badge while keeping the actual code architecture inside the Unit 8200 reserve ecosystem.
+            
+            
+              6
+              "Didn’t She Follow All Federal Ethics and Stock-Sale Laws?"
+"She disclosed her assets to the Office of Government Ethics, resigned from Team8 and Claroty upon confirmation, and sold 31 stock holdings by March 2026."
+              Why 1970s Ethics Laws Cannot Stop 2026 Ecosystem Capture: U.S. government ethics laws (18 U.S.C. § 208) were written to stop an official from handing a sole-source contract to a company while secretly owning its stock. They do nothing when: (1) an official holds stock in the acquirer (Palo Alto Networks) for 71 days in office because it was left off her mandatory divestiture schedule; (2) she has zero legal recusal toward Check Point (run by her 10-year Team8 partner Nadav Zafrir); and (3) she uses department-wide policy orders (like halting CMMC Phase 2 to mandate factory-floor OT security) to steer billions of dollars into the exact technology niche built by her former venture partners.
+            
+          
+        
+      
+
+    
+
+    
+    4. What Happens Next: The January 2027 Senate Confirmation Test
+
+    
+      In January 2027, when the new 120th U.S. Congress convenes with a newly elected Democratic majority in the Senate, Kirsten Davies’s permanent nomination to serve as White House National Cyber Director (6 U.S.C. § 1500) will come before the Senate Homeland Security and Governmental Affairs Committee (HSGAC).
+    
+
+    
+      In September 2025, twenty U.S. Senators sat across from Kirsten Davies for 89 minutes and failed to ask a single question about her 10.5 years with Team8 and Brig. Gen. Nadav Zafrir, her advisory equity in Talon Cyber Security, her contingent share agreement with Claroty, her carried-interest profit share in NightDragon / Classiq Technologies, or her preferred stock in Nagomi Security.
+    
+
+    
+      In January 2027, the Senate will have no excuse that those facts were hidden in fine print. The primary federal filings, the December 18, 2025 missile-defense ATO timeline, and the statutory map of America’s nuclear and civilian cyber infrastructure are now laid out in plain English on the public record. Whether a single U.S. Senator dares to read them aloud in a public hearing will tell you everything you need to know about who actually guards the wires in Washington.
+    
+
+    
+    5. Complete Primary-Source & Government Filing Registry (Verify Every Fact Yourself)
+
+    
+      Kirsten Davies OGE Form 278e Financial Disclosure (Filed May 19, 2025) & 2026 Form 278-T Stock Sale Filings: ProPublica Federal Disclosure Database
+
+      Kirsten Davies Signed DoD Ethics Agreement (Signed August 1, 2025 — Showing Attachment A Omission of Palo Alto Networks): Official OGE Ethics Agreement PDF
+
+      Kirsten Davies Signed OGE Ethics Compliance Certification (Certified March 18, 2026 — Confirming Dec 18, 2025 Senate Confirmation Date): Official OGE Compliance Certification PDF
+
+      U.S. Senate Armed Services Committee — Kirsten Davies 30-Page Advance Policy Questions (Sept 18, 2025 — APQ #3 Board Omission, APQ #5 Nuclear C2, APQ #81 NSA Crypto): Official Senate APQ PDF
+
+      U.S. Senate Armed Services Committee — Full Stenographic Confirmation Hearing Transcript (Sept 18, 2025): Official Senate Hearing Transcript PDF
+
+      U.S. Senate Armed Services Committee — Kirsten Davies Written Opening Statement (Sept 18, 2025): Official Opening Statement PDF
+
+      Claroty & Mission IT Official Press Release — Authority to Operate (ATO) at U.S. Military Missile Defense Sites & Classified Intelligence Community Facility (Dec 18, 2025): Claroty Newsroom Release & Industrial Cyber Coverage
+
+      Statutory Text — Chief Information Officer of the Department of Defense (10 U.S.C. § 142): U.S. House of Representatives Office of the Law Revision Counsel
+
+      Statutory Text — White House National Cyber Director (6 U.S.C. § 1500): U.S. House of Representatives Office of the Law Revision Counsel
+
+      U.S. General Accounting Office (GAO) Counterintelligence Report on Allied Espionage (GAO/T-NSIAD-96-114, Feb 28, 1996 — "Country A"): Official GAO Archival PDF
+
+      The Grayzone / Nate Bear (¡DoNotPanic!) — "Trump’s cyber director pick has deep ties to Israeli intelligence" (Nov 21, 2026): Substack Investigation
+
+      Check Point Leadership Biography — Brig. Gen. (Ret.) Nadav Zafrir (Unit 81, Unit 8200, IDF Cyber Command, Team8, Check Point CEO): Check Point Official Leadership Page & Team8 Founding Profile
+
+      Claroty Names NightDragon Founder Dave DeWalt as Board Chairman: PR Newswire Release
+
+      Palo Alto Networks Acquisition of Team8-Backed Talon Cyber Security & Dig Security: SDxCentral Report & Team8 Talon Portfolio Page
+
+      Pentagon CIO 11-Month Policy & Contract Record (Dec 2025 – Nov 2026):
+        Senate Confirmation (Dec 18, 2025) •
+        Swearing-In (Dec 23, 2025) •
+        Joint Zero Trust for OT Guidance (Apr 29, 2026) •
+        Post-Quantum Cryptography Mandate (July 10, 2026) •
+        CMMC Phase 2 Suspension & OT Pivot (July 13, 2026) •
+        $6.99B Oracle Agreement (July 23, 2026) •
+        IT Category Management DoWI 8000.02 (July 31, 2026) •
+        11 Combatant Commands Migration to CommandNet (Aug 4, 2026) •
+        BOND Program & "Funding Palantir" Memo (Aug 13, 2026) •
+        Sonu Shankar Named Principal Deputy CIO (Aug 27, 2026) •
+        17-Second Automated ATO Pilot & 60% Policy Cut (Sept 10, 2026)
+      
+
+      November 2026 White House National Cyber Director Transition & "Pax Silica":
+        Ouster of Sean Cairncross (Nov 19, 2026) •
+        Davies Tapped After Outages (Nov 20, 2026) •
+        FVRA Split: DNI Jay Clayton Acting / Davies Permanent Nominee (Nov 23, 2026) •
+        U.S. State Dept Pax Silica Portal •
+        U.S.–Israel Joint AI Statement Under Pax Silica (Jan 16, 2026)

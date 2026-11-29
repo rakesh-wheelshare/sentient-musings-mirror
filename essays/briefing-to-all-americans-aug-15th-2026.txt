@@ -1,0 +1,1238 @@
+TITLE: Briefing: To All Americans. Aug 15th 2026
+CANONICAL URL: https://www.sentientmusings.com/essays/briefing-to-all-americans-aug-15th-2026
+
+Sentient Musings — For The American Public
+
+      The Daily Brief — August 15, 2026
+
+    
+
+    Toggle dark mode
+  
+
+  Every number below comes with a plain-English explanation, a DRILL button showing where the problem is and who's responsible, a TO DO button for what needs to happen right now, and — new in this edition — a ROOT FIX button on every system, going past quick mitigation to the structural fix underneath.
+
+  Last updated: Saturday, August 15, 2026 — 11:01 AM PDT. Every edit to this page gets a new timestamp — problems that stay unresolved will still say so tomorrow.
+
+  
+    Editor's note. A reader pointed out that our first "TO DO" pass was mostly symptom-level (defensible space, rebate programs) rather than root-level (actually building capacity) — fair, and this edition adds a ROOT FIX button to all 14 systems for exactly that. It also corrects something the same reader raised: DHS did spend $464 million on 10 used aircraft, including 7 ex-Avelo Airlines 737s, sitting largely idle at an airport in Lake Charles, Louisiana — but that purchase was for deportation flights, not wildfire response, and Kristi Noem is no longer DHS Secretary; she was fired, and her successor Markwayne Mullin is now blamed for finalizing the deal. We found no credible proposal anywhere to convert those specific jets into firefighting aircraft — passenger 737s aren't tanker-convertible without extensive re-engineering the way military transports are — so we're not manufacturing that connection. What we found instead is a real, separate aerial-firefighting capacity story below. Two corrections also carry over from earlier drafts: the illness count for the lettuce outbreak (CDC's own page says 9,481 cases in 17 states, not 13,895 in 47), and how long new grid equipment takes to arrive (up to 4 years for the largest units, not 2).
+  
+
+  Today's Numbers, Explained
+
+  Ten figures worth knowing today — what they are, what they actually mean for you, where the holdup is, and what needs to happen next.
+
+  
+
+    
+      Wildfire acres burned
+
+      6.4 million
+
+      Wildfires have burned 6.4 million acres of the country so far this year — an area bigger than the entire state of Massachusetts. That's more land burned by this date than in any year we have records for.
+
+      
+      
+        DRILL
+        
+          Where it's worst right nowThree fast-moving fires near Spokane, Washington have burned over 650,000 acres in that state alone, destroyed roughly 700–920 structures, forced about 65,000 evacuations, and triggered a public health emergency declared August 8. The Sinlahekin fire alone is over 152,000 acres and only 37% contained.
+
+          Where the holdup isThe U.S. Forest Service — the federal agency that fights fires on public land — lost roughly 5,000 employees this year to buyout incentives, about 1,400 of whom held wildfire "red card" certifications. Its 2026 budget proposed a 26% staffing cut, and it skipped its normal seasonal firefighter hiring. Mid-fire-season, it's now asking those same red-card holders to voluntarily come back and stretching remaining crews' hours to the legal maximum.
+
+          Who's responsible
+            Caused it: The Trump administration's USDA reorganization and FY2026 budget proposal ordered the staffing cuts.
+
+            Runs it day to day: U.S. Forest Service Chief Tom Schultz, who answers to Congress for the results.
+
+          
+
+          Who can fix it
+            Congress controls the Forest Service's budget and could restore staffing and funding in the next appropriations bill.
+
+            State governors can fund and deploy their own fire crews rather than wait on federal hiring — several Western states already are.
+
+          
+
+          Watch for: whether Congress restores Forest Service staffing in the FY2027 budget, and whether entrapments (12 so far, above the 20-year average of 9) keep climbing before fall rains.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalClear defensible space (100 ft) this week; confirm your county's evacuation alert system is active on your phone.
+
+          StateFund and deploy state fire crews now instead of waiting on federal hiring; consider joining or forming a Western-states mutual-aid fire compact.
+
+          FederalRestore Forest Service staffing/funding in the FY2027 appropriations bill; publish daily entrapment and acreage data.
+
+          Root fixThe legal authority to convert surplus military aircraft into tankers already exists (two laws, 2022 and 2025) — full breakdown in "Climate & nature" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+        
+
+      
+      
+
+    
+
+    
+      Grid "insurance fee" (PJM)
+
+      $333 per day, per megawatt
+
+      PJM is the company that runs the power grid for 67 million people from Chicago to Washington, D.C. This fee is money power plants get paid just to promise they'll have extra electricity ready for an emergency — like an insurance premium the grid pays, not the price on your bill. It's up 11 times from two years ago mainly because AI data centers are reserving huge amounts of power. It does not mean your electric bill went up 11 times — see the "data centers" box below for what actually reaches your bill.
+
+      
+      
+        DRILL
+        
+          Exactly where the money goesPJM's own independent market monitor — a watchdog that grades whether the market is being fair — attributes about 63% of this fee's run-up to AI data centers reserving power. Right now, when a data center plugs in, the cost of building new plants to serve it gets spread across everyone's bill, not billed to the data center directly.
+
+          Where the holdup isPJM has proposed a fix called "Bring Your Own New Capacity": large data centers (50+ megawatts) would have to build or contract their own power supply, or be first in line to get cut off in an emergency, starting June 2027. That rule is only a proposal — it needs federal sign-off and isn't in effect yet.
+
+          Who's responsible
+            Driving the demand: large data center operators (major tech companies, represented in these proceedings by groups like the Data Center Coalition).
+
+            Wrote the proposed fix: PJM's board.
+
+          
+
+          Who can fix it
+            The Federal Energy Regulatory Commission (FERC) — the federal agency that must approve PJM's rulebook changes before they can take effect — has not yet approved this one.
+
+            State legislatures and utility commissions in the PJM region can pass their own rules requiring data centers to pay their own way; some already are.
+
+          
+
+          Watch for: whether FERC approves the "Bring Your Own New Capacity" rule, and whether it survives legal challenges before its planned June 2027 start.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalAsk your utility whether you qualify for a demand-response or peak-rebate program.
+
+          StateUtility commissions in PJM states should require data centers to pay their own way — a few are already pursuing this.
+
+          FederalFERC needs to rule on PJM's "Bring Your Own New Capacity" proposal.
+
+          Root fixThe bigger structural bottleneck is the 2,060-gigawatt national interconnection queue backlog — see "Energy & power" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — no FERC ruling yet.
+
+        
+
+      
+      
+
+    
+
+    
+      Lettuce-linked illness (cyclospora)
+
+      9,481 people
+
+      Cyclospora is a tiny parasite that can hide on lettuce and other produce and give you diarrhea for weeks. It's been traced to bagged salad greens sold nationwide. 9,481 people in 17 states have gotten sick, 398 badly enough to be hospitalized, and 2 have died.
+
+      
+      
+        DRILL
+        
+          It may be bigger than the headline numberBeyond the 9,481 confirmed cases, a separate cluster of more than 22,000 additional illnesses is under investigation to see whether it's connected to the same source.
+
+          Where the holdup isThe FDA and CDC say iceberg lettuce from a Taylor Farms plant in central Mexico is the "most likely source," and Taylor Farms recalled that lettuce on July 17. But Taylor Farms disputes responsibility, says its own testing found no contamination, and points to the $200 million a year it spends on food safety. Proving exactly where contamination happened is hard because most of the lettuce involved was already eaten or thrown out before testing could catch up — and the FDA cited this same Mexican facility back in 2013 for washing produce in recycled wash water.
+
+          Who's responsible
+            Identified likely source: Taylor Farms de Mexico, the food processor — though the company denies fault.
+
+            Oversight and enforcement: the FDA, which handles import food-safety inspection and recalls; the CDC, which tracks and confirms the human illness count.
+
+          
+
+          Who can fix it
+            The FDA can order stronger inspection and testing at the Mexican facility before its lettuce re-enters the U.S. supply chain, and can act on the unresolved 2013 findings.
+
+            Congress funds how many FDA import inspectors exist to catch problems like this before they reach your grocery store.
+
+          
+
+          Watch for: whether the FDA and Taylor Farms ever agree on a cause, and whether the larger 22,000-case cluster gets confirmed as linked.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalCheck FDA.gov's recall list before buying bagged lettuce; ask for a cyclospora-specific stool test by name if symptoms persist.
+
+          StateState health departments should keep coordinating quickly with CDC to speed up case classification.
+
+          FederalFDA should order stronger inspection of the Mexican facility and resolve the unaddressed 2013 findings; Congress should fund more import inspectors.
+
+          Root fixThe plant hadn't been inspected since 2019, and the digital traceability rule that would help doesn't take effect until 2028 — see "Health & disease" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — cause still disputed by Taylor Farms.
+
+        
+
+      
+      
+
+    
+
+    
+      Measles cases this year
+
+      2,566 people
+
+      Measles is a disease vaccines have kept rare in the U.S. for decades. This year, 2,566 people across 47 states have caught it — the most in over 30 years — and 94% of cases trace back to a small number of outbreaks, mostly among people who weren't vaccinated.
+
+      
+      
+        DRILL
+        
+          Where it's worstUtah has the largest outbreak — roughly 500–680 cases depending on the count window — spread across 22 of its 29 counties, a broader geographic spread than any past U.S. measles outbreak; a single February wrestling tournament seeded about 46 cases. Pennsylvania (296 cases, mostly Lancaster County) and Arizona (122 cases, mostly Maricopa County) are also hard hit.
+
+          Where the holdup isNational kindergarten MMR vaccination coverage has fallen to 92.5%, below the 95% needed for herd immunity. 39 states are now below that threshold, up from 28 before the pandemic, and non-medical vaccine exemptions have hit an all-time recorded high of 3.6%.
+
+          Who's responsible
+            Runs the response day to day: state health departments, supported by the CDC's lab work and disease investigators.
+
+            Drawn scrutiny for mixed messaging: HHS Secretary Robert F. Kennedy Jr., who fact-checkers have documented giving inconsistent public statements on MMR vaccine safety even during this outbreak.
+
+            Newly in place: CDC Director Dr. Erica Schwartz, confirmed August 5, 2026, a self-described vaccine advocate who has pledged to "never betray the science."
+
+          
+
+          Who can fix itRestoring vaccination rates above 95% locally is the only thing that reliably stops outbreaks like this, per CDC guidance — state and local catch-up vaccination campaigns are the direct lever; consistent federal messaging on vaccine safety would help remove confusion.
+
+          Watch for: whether case growth slows under the new CDC director, and whether any state crosses 12 months of continuous transmission, which would cost the U.S. its "measles elimination" status earned in 2000.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalCheck your own and your kids' MMR vaccination records; ask your school district its exemption rate.
+
+          StateRun targeted catch-up vaccination campaigns in under-vaccinated counties, especially the 17 states with exemption rates above 5%.
+
+          FederalHHS/CDC leadership should speak with one consistent, evidence-based voice on vaccine safety.
+
+          Root fixCDC has had no permanent director since August 2025 — see "Health & disease" ROOT FIX below for the leadership and funding gap underneath both outbreaks.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — case count still climbing.
+
+        
+
+      
+      
+
+    
+
+    
+      Jobs gained or lost in July
+
+      −23,000
+
+      Each month the government counts new jobs nationwide. Economists expected 80,000 new jobs in July. Instead, employers cut 23,000 more jobs than they added — and May and June's earlier "good" numbers were revised down by 103,000 combined.
+
+      
+      
+        DRILL
+        
+          Where the losses actually came fromGovernment employment alone fell by 53,000 jobs in July. Private employers were also weak — adding only 30,000 jobs against an expected 78,000 — as businesses cited uncertainty over tariffs and interest rates for delaying hiring.
+
+          Where the holdup isPart of the drop is continued federal workforce downsizing across agencies. Part is the Federal Reserve holding interest rates steady at its July 29 meeting rather than cutting them — a decision three of its own regional bank presidents publicly dissented from, wanting a hike instead, one of the sharpest splits in years — which keeps borrowing expensive for businesses deciding whether to hire.
+
+          Who's responsible
+            Federal job cuts: the White House's federal workforce reduction policy, which a senior official called "priority number one" as recently as March 2026.
+
+            Interest-rate policy: the Federal Reserve's rate-setting committee.
+
+            Business hesitancy: tied partly to White House trade and tariff policy, which employers cite directly.
+
+          
+
+          Who can fix it
+            The Federal Reserve, now led by Chair Kevin Warsh (who succeeded Jerome Powell in May 2026), sets interest rates at its next meeting September 16–17 — lower rates typically make hiring cheaper for businesses.
+
+            Congress and the White House directly control federal hiring levels.
+
+          
+
+          Watch for: the Fed's September 16–17 meeting, and whether August's jobs report confirms this was a trend or a one-month blip.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalIf recently laid off from a federal job, check your state's unemployment and dislocated-worker programs.
+
+          StateState workforce agencies should track federal layoff impacts locally and connect displaced workers to retraining and job-placement programs.
+
+          FederalThe Fed's September 16–17 decision is the next lever; Congress and the White House directly control federal hiring levels.
+
+          Root fixFederal deficit-driven borrowing costs are a structural drag on hiring and household budgets alike — see "Banking & money markets" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — awaiting the Fed's September decision and August's jobs data.
+
+        
+
+      
+      
+
+    
+
+    
+      How confident people feel
+
+      51.0 of 100
+
+      A university survey asks regular people how they feel about their own money and the economy, on a scale where 100 means confident and healthy. We're at 51 — about half — down 7.6% from just last month. This is often an early warning sign, ahead of other numbers.
+
+      
+      
+        DRILL
+        
+          It's not just one groupThe survey's own report says sentiment fell "across demographic groups and political affiliations" — meaning this isn't one side of the country feeling gloomy while another feels fine. Sentiment is down 12.4% from a year ago, too.
+
+          Where the holdup isRespondents point to a mix: prices they attribute partly to tariffs, the surprise July job losses above, and general uncertainty about where the economy is headed. There's no single event that caused it — it's several pressures landing at once.
+
+          Who's responsibleNo single official moves a confidence survey, but the same institutions as the jobs number above set the conditions people are reacting to: the Federal Reserve (interest rates), the White House (tariff and trade policy), and Congress (fiscal policy).
+
+          Who can fix itThe Federal Reserve's coming rate decisions and any change in White House trade policy are the most direct levers. There's no quick fix for a confidence number — it tends to follow real improvement in jobs and prices, not statements about them.
+
+          Watch for: whether September's reading stabilizes or keeps falling, which would confirm this is becoming a trend.
+
+        
+
+      
+      
+        TO DO
+        
+          FederalThe Fed's rate decisions and any change in trade policy are the main levers — no state or local action moves a national confidence survey.
+
+          Root fixReal wages have grown a third as fast as productivity since 1979 — see "Factories & manufacturing" and "Household finances" ROOT FIX sections below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — no clear catalyst before September's reading.
+
+        
+
+      
+      
+
+    
+
+    
+      Wait time for new grid equipment
+
+      2.5 – 4 years
+
+      A transformer is the equipment on power poles and in substations that turns high-voltage electricity into power your home can safely use. New or replacement transformers now take up to four years to arrive, partly because so much of the steel inside them is imported from overseas.
+
+      
+      
+        DRILL
+        
+          Where the holdup isThe U.S. has exactly one company making traditional transformer steel (Cleveland-Cliffs, Pennsylvania/Ohio) and one making the more efficient alternative (Metglas, South Carolina, able to cover only about 20% of demand) — so no matter how many assembly factories open, everyone still depends on the same two steel suppliers. About 80% of large power transformers are imported, mostly from Mexico and South Korea.
+
+          Who's responsible
+            Executing the current federal response: the Department of Energy, under an April 2026 emergency order.
+
+            Holding up the bigger fix: the U.S. Senate, which hasn't voted on a House-passed supply-chain bill.
+
+            Follow-through risk: individual manufacturers — one promised West Virginia plant already collapsed in 2025.
+
+          
+
+          The full rundownSee "Roads, grid & repairs" in the 14 Systems section below for every option we could find — tariffs, funding requests, standardization, state pooling, and what's actually working versus still just proposed. This is the deepest drill-down in this whole briefing.
+
+          Watch for: the Senate's next move on the Electric Supply Chain Act.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalIf waiting on a new solar, battery, or business electrical connection, ask your utility for a realistic written timeline up front.
+
+          StateFull action list in the "Roads, grid & repairs" system card below.
+
+          FederalFull action list in the "Roads, grid & repairs" system card below.
+
+          Root fixZero new domestic capacity for the actual bottleneck material (transformer-grade steel) has been announced — full breakdown in "Roads, grid & repairs" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — nearly all new capacity doesn't arrive until 2027–2030.
+
+        
+
+      
+      
+
+    
+
+    
+      What data centers actually add to bills
+
+      $23 billion
+
+      This is the real number that matters for your wallet: the estimated extra amount that will show up on household electric bills across the PJM region (see above) between now and 2028, because of AI data centers. Split across PJM's roughly 67 million customers over several years, that's a rough back-of-envelope estimate of somewhere around an extra $50–$100 a year per household — real money, but nowhere near "11 times higher."
+
+      
+      
+        DRILL
+        
+          Where the number comes fromPJM's own independent market monitor's Q1 2026 state-of-the-market report attributed this to data centers, saying the added cost would continue "until at least the end of 2028." The market monitor publicly called the effect a "massive wealth transfer" to tech companies.
+
+          Where the holdup isThe fairest fix — making data centers pay for the power infrastructure they specifically require, instead of spreading the cost to every customer — isn't in effect yet. See the PJM box above for the "Bring Your Own New Capacity" proposal's status.
+
+          Who's responsiblePJM's board and its stakeholder process for how the market is designed; FERC for approving or rejecting proposed fixes; the data center industry for the underlying demand.
+
+          Watch for: the same FERC decision tracked in the PJM box above.
+
+        
+
+      
+      
+        TO DO
+        
+          StatePJM-region utility commissions can require data centers to contract for their own power costs rather than spreading them to residential ratepayers.
+
+          FederalFERC ruling on PJM's proposal.
+
+          Root fixData centers building their own dedicated power plants (co-location) is the real structural fix — only ~2% of announced capacity is actually online. See "Science & new technology" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+        
+
+      
+      
+
+    
+
+    
+      Cost of the Iran war to households
+
+      $37.3 billion
+
+      Since the war with Iran started on February 28, disruptions to oil shipping have added an estimated $37.3 billion in extra energy costs for American households and businesses combined — a few extra cents at the gas pump, and slightly higher heating and electric bills, nationwide.
+
+      
+      
+        DRILL
+        
+          The bigger pictureThe war has run far longer than promised — Trump originally suggested it would last "four to five weeks"; it's now in its sixth month. Republican Senator Ron Johnson has said publicly, "I don't think anybody is satisfied with where things stand with Iran."
+
+          Where the holdup isCongress has passed non-binding resolutions (House twice, Senate once, with some Republicans joining Democrats) directing the President to end the conflict — these have no legal force, and the administration has continued the war citing presidential war-powers authority. Congress's real remaining lever is funding: the Pentagon initially asked for $200 billion, the White House later requested $87.6 billion, and a $95 billion House package passed by a single vote, 216–214.
+
+          Who's responsibleThe President holds the war-making authority being exercised; Defense Secretary Pete Hegseth and acting Navy Secretary Hung Cao run military operations; Congress controls funding but has continued approving it despite bipartisan unease.
+
+          Who can fix itCongress could decline to fund continued operations — its strongest available check — but hasn't. Diplomatic talks are described as at "a critical point" as of mid-August, with a Pakistani official saying the parties are "close to some sort of an arrangement."
+
+          Watch for: whether the funding package advances in the Senate, and whether the reported diplomatic progress produces an actual ceasefire.
+
+        
+
+      
+      
+        TO DO
+        
+          FederalCongress holds the funding lever; it has passed non-binding resolutions to end the war, without effect so far.
+
+          Root fixNo structural War Powers reform has real momentum — see "Military & national security" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — sixth month of a war originally promised to last weeks.
+
+        
+
+      
+      
+
+    
+
+    
+      Water level, two biggest reservoirs
+
+      Lowest ever recorded
+
+      Lake Mead and Lake Powell are the two largest man-made lakes in the country, built behind the Hoover and Glen Canyon Dams. Together they supply drinking water and electricity to about 40 million people in seven states. This month their combined water level hit its lowest point ever measured — even after a decent rainy season.
+
+      
+      
+        DRILL
+        
+          Where the holdup isThe seven states that share the Colorado River — Arizona, California, Colorado, Nevada, New Mexico, Utah, and Wyoming — spent years trying to agree on new water-sharing rules for after 2026, and failed. On July 31, 2026, the federal government stepped in and finalized the rules itself: mandatory water cuts for the three "Lower Basin" states (Arizona, California, Nevada), but no mandatory cuts for the four "Upper Basin" states — a split several states call legally unfair under the 100-year-old compact governing the river.
+
+          Who's responsible
+            Wrote and finalized the new rules: the Bureau of Reclamation, part of the U.S. Department of the Interior, after state negotiations broke down.
+
+            Years of failed negotiation: shared among all seven state governments.
+
+          
+
+          Who can fix it
+            The Secretary of the Interior will reissue updated operating guidelines roughly every two years starting in 2027, based on actual water levels — a built-in review point.
+
+            States unhappy with the split can pursue legal challenges, which are considered likely.
+
+          
+
+          Watch for: the first mandatory cuts taking effect January 1, 2027, and whether any Lower Basin state sues over the Upper/Lower Basin split.
+
+        
+
+      
+      
+        TO DO
+        
+          LocalEnroll in your water utility's turf-replacement and leak-detection rebate programs.
+
+          StateBasin states should pursue a negotiated fix rather than defaulting to litigation.
+
+          FederalInterior/Bureau of Reclamation reissues guidelines every 2 years starting 2027 — the first real checkpoint.
+
+          Root fixWater recycling and farm-conservation funding are the two levers big enough to matter — both have had federal money frozen or stalled. See "Water, food & farming" ROOT FIX below.
+
+          Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — mandatory cuts begin Jan 1, 2027; litigation considered likely.
+
+        
+
+      
+      
+
+    
+
+  
+
+  
+    urgent / broken — act now
+    slowing — needs attention soon
+    stable for now — still watch
+  
+
+  
+    DRILL = where the problem is & who's responsible
+    TO DO = symptom-level action, right now
+    ROOT FIX = the structural fix underneath
+  
+
+  Why Is Everything Red or Yellow?
+
+  
+    Fair question — and no, this isn't a mistake, and we're not manufacturing alarm to get clicks. Two honest reasons.
+
+    First: this genuinely is an unusual convergence. A record wildfire season, a strained power grid, record-low reservoirs, two active disease outbreaks, a surprise drop in jobs and confidence, a six-month war, and a Justice Department pursuing the president's political opponents are all happening in the same two-week window. That's not normal, and we're not going to pretend it is just to make the page look calmer.
+
+    Second, and this matters for how you read the colors: our rule is that a system only turns green when we can find no active pressure on it at all. In a country this large, that's a high bar — almost every system always has something worth watching. The real difference between a healthy country and a stressed one is usually the mix of yellow versus red, and how fast things move between them, not whether anything is yellow at all.
+
+    One genuine bright spot is buried in the "Factories & manufacturing" system below: factory orders and manufacturing activity are actually accelerating, the strongest first half on record for machine-tool orders. Proof the whole picture isn't uniformly bad — just mostly under real strain. Read the colors as a temperature check, not a verdict. What matters most is the arrow — is a red box getting redder, or starting to cool? We'll track that from one edition to the next.
+
+  
+
+  All 14 Systems, in Plain Language
+
+  Every system that keeps the country running, whether or not it made news today — tap DRILL for the full story, TO DO for what needs to happen.
+
+  
+
+    
+      1. Climate & nature
+
+      Wildfires have burned more land than any year on record for this date. The Forest Service, the federal agency that fights fires on public land, cut about 6,000 support jobs last year — right before this record season.
+
+      
+      DRILL
+        Full storySee the "Wildfire acres burned" box at the top of this page for the complete breakdown of the Forest Service staffing cuts driving this year's record season. Beyond fire, this system also covers heat, drought, and ecological stress broadly — the clearest additional signal today is the Colorado River reservoir story in system 2 below, which is really a climate-and-water story happening at once.
+
+        Watch for: same as the wildfire box above.
+
+      
+
+      TO DO
+        LocalSame defensible-space and evacuation-alert steps as the wildfire box above.
+
+        StateFund and deploy state fire crews rather than waiting on federal hiring.
+
+        FederalRestore Forest Service funding and staffing.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+      
+
+      ROOT FIX
+        The statutory authority already exists — twiceTwo federal laws already let surplus military aircraft become firefighting tankers: the FY2023 NDAA's "Emergency Aircraft Act" (Dec 2022) removed the old 7-aircraft cap on direct Pentagon-to-agency transfers, and the Aerial Firefighting Enhancement Act — passed the Senate unanimously and signed into law June 12, 2025 — lets the Pentagon sell excess aircraft to firefighting contractors (Coulson, Neptune, Bridger, Dauntless) through 2035. If you'd heard this needs new legislation, it doesn't — the law is already on the books.
+
+        So where's it actually stuckExecution, not authority. Congress ordered 7 surplus Coast Guard C-130s converted into Cal Fire tankers back in 2018-19; as of Governor Newsom's June 4, 2026 announcement, 4 of 7 are converted and flying, 3 remain outstanding with no public completion date, years behind original schedule. The Air Force runs the retrofit and hasn't said why the last 3 are still stuck. Separately, Bridger Aerospace (a private contractor) added 2 "Super Scooper" aircraft and 4 smaller planes in December 2025 — real, but a modest single-company addition, not a systemic fix.
+
+        The bigger, less visible root cause117 million acres of federal land are rated high wildfire risk (Forest Service/Interior). Treating it — clearing brush, controlled burns — has run 5-7 million acres a year against a need several times that. Funding hit record highs in 2024, but treatment rates haven't scaled with the money, because the real constraint is workforce, contracting capacity, and narrow safe-burn weather windows — not just dollars.
+
+        On the DHS planes, specificallyWe looked for a credible proposal to convert the idle DHS 737s into tankers and found none. Converting a passenger jet into an air tanker is a major structural rebuild — historically only done to military transports (C-130s, P-3s), not narrow-body airliners — so treat this as an irony (idle federal capacity in one agency, understaffed capacity in another), not a real fix.
+
+        Bottom line: the legal tools to convert surplus aircraft into tankers already exist. What's missing is Air Force execution speed on the 3 remaining C-130s and a funded, scaled-up fuel-treatment workforce — not a new bill.
+
+      
+
+      
+
+    
+
+    
+      2. Water, food & farming
+
+      The two biggest reservoirs in the country, which supply water to 40 million people, just hit their lowest levels ever recorded, even after a decent rainy season.
+
+      
+      DRILL
+        Full storySee the "Water level, two biggest reservoirs" box at the top of this page. The short version: seven states failed to agree on a water-sharing deal, so the federal government imposed one — mandatory cuts on Arizona, California, and Nevada, none on Colorado, Utah, Wyoming, and New Mexico — a split several states consider legally vulnerable.
+
+        Watch for: mandatory cuts starting January 1, 2027, and likely litigation.
+
+      
+
+      TO DO
+        LocalEnroll in water-utility turf-replacement and leak-detection rebates.
+
+        StatePursue a negotiated fix to the Upper/Lower Basin split rather than defaulting to lawsuits.
+
+        FederalInterior's two-year guideline reviews, starting 2027, are the built-in checkpoint.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+      
+
+      ROOT FIX
+        The one lever with real money behind itLarge-scale water recycling — turning treated wastewater back into drinking water — is the most credible structural fix in progress. Pure Water Southern California, the largest such project in the country, is designed for up to 168,000 acre-feet a year and has real federal and state money behind it ($99M federal, $80M state) — but it's still in design, not construction, and won't deliver water this decade.
+
+        The lever that would move the most water, and is the most politically stuckAgriculture uses 70-80% of Colorado River water, making farm efficiency the single biggest potential lever — but the main federal tool paying farmers to conserve water, the $125 million System Conservation Pilot Program, is stuck: the Senate passed reauthorization, the House has simply held the companion bill with no stated reason. A larger, separate $4 billion pot of Colorado River conservation money was frozen by the administration in January 2025 and has only been partially released since — about $47 million of Colorado's $152 million award had gone out by mid-2026.
+
+        Where it's barely funded at allDesalination is real but small — the biggest planned West Coast plant was killed by regulators in 2022, and the project actually moving (Dana Point, CA) produces a small fraction of what the basin needs. Large-scale groundwater recharge has permitting reform (a 2025 California law) but no dedicated capital program sized to the problem.
+
+        Bottom line: the two fixes that could actually matter at scale — water recycling and farm conservation — both have real federal dollars attached, and both have had that funding frozen, held up, or built on a decade-plus timeline. The blocker is money and politics, not physics.
+
+      
+
+      
+
+    
+
+    
+      3. Energy & power
+
+      The power grid serving 67 million people in the mid-Atlantic nearly broke its 20-year demand record this summer. AI data centers reserving huge blocks of power are the main reason wholesale power fees have jumped (see above).
+
+      
+      DRILL
+        What's being built to fix itThe Midwest grid operator (MISO) reports a record amount of new power plants queued to connect over the next five years — roughly 191 gigawatts on a peak basis — but the vast majority are gas-fired, not storage or renewables, because gas can be turned on and off on demand. That's a real long-term tradeoff: it solves today's reliability problem while deepening fossil-fuel dependence during a period of worsening climate stress.
+
+        Who's responsibleRegional grid planners (PJM, MISO) approving interconnection queues; FERC, which oversees them.
+
+        Watch for: whether any of the queued capacity shifts toward storage as interconnection rules get reformed.
+
+      
+
+      TO DO
+        LocalSign up for demand-response programs (see PJM box above).
+
+        StateUtility commissions can prioritize storage and non-gas resources in interconnection-queue reforms.
+
+        FederalFERC generic interconnection-queue reform.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+      
+
+      ROOT FIX
+        The backlog bigger than any single grid storyNationally, about 2,060 gigawatts of proposed power plants and batteries are stuck waiting in line to connect to the grid (Berkeley Lab) — roughly double the entire generating capacity of the country today. The median wait from application to actually turning on now exceeds 5 years, and historically 3 out of 4 projects in that line eventually give up and withdraw. This queue backlog is arguably the single biggest structural bottleneck in American energy — bigger than the transformer shortage below.
+
+        The transmission lines that would help are real, but slow even when everything goes rightThree major interstate power lines are actually being built — SunZia ($11B, New Mexico to Arizona), Grain Belt Express ($11B, Kansas to Indiana), and TransWest Express ($3B+, Wyoming to Utah) — proof this can happen. But even the fastest of these won't fully deliver power until 2029-2031, and SunZia is still tied up in active litigation despite being fully financed and under construction. That's the honest timeline for "shovel-ready" transmission: the better part of a decade.
+
+        Storage is growing, but a policy headwind is comingBattery storage additions are hitting record levels in 2026 (roughly 24 gigawatts), but much of that is being rushed onto the grid ahead of new tariffs on Chinese battery components that are expected to raise costs and slow additions starting 2027. True long-duration storage (batteries that last 8+ hours, not the standard 4) remains commercially marginal nationwide.
+
+        Bottom line: the interconnection queue, not any single power plant or transmission line, is the real structural chokepoint — and the permitting bill currently stuck in the Senate (see "How well government runs" below) wouldn't actually fix it, because it doesn't grant transmission-siting authority at all.
+
+      
+
+      
+
+    
+
+    
+      4. Roads, grid & repairs
+
+      The equipment that connects new power plants, solar farms, and batteries to the grid can now take up to 4 years to arrive, mostly because so much of it is imported. This is the deepest drill-down on this page — the question of how to actually build these at home.
+
+      
+      DRILL
+        The real bottleneckTwo materials go into every transformer core, and the U.S. has exactly one domestic maker of each: Cleveland-Cliffs (traditional steel, Pennsylvania/Ohio) and Metglas (the more efficient alternative, South Carolina, able to cover only about 20% of demand). About 80% of large power transformers are imported, mostly from Mexico and South Korea. Building more assembly factories — which is happening — doesn't fix this by itself, because everyone still needs steel from the same two suppliers. On top of that, the country has more than 80,000 different transformer designs in active use, which forces slow custom manufacturing instead of mass production.
+
+        Every option on the table, and its real status
+          Emergency federal order (active): an April 2026 Defense Production Act order lets the Department of Energy offer loans and purchase deals to speed domestic production — signed, but funded at just $323 million, which analysts call far short of what full grid modernization needs.
+
+          Tariffs (active, disputed): a 50% tariff on transformers containing foreign steel took effect August 2025. Industry groups warn this raises costs on parts the U.S. still can't fully make itself, possibly worsening the shortage in the short run while trying to fix it long-term.
+
+          New U.S. factories (underway, but late): at least ten companies — Hitachi Energy, GE Vernova, Siemens Energy, Eaton, Virginia Transformer, ABB, WEG, HD Hyundai and others — have announced close to $2 billion in new capacity. Almost none opens before 2027, some not until 2030. One promised plant already fell through: Cleveland-Cliffs' planned Weirton, West Virginia factory (600+ jobs) collapsed in May 2025 when a manufacturing partner backed out.
+
+          The $1.2 billion industry ask (stalled): utility and homebuilder trade groups requested this in January 2024 to help manufacturers expand. No confirmed funding decision as of this writing.
+
+          State pooling — the idea you asked about (still just an idea): utility commissions banding together to place bulk orders is genuinely discussed in industry circles, but we could not confirm a single real, operating state-pooling consortium anywhere in the country. Whichever state does this first would be the first in the nation.
+
+          Standardizing designs (proposed, not adopted): cutting the 80,000+ design variations down to a manageable number is widely discussed and flagged by DOE's own research as a major hidden driver of slow manufacturing — but there's no binding standard requiring it yet.
+
+          A national equipment reserve (recommended, unconfirmed): a federal advisory council recommended a government "strategic transformer reserve" in 2024. A private industry version already exists — Grid Assurance, where utilities pool spare emergency equipment — but it only helps disaster recovery (delivering in 4–6 weeks), not new-build shortages measured in years.
+
+          Workforce (the least-developed option): training a master transformer winder takes 5–10 years, and we found little evidence of a national apprenticeship push sized to the problem, beyond scattered community-college partnerships tied to specific new factories.
+
+          Congress: the House-passed Electric Supply Chain Act (267–159, December 2025) would direct regular federal reviews of exactly this vulnerability. It has a Senate companion bill but no confirmed Senate vote as of this writing.
+
+        
+
+        Who's responsible
+          Executing the current federal response: the Department of Energy.
+
+          Holding up the bigger legislative fix: the U.S. Senate.
+
+          Follow-through risk: individual manufacturers — see the Cleveland-Cliffs West Virginia example above.
+
+        
+
+        Watch for: whether the Senate votes on the Electric Supply Chain Act, whether any state actually launches a bulk-purchasing pool, and the U.S. International Trade Commission's final ruling on Korean transformer import duties (due this same week).
+
+      
+
+      TO DO
+        LocalIf you're a homeowner or small-business owner waiting on a new electrical connection (solar, EV charger, expansion), ask your utility for a written timeline early.
+
+        StateThis is the one where states genuinely have an unused option: forming a real multi-state bulk-purchasing consortium for transformers — something we could not confirm exists anywhere yet. A governors' coalition or state utility-commission association could be first.
+
+        FederalThe Senate should vote on the Electric Supply Chain Act; DOE should finish its review (public comments closed July 15, 2026) of whether its efficiency rules still risk worsening the single-supplier steel bottleneck; Congress could fund the $1.2 billion industry request pending since January 2024.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — nearly all new capacity doesn't arrive until 2027–2030.
+
+      
+
+      ROOT FIX
+        The literal root cause, confirmed unaddressedCleveland-Cliffs remains the only U.S. maker of the traditional steel used in transformer cores (grain-oriented electrical steel), and just won a $400 million sole-source Department of War contract that confirms — rather than fixes — its monopoly. Its new Weirton, WV plant assembles transformers using that same limited steel supply; it doesn't make more steel. A separate $1.2 billion Alabama plant from ArcelorMittal, sometimes cited as a fix, actually makes a different, non-grain-oriented steel used for electric motors — not usable in transformer cores at all. As of today, zero new domestic capacity for the actual bottleneck material has been announced.
+
+        The nearest thing to a structural fix that's realNuclear "small modular reactors" are sometimes floated as a grid-capacity fix, but the furthest-along U.S. project (TerraPower, Wyoming) isn't targeting completion until 2030, so this doesn't touch today's or even 2027's shortage. The honest near-term structural fix is workforce and steel capacity, not new technology.
+
+        Why "just pass permitting reform" doesn't fully solve this eitherThe permitting bill stuck in the Senate (see "How well government runs" below) is a NEPA/environmental-review reform bill, not a transmission or manufacturing-siting bill — it wouldn't speed up a new steel mill's approval process in any special way, and it wouldn't touch the underlying single-supplier problem at all.
+
+        Bottom line: every "fix" discussed publicly — tariffs, assembly plants, DPA funding — works around the actual bottleneck (one steel supplier) rather than fixing it. The literal root-level solution — a second domestic maker of grain-oriented electrical steel — has zero confirmed investment behind it as of this writing.
+
+      
+
+      
+
+    
+
+    
+      5. Health & disease
+
+      Two outbreaks are spreading right now: a lettuce-linked parasite that has sickened 9,481 people, and measles, which has infected 2,566 people this year, mostly among the unvaccinated.
+
+      
+      DRILL
+        Full storySee the cyclospora and measles boxes at the top of this page. The cross-cutting thread: both outbreaks expose the same structural weak point — under-resourced inspection and surveillance systems (FDA import inspectors, CDC funding to states) — at the same moment HHS leadership itself has sent mixed public signals on vaccines during an active measles outbreak.
+
+        Who's responsibleFDA, CDC, and Taylor Farms de Mexico for cyclospora; state health departments, CDC, and HHS Secretary Robert F. Kennedy Jr. for measles.
+
+      
+
+      TO DO
+        LocalCheck FDA recall lists; verify your family's MMR vaccination records.
+
+        StateCoordinate quickly with CDC on case classification; run targeted catch-up vaccination campaigns.
+
+        FederalStronger FDA import inspection; consistent CDC/HHS vaccine messaging.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — both outbreaks active.
+
+      
+
+      ROOT FIX
+        The rule that would have caught this faster doesn't apply yetThe FDA finalized a real structural fix back in 2022 — a rule requiring fast, digital, shareable tracking records for high-risk foods including leafy greens — but FDA pushed its compliance deadline back 30 months, from January 2026 to July 2028, citing industry unreadiness. Investigators traced this outbreak the old way: paper records and manual calls, which is part of why it took so long to name a source.
+
+        The inspection gap behind the outbreak itselfThe Taylor Farms de Mexico plant at the center of this outbreak hadn't been inspected by the FDA since 2019 — a seven-year gap. That's not unusual: the FDA has inspected only about 4.5% of the roughly 47,000 foreign food facilities that supply the U.S. since 2023, and foreign inspections fell below 1,000 in 2025, a historic low, with the agency's own food-safety division about 20% understaffed.
+
+        The leadership vacuum on top of the funding gapCDC has had no permanent, Senate-confirmed director since August 2025, when Susan Monarez was fired 29 days into the job over a vaccine-policy dispute; NIH's director has been running CDC on the side since February 2026. FDA's commissioner resigned in May 2026. The FY2026 budget request would cut CDC's overall budget by more than half, with food-safety surveillance (the system that first flags outbreaks like this one) narrowed from tracking 8 pathogens down to 2.
+
+        Bottom line: the structural fix for faster outbreak response — the digital traceability rule — exists on paper but doesn't take effect until 2028, and the agencies meant to catch problems like a 7-year-uninspected plant are simultaneously losing staff, budget, and permanent leadership.
+
+      
+
+      
+
+    
+
+    
+      6. Household finances
+
+      The economy lost jobs instead of gaining them in July, and a survey of how confident people feel about their money just hit one of its lowest points in years. Rent and home insurance are both getting pricier too.
+
+      
+      DRILL
+        Full storySee the jobs and consumer-sentiment boxes at the top of this page for the detail on who's responsible and what's ahead. Layer on top: a deepening national rental-affordability crisis and insurers pulling out of wildfire- and flood-exposed markets in states like California and Florida.
+
+      
+
+      TO DO
+        LocalIf your utility bill jumped, find your state's Consumer Advocate or Office of the People's Counsel and file a rate-case comment.
+
+        StateExpand insurance "last resort" plans and mitigation-credit programs for fire/flood-zone homeowners.
+
+        FederalThe Fed's September decision is the main national lever.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT.
+
+      
+
+      ROOT FIX
+        Housing: real reform, wrong level of government to fix it fastGenuine structural zoning reform is happening — Kansas, Idaho, Virginia, Wyoming, Georgia, and California (with a major statewide law, SB 79) all passed real changes in 2025-2026 allowing more housing by right. But the federal government has limited constitutional power over local land use, so the one federal housing bill that passed in July 2026 explicitly doesn't preempt local zoning and creates only a small $200 million/year fund — described by analysts as "modest."
+
+        Healthcare costs: the bigger fix is still just a proposalCongress passed pharmacy-middleman (PBM) reform in February 2026, but it doesn't take effect until 2028-2029. The more direct fix for rising costs — paying hospitals the same rate regardless of where a service happens, called "site-neutral" payment — is still just a proposed federal rule as of July 2026, not law.
+
+        Wages: the gap is real, and the policy tools are stalled or reversingWorker productivity has grown roughly 93% since 1979 while typical pay has grown about 34% (a widely-cited gap, though some economists dispute the exact size). The federal minimum wage has been frozen at $7.25 since 2009, and a federal rule banning noncompete agreements — which can suppress wages by limiting job mobility — was thrown out by a court and formally repealed in February 2026.
+
+        Bottom line: the state-level housing reforms are the one genuinely encouraging root-level story here. Everything else — healthcare payment reform, the minimum wage, deficit-driven borrowing costs — is either years from taking effect or moving backward.
+
+      
+
+      
+
+    
+
+    
+      7. Factories & manufacturing
+
+      Companies are investing more in computer chips and power equipment than ever, but they keep running into the same parts and worker shortages listed above. This is also today's clearest good-news story.
+
+      
+      DRILL
+        The genuine bright spotFactory orders are actually booming: the first half of 2026 saw $3.44 billion in machine-tool orders, up 36% from a year earlier — the strongest half-year since records began in 1998. The main U.S. manufacturing activity index hit its highest reading in over four years in July, and its jobs measure grew for the first time in 33 months.
+
+        But shipbuilding is a real crisisThe U.S. has only 8 shipyards capable of building large vessels, versus a Chinese shipbuilding industry estimated at well over 200 times U.S. capacity. The Navy's most important new submarine program, the Columbia-class, is now projected to cost $311 billion over its lifetime and is running at least 18 months behind schedule.
+
+        Computer chips: behind schedule, not defunded19 companies hold $30.7 billion in federal manufacturing awards (the CHIPS Act); none has been publicly rescinded. Intel's flagship Ohio factory, once meant to open in 2026, now won't produce chips until 2030–2032 — largely due to a shortage of skilled workers, the same story as shipbuilding and transformers.
+
+        The common threadThe construction and manufacturing trades need roughly 349,000 and 3.8 million new workers respectively over the next several years, but for every 5 skilled tradespeople retiring, only 2 replacements are entering the field.
+
+        Who's responsible / who can fix itCommerce Secretary Howard Lutnick (CHIPS Act, shipbuilding trade deals); acting Navy Secretary Hung Cao and Congress (shipbuilding). A real fix is underway for shipbuilding specifically: South Korea committed $150 billion in U.S. shipbuilding investment, and a partnership center opened in Washington in July 2026. A bipartisan bill, the SHIPS for America Act, remains stuck in committee.
+
+        Watch for: whether the SHIPS for America Act gets a floor vote; Intel and Micron's ongoing factory construction timelines.
+
+      
+
+      TO DO
+        LocalCommunity college trades and manufacturing-technology programs are hiring pipelines right now — a real, immediate option for career changers.
+
+        StateExpand apprenticeship funding and partner with expanding manufacturers, as North Carolina and Georgia already have, to build training pipelines ahead of new factory openings.
+
+        FederalBring the SHIPS for America Act to a floor vote; keep CHIPS Act commitments funded without rescission.
+
+        Status: mixed as of Aug 15, 2026, 11:01 AM PDT — factory orders genuinely improving; shipbuilding and chips still behind schedule.
+
+      
+
+      ROOT FIX
+        No one is actually connecting the dotsShipbuilding, semiconductors, transformers, and steel are each run through separate federal programs with no shared strategy or budget authority. Multiple bills to create a unified national manufacturing strategy (the Streamlining American Manufacturing Strategy Act, a National Manufacturing Advisory Council) are sitting in Congress unpassed — even the semiconductor industry itself has publicly asked for "more robust, strategic industrial policy," implicitly admitting none exists yet.
+
+        The apprenticeship "expansion" is mostly a relabelingThe Department of Labor is consolidating 11 separate workforce programs into one block grant that requires only 10% to go to apprenticeships — about $296.6 million, just $11 million more than current spending — while cutting roughly $1.6 billion elsewhere, including eliminating Job Corps entirely. This is being marketed as a skilled-trades investment; the net numbers say otherwise.
+
+        The scoreboard America is actually losingChina's total research spending passed America's for the first time in 2024 ($1.03 trillion vs. $1.01 trillion, adjusted for cost differences) and has been growing three times faster every year for two decades. The administration's next budget proposes cutting non-defense research funding further.
+
+        Bottom line: the factory-order boom is real, but it's happening without a unified strategy connecting the industries that actually need one, a workforce investment that's genuinely growing (versus being reshuffled), or a research-funding trajectory that's keeping pace with China's.
+
+      
+
+      
+
+    
+
+    
+      8. Banking & money markets
+
+      The short-term lending market that banks use to manage cash day-to-day is showing early stress signals ahead of the Federal Reserve's next big interest-rate decision in September.
+
+      
+      DRILL
+        Real but contained stressThe Treasury Department's own advisory committee flagged a projected $1.45 trillion funding shortfall for 2027–2028 under current borrowing plans, and Treasury Secretary Scott Bessent has reportedly pushed the Federal Reserve to widen an emergency dollar-lending tool to help stabilize Japan's currency — an unusual use of Fed tools that suggests real strain in global dollar funding.
+
+        The Fed's own splitAt its July 29, 2026 meeting, the Fed held interest rates steady, but three of its own regional bank presidents (Cleveland, Minneapolis, Dallas) publicly dissented, wanting a rate hike instead — one of the most significant splits in years. New Fed Chair Kevin Warsh held rates steady but signaled he's open to moving: "There is no soft implicit target, not on this committee's watch."
+
+        Cities and banks under real strainAt least 20 of the 25 largest U.S. cities reported budget gaps this year; Chicago, Los Angeles, San Francisco, and Washington D.C. all had credit downgrades in the past year and a half. Commercial real-estate loans packaged into securities are going unpaid at a rate that jumped noticeably in early 2026, and farm-bank loan delinquencies hit their highest level since 2021.
+
+        Who's responsible / who can fix itThe Federal Reserve (Chair Kevin Warsh) for interest rates and emergency lending tools; Treasury Secretary Scott Bessent for federal borrowing plans; city mayors and state legislatures for municipal budget gaps; FDIC Chair Travis Hill for bank supervision.
+
+        Watch for: the Fed's September 16–17, 2026 meeting, and Chair Warsh's late-August Jackson Hole speech.
+
+      
+
+      TO DO
+        StateState treasurers can keep extra reserves on hand for school districts and cities in case of a liquidity squeeze.
+
+        FederalThe Fed's September 16–17 rate decision is the main lever.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — contained for now, worth watching.
+
+      
+
+      ROOT FIX
+        The structural driver behind rising borrowing costsA Yale Budget Lab analysis estimates that federal deficit-financed legislation since 2015 has pushed long-term Treasury yields up by roughly a full percentage point, adding an estimated $2,500 a year to the typical mortgage and smaller but real amounts to auto and small-business loans. This is a single model, not a universally agreed figure, but the direction is not seriously disputed: no bipartisan deficit-reduction package has real momentum in 2026, and the most recent major tax-and-spending law is projected by independent budget scorers to add to the deficit, not shrink it.
+
+        Why this connects back to almost everything aboveThe same federal borrowing pressure shows up in the repo-market strain and Treasury funding-shortfall projections described in the drill-down above — it's one structural story wearing several different masks across this briefing.
+
+        Bottom line: there is no real structural fix in motion here — the deficit trajectory that feeds elevated borrowing costs is currently getting worse, not better, by the government's own budget scorers' estimates.
+
+      
+
+      
+
+    
+
+    
+      9. Science & new technology
+
+      Companies are pouring record money into AI and the data centers that run it — genuinely impressive, but it's also now the single biggest reason the power grid and electricity fees are under strain.
+
+      
+      DRILL
+        The scaleThe five biggest tech companies are on pace to spend $660–690 billion combined on AI and data centers in 2026 alone — roughly double what they spent in 2025. A Federal Reserve governor has publicly cited $1.5 trillion in total announced data-center plans nationwide.
+
+        The Fed itself is split on how worried to beOne regional Fed president says this isn't "a bubble kind of situation"; another explicitly worries the AI industry is becoming "another too-big-to-fail"; a third notes many big spending "commitments" are still just announcements, not built assets. Senate Democrats have formally asked for a financial-stability investigation into over $1 trillion in AI-related debt, warning it's increasingly financed through complex, hard-to-see borrowing.
+
+        The direct household impactIndependent analysts calculate AI data centers are adding $25–30 a month to average electric bills in the PJM region alone, totaling roughly $16 billion.
+
+        Federal research funding survived, but execution lagsCongress rejected the White House's proposed 40% cut to NIH and other deep science-funding cuts, and actually raised NIH funding slightly this year — but reporting says money Congress already approved isn't reaching NIH, NSF, and NASA programs quickly, and two of the three major science agencies (NSF and DOE's Office of Science) currently lack permanent, Senate-confirmed directors.
+
+        Who's responsible / who can fix itThe hyperscale tech companies for the spending; the Federal Reserve for financial-stability oversight; OSTP Director Michael Kratsios for federal science-policy direction; agency budget offices for the slow release of already-approved funds; the Financial Stability Oversight Council, which Senate Democrats asked to investigate AI debt risk (outcome not yet public).
+
+        Watch for: the next round of hyperscaler earnings calls (late October/November 2026), and September 30, 2026, when this year's funding law and a new budget fight collide.
+
+      
+
+      TO DO
+        FederalFSOC should complete and publish its review of AI-debt financial-stability risk; the Senate should confirm pending NSF and DOE Office of Science director nominees; agencies should release already-appropriated science funding faster.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — genuinely disputed even within the Fed.
+
+      
+
+      ROOT FIX
+        The one structural fix actually underway — and how far it really is"Co-locating" data centers with their own dedicated power plants, so they stop drawing from the shared grid entirely, is a genuine structural fix, and it's happening: roughly 59 projects with about 90 gigawatts of dedicated generation have been announced, over 90% of them since January 2025. But only about 2 gigawatts — roughly 2% — was actually operating as of mid-2026. Permitting is the holdup: New Mexico blocked a gas pipeline for one major project, New Jersey delayed air permits for another. The gap between what's announced and what's built is the real story.
+
+        The dependency underneath the dependencyEven AI chips themselves depend on critical minerals China dominates — roughly 70% of global mining and 90% of refining. This year's U.S. response has mostly been trade deals (an $8.5 billion rare-earths agreement with Australia) rather than new domestic processing plants; one industry executive estimated matching China's processing capability could take a decade.
+
+        Bottom line: co-location is the real structural answer to AI's grid problem, but it's roughly 2% delivered against what's been announced — worth watching as the single most important number in this entire system over the next two years.
+
+      
+
+      
+
+    
+
+    
+      10. How well government runs
+
+      The White House used emergency wartime powers to try to speed up transformer manufacturing — proof government can move fast when it decides to. Most other permitting and hiring, though, remains slow.
+
+      
+      DRILL
+        The federal workforce has shrunk dramaticallyBy some counts, the federal civilian workforce is now around its lowest level since the 1960s, with a net loss of roughly 280,000 positions since September 2024 — hitting the Education Department, EPA, IRS, USAID, and other agencies hardest. Some reporting suggests hiring has quietly restarted at a number of agencies in recent months.
+
+        A real, working example of speedThe April 2026 transformer emergency order (see the "Roads, grid & repairs" box above) shows the executive branch can act decisively when it wants to — signed and funded within roughly the same window the crisis became visible, even if the funding level itself is disputed as too small.
+
+        Permitting reform is genuinely stuckThe House passed a bill in December 2025, but the Senate went on its August recess without a deal, and the bill's own lead sponsor says "significant issues remain unresolved." One think tank estimated only 20–30% odds of a real permitting deal passing this year.
+
+        Everything converges on one dateSeptember 30, 2026 — when this year's government funding runs out, a rule blocking a controversial NIH funding-cut policy expires, and the target date for a permitting deal all land simultaneously.
+
+        Who's responsibleOMB Director Russell Vought and OPM Director Scott Kupor for federal workforce policy; Senate leadership and the lead permitting negotiators (Senators Lee, Armstrong, Wicker, Whitehouse, Heinrich) for whether a deal gets done.
+
+        Watch for: September 30, 2026 — the single most load-bearing date in this entire briefing.
+
+      
+
+      TO DO
+        FederalCongress needs to resolve the September 30 funding deadline without another shutdown, and permitting negotiators need to close remaining gaps before then.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — multiple deadlines converging September 30.
+
+      
+
+      ROOT FIX
+        The workforce rules in motion are moving the wrong wayNo proposal to rebuild federal hiring capacity — better pay scales, faster hiring authority — is currently advancing. What is moving are two changes that make the workforce less stable, not more: a rule reclassifying large numbers of career staff as at-will employees with fewer protections, and a separate rewrite of layoff rules that would replace seniority-based protection with performance-point rankings. Neither addresses the actual attrition problem touching the Forest Service, FDA, and DOE throughout this briefing.
+
+        Why the permitting fight isn't just red tapeThe Senate permitting bill isn't stuck on drafting details — it's a real disagreement about power. Critics say its "permit certainty" language would lock in this administration's fossil-fuel approvals while blocking future reversal of its de facto freeze on wind and solar permits, and it includes no transmission-buildout provisions at all. Even the White House is reportedly unenthusiastic, preferring to act through executive orders instead of a law that would bind future administrations too.
+
+        Bottom line: "how well government runs" isn't primarily a competence problem right now — it's a structural one, where the rules currently being written actively reduce future hiring stability, and the permitting standoff reflects a real fight over energy policy, not a fixable technicality.
+
+      
+
+      
+
+    
+
+    
+      11. Trust in institutions
+
+      The Justice Department, the federal agency in charge of prosecuting crimes, is pursuing charges against the president's political opponents and a nonprofit foundation — which raises real questions about whether the justice system is being used fairly.
+
+      
+      DRILL
+        Leadership just changedAttorney General Pam Bondi was fired in April 2026; her successor, Todd Blanche (Trump's former personal defense attorney), was confirmed by the Senate just one week before this briefing, on August 8, 2026, by a narrow 50–49 vote — two Republicans (Susan Collins, Lisa Murkowski) joined all Democrats in voting no.
+
+        The Comey case is more complicated than "thrown out"His original 2025 indictment was dismissed in November 2025 because the prosecutor who brought it, Lindsey Halligan, was ruled to have been unlawfully appointed. But DOJ has since brought Comey up on a completely separate, new charge — over a 2025 social-media post some read as a threat against the President — now being challenged in court on First Amendment and "vindictive prosecution" grounds. A legal expert called the underlying post "clearly protected speech."
+
+        The Open Society Foundations investigation has not produced chargesDOJ officials have directed U.S. Attorneys in at least seven states to prepare potential cases — including for material support of terrorism and arson — but no indictment has been filed, and OSF says the investigation has produced no actual evidence of wrongdoing.
+
+        Real institutional pushback existsMore than 100 DOJ lawyers have reportedly resigned citing political interference; a bar-association ethics complaint was filed against the original Comey/James prosecutor (Virginia's bar reportedly declined to act on it); and DOJ itself has proposed a rule limiting state bar associations' ability to discipline its own attorneys.
+
+        Who's responsible / who can fix itAttorney General Todd Blanche and the specific U.S. Attorneys directing these cases; federal courts remain the primary active check. Congressional oversight (Senate Judiciary Democrats have pending unanswered requests) and, ultimately, voters.
+
+        Watch for: September 15, 2026 — the federal appeals court hearing that will decide whether the original Comey/James prosecutions can be revived.
+
+      
+
+      TO DO
+        StateState attorneys general can raise formal concerns, as California's already has; state bar associations retain authority over individual prosecutors' conduct.
+
+        FederalCongress holds oversight authority; courts are actively adjudicating the core legal questions.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — no OSF charges filed; Comey's new case pending; appeals hearing set for Sept 15.
+
+      
+
+      ROOT FIX
+        Structural reform exists only as an unintroduced ideaThe one proposal aimed at insulating DOJ prosecutorial decisions from White House political direction — requiring written justification for any charging-decision instructions from the White House — was announced by two lawmakers in September 2025 as a framework, not an actual bill introduced in Congress. It has no committee action and, in a Republican-controlled Congress, essentially no path to passage.
+
+        The trend is the opposite of reformDOJ itself has proposed a rule limiting state bar associations' ability to discipline its own attorneys — moving toward less outside accountability for prosecutors, not more, at the same moment its prosecutorial choices are under the most public scrutiny in years.
+
+        Bottom line: there is currently no realistic legislative path to the kind of structural reform that would prevent this pattern from recurring under any future administration, of either party. The courts — not Congress — remain the only active check.
+
+      
+
+      
+
+    
+
+    
+      12. Military & national security
+
+      The war with Iran, which started in February, is now six months old. One aircraft carrier's crew has been at sea for over 260 days straight with reported food, water, and mental-health problems, and officials are talking about blocking a key oil shipping route indefinitely.
+
+      
+      DRILL
+        Longer than promisedTrump initially suggested the war would last four to five weeks; it's now in its sixth month. Casualty figures are contested and vary widely by source, but run into the thousands on the Iranian side.
+
+        The Hormuz claim is rhetoric so far, not formal actionTrump has said he will "pretty soon" declare the Strait of Hormuz U.S. territory, but no legal instrument has done so. A real naval blockade has been operating since April 2026, cutting shipping traffic through the strait to a small fraction of normal. U.S. allies have largely declined to help patrol it — Germany's defense minister asked what "a handful of European frigates" could do that the U.S. Navy can't.
+
+        USS Abraham LincolnOver 260 days at sea with reported food, water, and mental-health problems, including sailors reportedly going overboard — which the Navy's official statement disputes characterizing as an "increase," without detailing what actually happened. USS George Washington is now in transit to relieve it.
+
+        The steam-catapult reversalOrdered by presidential memorandum on August 13, 2026 — two days before this briefing — reversing a $1.2 billion, already half-built launch system on the next new carrier. Naval experts call the decision confusing given the current electromagnetic system has logged nearly 37,000 successful launches on the newest carrier; no steam catapult has been built in over 20 years, so restarting that supply chain adds its own cost and delay.
+
+        Congress has voted to end this, without effectThe House passed resolutions directing the President to end the war twice; the Senate passed its own version 50–48 in June, with four Republicans crossing over. These have no legal force. Congress's real remaining lever is funding, where a $95 billion package barely passed the House by a single vote, 216–214.
+
+        Who's responsible / who can fix itThe President holds war-making authority; Defense Secretary Pete Hegseth and acting Navy Secretary Hung Cao for operational decisions; Congress for funding, which it has continued to approve despite bipartisan unease.
+
+        Watch for: whether the funding package advances in the Senate, whether reported diplomatic progress produces a real ceasefire, and the Navy's 60-day deadline (from August 13) to submit its catapult-reversal implementation plan.
+
+      
+
+      TO DO
+        LocalIf you have a family member deployed, use the Fleet and Family Support Center and Military OneSource directly rather than waiting on news coverage.
+
+        FederalCongress holds the funding lever and has so far continued to approve it despite bipartisan unease; Armed Services Committees have demanded more transparency on strategy and munitions stockpiles.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — sixth month of a war originally promised to last weeks.
+
+      
+
+      ROOT FIX
+        No structural check on how wars like this start or continueNo bill to modernize the 1973 War Powers Resolution — for instance, automatic funding cutoffs or a fast-track repeal mechanism — has real momentum in 2026. What exists instead are symbolic, non-binding resolutions, which the administration has publicly called meaningless, and which have not changed the war's course.
+
+        The one real structural reform in motion wouldn't have stopped what just happenedThis year's defense policy bill does include genuine acquisition-reform provisions — giving program managers more flexibility, repealing dozens of outdated regulations — but House and Senate versions are still being reconciled. And critically, neither version would have applied to the carrier catapult reversal, because that was a direct executive order issued outside the acquisition process entirely, not a decision the reform process governs.
+
+        Bottom line: both the war's duration and the abrupt weapons-program reversal share the same root cause — a structural gap in Congress's practical ability to check decisions made unilaterally by the executive branch, and nothing currently moving through Congress closes that gap.
+
+      
+
+      
+
+    
+
+    
+      13. Population, jobs & schools
+
+      July's surprise job losses are an early warning sign for whether the country will have enough skilled workers — electricians, welders — to rebuild the power grid in the years ahead.
+
+      
+      DRILL
+        The labor force itself is shrinkingLabor force participation has fallen to around 61.4% — described as the lowest level in roughly 50 years outside the COVID pandemic — driven mainly by aging baby boomers retiring, falling birth rates producing fewer young workers, and tighter immigration reducing a historically high-participation group.
+
+        This lands hardest exactly where the country needs workers mostConstruction and manufacturing trades need hundreds of thousands to millions of new workers this decade, but for every 5 tradespeople retiring, only 2 replacements enter the field — the same shortage underlying the shipbuilding, transformer, and chip-factory delays described elsewhere in this briefing.
+
+        Federal investment exists but is modest relative to the gapThe Department of Labor announced $145 million for apprenticeships in January 2026, aiming for 1 million active apprentices nationally — spread across every trade, not targeted at the grid/energy workforce specifically.
+
+        Who's responsible / who can fix itThis is largely structural and demographic, not any single official's doing. The Department of Labor administers apprenticeship funding; state community college systems run much of the actual training. Expanding funding specifically targeted at grid/energy trades would directly address several other problems in this briefing at once.
+
+        Watch for: whether Congress or DOL creates funding specifically earmarked for grid/energy trades.
+
+      
+
+      TO DO
+        LocalCommunity college trade and apprenticeship programs are a direct, immediate option for career changers.
+
+        StateFund targeted apprenticeship programs tied specifically to grid and energy trades, not just general construction.
+
+        FederalExpand and specifically target apprenticeship funding at the grid/energy workforce shortage touching transformers, shipbuilding, and chip factories all at once.
+
+        Status: unresolved as of Aug 15, 2026, 11:01 AM PDT — structural, decade-scale problem.
+
+      
+
+      ROOT FIX
+        The fastest lever is currently pointed backwardImmigration is the quickest way to add workers to a shrinking labor force, and 2026 policy is moving the opposite direction: a new $100,000 annual fee on new skilled-worker visas, a lottery reweighted away from newer workers, and tighter post-graduation work rules. The foreign-born labor force has already shrunk by roughly 1.1 million people since January 2025. The one visa category most relevant to skilled trades remains capped at just 85,000 people a year nationally — too small to matter even if fully used.
+
+        "GI Bill for trades" doesn't exist yet, and the closest thing has a fraud problemNo 2026 proposal reaches the scale implied by a national trades-education program. The one bill marketed similarly only expands benefits for existing military veterans, not the broader workforce. And a recent investigation found roughly $300 million in existing GI Bill education funds have been drained by predatory, low-quality trade schools — undercutting trust in the one channel that does exist.
+
+        Family policy is real, but too small and scattered to move the birth rateA handful of states (Delaware, Minnesota, Maine) are launching paid family leave in 2026, and New Mexico now offers free universal childcare — genuine, welcome policy. But nothing at this scale, done state-by-state, is large enough to meaningfully shift the national birth-rate trend that's shrinking the future workforce.
+
+        Bottom line: of the three fastest levers on labor-force size — immigration, family policy, and trades education — one is actively contracting, one is too small and scattered, and one doesn't exist yet at meaningful scale.
+
+      
+
+      
+
+    
+
+    
+      14. What the news covers
+
+      Some of today's most important facts — the record-low reservoirs, the years-long wait for grid equipment, the real story behind July's jobs numbers — got far less coverage than louder political and military news.
+
+      
+      DRILL
+        Heavy, daily coverageThe Iran war (CNN and Al Jazeera both run live-updating daily blogs) and DOJ prosecutions of political figures (multiple outlets run standing trackers) — both genuinely important, both correctly prominent.
+
+        Real, but noticeably lighter coverageThe Colorado River reservoir record low got a real news cycle in outlets like CNN in early August, but as a single story, not sustained daily coverage the way Iran has. Researchers who study Colorado River water policy have said they see real gaps in how thoroughly it's covered — enough that a group of journalists and academics recently formed a "Colorado River Collaborative" specifically to fix that.
+
+        Almost no mainstream coverage at allThe transformer shortage appears to be covered almost entirely in trade and industry press. We could not find a single recent story on it from the New York Times, Washington Post, or CNN, despite it touching nearly every other system in this briefing.
+
+        The jobs report splitThe headline number (−23,000 jobs) got wide coverage, but the more consequential detail — May and June's earlier "good" numbers quietly revised down by a combined 103,000 — mostly showed up in finance-focused outlets, not general news.
+
+        Who's responsibleNo single editor's decision — this is a structural pattern where stories with a clear daily news hook (war, court fights) get sustained coverage, while slow-moving structural stories (reservoirs, supply chains, data revisions) get one cycle and move on.
+
+        Watch for: whether any major outlet picks up the transformer shortage as an ongoing story, given how central it is to the AI/energy story everyone is already covering.
+
+      
+
+      TO DO
+        As a readerSeek out trade press and regional/public radio for structural stories — that's often where the real detail lives before it reaches national headlines.
+
+        As a local outletRegional and public radio stations are already doing some of the best coverage of slow-moving stories like the Colorado River — worth amplifying.
+
+        As a national outletThe transformer shortage and the jobs-revision detail are sitting right there, sourced and ready, for anyone who wants to cover them.
+
+        Status: ongoing as of Aug 15, 2026, 11:01 AM PDT — this is a standing audit, not something that "resolves."
+
+      
+
+      ROOT FIX
+        The industry that used to catch slow stories has been guttedThe number of local journalists per capita nationally has fallen 81% since 2002. Seven in ten counties are now below the (already-diminished) national average, and roughly 8 in 10 counties lack any dedicated local coverage of health, environment, or transportation — exactly the beats that would catch stories like reservoir levels or transformer shortages before they became a crisis. One estimate puts the cost of this locally at $1.1 billion a year in higher municipal borrowing costs alone, from reduced public accountability.
+
+        The federal fix is stalled; the real activity is small and localA federal bill to fund local journalism has sat in Congress without a floor vote. The real, if modest, momentum is state-by-state — New York committed $72 million over five years, Illinois distributed $4.3 million in tax credits in 2026 — nowhere near the scale of what's been lost nationally.
+
+        Bottom line: this briefing exists partly because the institution that used to do this — a robust local press — has shrunk by four-fifths since 2002, and nothing currently funded is close to rebuilding it.
+
+      
+
+      
+
+    
+
+  
+
+  Two Ways to Read Today
+
+  
+    What's breaking or straining
+Wildfires; a power grid running hot; reservoirs at record lows; two disease outbreaks; a surprise drop in jobs and confidence; insurance companies pulling out of risky areas; sailors stretched thin on a Navy ship.
+
+    What's being built or decided
+A push to make more grid equipment in America; a wave of new (mostly gas-fired) power plants; huge new AI investment; a decision to change how future aircraft carriers launch jets; the Justice Department expanding who it's willing to prosecute. Each of these is also a long-term choice about what kind of country we're building, not just a quick fix.
+
+  
+
+  What You Can Actually Do This Week
+
+  
+    Live somewhere fire-prone? Clear brush and dry plants at least 100 feet from your house this week, and make sure your phone can actually receive your county's evacuation alerts.
+
+    Live in the mid-Atlantic or another area with grid trouble? Ask your power company about a "demand response" program — they pay you to use less power during emergencies, instead of you finding out the hard way.
+
+    Live near the Colorado River (Southwest states)? Check if your local water company offers rebates for replacing grass lawns or fixing leaks — many people never claim money that's already set aside for this.
+
+    Buying bagged lettuce or salad? Check FDA.gov's recall list before you buy, and if you've had diarrhea for more than a week, specifically ask your doctor to test for cyclospora — it's not part of a routine test.
+
+    Utility bill jumped? Every state has an office (often called a "Consumer Advocate" or "Office of the People's Counsel") whose whole job is to fight rate increases on your behalf. Most people never know it exists — look yours up.
+
+    Insurance company dropped you or raised your rate in a fire or flood zone? Call your state's insurance commissioner's office — many states have backup insurance plans or discounts for fireproofing your home.
+
+    Have a family member deployed in the military? The Fleet and Family Support Center and Military OneSource both have direct phone lines for support — use them, don't wait to hear about problems from the news.
+
+    Considering a career change? Community college trade and apprenticeship programs in welding, electrical work, and manufacturing technology are hiring pipelines right now, tied directly to the worker shortages described throughout this briefing.
+
+    Everyone: when you hear "the unemployment rate went down," ask what else moved — this month it fell partly because people stopped looking for work, not only because more people got hired.
+
+  
+
+  Quick Glossary
+
+  Terms used above, defined once so you don't have to look them up.
+
+  
+    PJMThe company that operates the electric grid and wholesale power market for 67 million people across 13 mid-Atlantic and Midwest states plus Washington, D.C.
+
+    Capacity price / megawatt-dayA fee paid to power plants to guarantee they'll have electricity ready during high-demand emergencies — separate from, and smaller in its effect than, the per-kilowatt-hour rate on your bill.
+
+    CyclosporaA microscopic parasite that spreads through contaminated food or water, most often linked to fresh produce, and causes prolonged watery diarrhea.
+
+    Defense Production Act (DPA)A wartime-era law that lets the president order companies to prioritize making certain products — used here to try to speed up U.S. transformer manufacturing.
+
+    Repo marketA market where banks borrow cash from each other overnight using bonds as collateral — one of the plumbing systems that keeps the whole financial system liquid day to day.
+
+    Consumer sentiment indexA monthly survey score (0–100+) of how confident ordinary people feel about their own finances and the broader economy.
+
+    FERCThe Federal Energy Regulatory Commission — the federal agency that must approve changes to wholesale power-market rules, like PJM's proposed data-center fix.
+
+    Electrical steel (GOES / amorphous)The special steel used inside every transformer core. The U.S. has exactly one domestic maker of the traditional kind and one of the more efficient alternative — the root of the transformer shortage.
+
+    FSOCThe Financial Stability Oversight Council — a group of federal regulators (Treasury, Fed, FDIC, and others) that watches for risks big enough to threaten the whole financial system.
+
+    Interconnection queueThe waiting line of proposed power plants and batteries seeking permission to connect to the grid. Roughly 2,060 gigawatts are stuck in it nationally — a bigger structural bottleneck than any single equipment shortage.
+
+    Co-locationBuilding a data center next to its own dedicated power plant instead of drawing from the shared public grid — a real structural fix for AI's grid strain, though only about 2% of announced projects are actually running this way so far.
+
+    FSMA Rule 204A 2022 FDA rule requiring fast, shareable digital records to trace high-risk foods like leafy greens back to their source. Its compliance deadline was pushed from January 2026 to July 2028, so it wasn't in effect during the cyclospora outbreak.
+
+  
+
+  What We Might Be Missing
+
+  
+    No system went completely uncovered today, but population/jobs/schools and science/technology got the thinnest treatment relative to how deep they deserve. The reservoir story was missing from our first draft simply because it hasn't made big headlines — not because it's unimportant. Right now, decisions moving through Congress and the courts include a federal water and energy spending bill, a request for $1.2 billion to help American transformer factories expand (not yet funded), the Electric Supply Chain Act awaiting a Senate vote, and ongoing appeals in cases against the president's political opponents. The test we hold ourselves to: what would look unforgivable to have missed, six months from now? Our answer today — that reservoirs supplying 40 million people hit a record low the same month a strained power grid charged power plants eleven times its normal emergency fee, and the public response was a press release, not a real plan connecting water and power together.
+
+  
+
+  Sources: U.S. Forest Service · National Interagency Fire Center · GovExec (USFS staffing) · PJM Interconnection · Ohio Capital Journal / Canary Media (PJM data-center plan) · FERC · U.S. Energy Information Administration · CDC Cyclosporiasis Outbreak Investigation & Measles Data (Aug. 13, 2026) · FDA · Food Safety News / CIDRAP / ProPublica / CBS News (Taylor Farms, FDA inspection gaps) · U.S. Bureau of Labor Statistics, Employment Situation (July 2026) · Federal Reserve · University of Michigan Surveys of Consumers (Aug. 2026) · U.S. Bureau of Reclamation, Post-2026 Colorado River Operations Final EIS (July 31, 2026) · Harvard Joint Center for Housing Studies · Fortune / PJM Independent Market Monitor · GAO · Department of Energy · IndustrialSage, Utility Dive, pv magazine USA (transformer supply chain) · Congress.gov (Electric Supply Chain Act, SHIPS for America Act, Aerial Firefighting Enhancement Act, Emergency Aircraft Act) · Governor Newsom's Office (Cal Fire C-130s) · Berkeley Lab "Queued Up 2026" (interconnection queue) · Cleanview (behind-the-meter data centers) · ITIF (R&D spending) · National Skills Coalition · Yale Budget Lab · CalMatters, Colorado Sun, KUNC (Colorado River funding) · CFR Global Conflict Tracker · GlobalSecurity.org · Navy Lookout · Military Times · ABC News, NPR, CBS News, CNN, Brennan Center (DOJ prosecutions) · Federal News Network (permitting, acquisition reform, civil service rules) · Rebuild Local News (local journalism data) · Philadelphia Inquirer, New Republic, Daily Kos (DHS aircraft) · KFF · Treasury Department · NY Fed · FDIC · Reuters · Al Jazeera · Bloomberg. The $50–$100/year figures above are our own rough estimates from dividing the $23B PJM figure across its customer base — not an official per-household number. Several figures in the deep-dive sections, especially in the ROOT FIX panels, come from a single source, a think tank, or an advocacy group, or conflict across sources; where that's true, we've flagged it in the text rather than presenting a disputed number as settled fact. All figures are best-available as of publication and will be revised as agencies update them.

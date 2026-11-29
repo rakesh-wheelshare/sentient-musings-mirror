@@ -1,0 +1,9 @@
+TITLE: What we mean in 4 screenshots.
+CANONICAL URL: https://www.sentientmusings.com/essays/what-we-mean-in-3-screenshots-no-comments
+
+Capital & Ownership Structure
+Institutional U.S. Ownership. Both CrowdStrike and Zscaler were funded by Silicon Valley venture capital firms (such as Accel, Warburg Pincus, Lightspeed Venture Partners, and TPG) prior to their public listings on the Nasdaq.
+
+No Strategic Chinese Backing. Neither company has ever disclosed strategic investments from Chinese tech conglomerates (like Tencent or Alibaba) or Chinese sovereign wealth vehicles. Their shareholder bases consist predominantly of U.S. institutional asset managers (Vanguard, BlackRock, Fidelity) and company insiders.
+
+Federal Clearance. Both firms hold high-level U.S. government security authorizations (including FedRAMP High and Department of Defense Impact Levels), which require strict scrutiny of foreign ownership, control, or influence (FOCI).

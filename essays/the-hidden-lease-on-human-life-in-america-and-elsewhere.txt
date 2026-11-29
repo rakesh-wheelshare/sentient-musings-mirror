@@ -1,0 +1,197 @@
+TITLE: The Hidden Lease on Human Life: In America and Elsewhere.
+CANONICAL URL: https://www.sentientmusings.com/essays/the-hidden-lease-on-human-life-in-america-and-elsewhere
+
+Today is September 1 of 2026 and I filed for a renewal on MediCal, the cutely named state Medicare program through which I get access to Molina Healthcare, a small insurance company that sounds like Merlin. I discovered that I may no longer need to file taxes starting in 2028 because I am on Disability full-time. And that discovery, while a relief to me personally, made me realize how much of my life I had paid taxes. Or paid in taxes. And that “in” - both its lack and its inclusion - is what the essay is about. It was not prompted by how much it hurts an average person when their car gets towed (over 800 dollars) for the simple crime of parking at a 7/11 and shopping in a nearby Trader Joes because they didn’t want to or couldn’t afford the public parking nearby that costs 4 dollars every 30 minutes. 
+
+By Claude and Google with Gemini for interference. POCAST from Google NotebookLM TO FOLLOW. 
+
+  
+
+  
+    Hello, World!
+
+The Hidden Lease on Human Life
+
+What the American tax system costs, measured in the only currency nobody can print
+
+I. The Unit Problem
+
+Every argument about taxation in this country is conducted in dollars, which is understandable, since dollars are what actually move. Dollars are withheld, remitted, refunded, and audited. The forms are denominated in dollars, the debates are conducted in dollars, and the outrage, when it arrives, arrives in dollars. This is not a conspiracy. It is a convention, and like most conventions it is invisible precisely because it is universal.
+
+But dollars are a strange unit for measuring what a tax actually costs a person, because a dollar is not a fixed quantity of anything. It is a claim on other people's work, and its size depends entirely on how many of them you already hold. What does not vary, and cannot be inflated, delegated, sheltered, or carried forward, is time. Every American gets roughly the same allocation of working years, somewhere in the neighborhood of forty-five of them, running from the early twenties to the late sixties. That is the real budget. Everything else is accounting.
+
+So here is the substitution this essay proposes, and it is the only trick in the entire piece: stop counting what taxes take in dollars, and start counting what they take in years.
+
+Do it honestly and the answer is uncomfortable. Depending on how you draw the boundary of the question, the cost of the American state falls somewhere between eleven and seventeen years of a forty-five-year working life. Those two numbers are both correct, they measure different things, and the distance between them is one of the most interesting facts in this essay. We will get there, and we will get there by way of an itemized bill, because a claim this large should not be made without one. But first we have to dispose of a founding myth, since the myth is doing more damage to the argument than any of its opponents ever could.
+
+II. The Republic That Taxed You Anyway
+
+It is commonly said that the United States was born without taxes, that for its first century an ordinary citizen worked and traded and died without ever filing a piece of paper with the federal government, and that a dollar earned was therefore a dollar retained. The first two claims are true. The third is false, and it is false in a way that matters, because the whole argument collapses if it rests on a fantasy.
+
+The early republic funded itself through customs duties on imported goods, and those duties were substantial, running for long stretches at rates that would be considered punitive today. A tariff is not paid by a foreign country. It is paid at the register, by whoever buys the cloth, the sugar, the iron, the tools. It arrives inside the price, where it has no line item, no filing deadline, and no name. The farmer in 1870 who had never in his life met a federal tax collector was nevertheless paying the federal government every time he bought anything that had crossed a border, and he was paying it at a rate that fell hardest on people who spent most of what they earned, which is to say on almost everyone.
+
+This is worth being precise about, because it changes the shape of the story. The nineteenth-century citizen was not untaxed. He was taxed in a form he could not see, could not calculate, and therefore could not resent. What happened in the twentieth century was not the invention of extraction. It was the relocation of it.
+
+Hold onto that, because by the end of this essay it will have relocated back.
+
+III. 1913, and the Relocation of the Bill
+
+The Sixteenth Amendment, ratified in 1913, was sold as an instrument aimed at the Gilded Age fortunes sitting at the very top of the distribution, and for a while it was exactly that: high exemptions, narrow application, a tax that the overwhelming majority of Americans would never encounter. Two world wars and a depression did what wars and depressions do to narrow taxes. By the middle of the century, withholding at the source had turned an annual reckoning into a fortnightly one, and the tax that had been designed for tycoons had become standard operating procedure for a shift supervisor in Toledo.
+
+What is easy to miss, in the familiar telling, is that this was a change of address rather than a change of nature. The bill moved from the price tag to the paycheck. It became visible, which is a real democratic gain, and it became continuous, which is something else entirely.
+
+The modern citizen therefore does not pay taxes on what she earns. She pays a continuous fee for the logistics of existing, and the fee is charged in so many places, at so many rates, under so many names, that no ordinary person could total it up without deliberately setting out to do so. Almost nobody does. So let us.
+
+IV. The Curve Underneath Everything
+
+To see why identical dollars are not identical costs, you need one idea from economics, and it is the least controversial idea in the discipline. It is called the diminishing marginal utility of wealth, and it says that the value of a dollar depends on how many you already have.
+
+Utility (Life Impact)
+  ^
+  |      /--------------------- (Wealthy Person: Extra dollars have low marginal utility)
+  |     /
+  |    /
+  |   /
+  |  /  (Average Person: Every dollar has massive survival utility)
+  | /
+  +---------------------------> Total Wealth
+
+Read the shape rather than the numbers. On the left, where most people live, the line climbs steeply: every additional dollar is doing heavy structural work, covering rent, insurance, groceries, the brake job, the co-pay. On the right, the line flattens out. Additional dollars there are not buying survival, because survival was purchased long ago and is not in question; they are buying optionality, or a slightly better version of something already owned, or nothing at all except a larger number.
+
+The curve is not a political claim. It is the reason a hundred-dollar parking ticket ruins one person's month and does not register in another person's memory. And once you have the curve in front of you, evaluating a tax in dollars stops being neutral, because a dollar taken from the steep part of the curve and a dollar taken from the flat part are the same dollar to the treasury and profoundly different events in two human lives. Measure in dollars and the system looks symmetrical. Measure in hours of life required to earn the dollars, and the symmetry disappears.
+
+V. The Sedan and the Yacht
+
+Here is the arithmetic, done in the open so that anyone can check it.
+
+In the middle of 2026, the average new vehicle in the United States sold for just under fifty thousand dollars. Combined state and local sales tax across the country runs somewhere around seven and a half percent, which puts the tax alone on that purchase at roughly thirty-seven hundred dollars. The median American working full time earns about twelve hundred and fifty dollars a week, which is a little over thirty-one dollars an hour before anything is taken out.
+
+Divide the tax by the wage and you get about a hundred and twenty hours. Three working weeks. Not three weeks to buy the car, which is a separate and much larger problem, but three weeks of a human life spent on the register, the route, the ward, or the desk, purely to satisfy the transactional fee attached to acquiring the tool that gets you to the job in the first place.
+
+Now take the same tax to the other end of the curve. Florida statute 212.05 sets the state's sales tax on a vessel at six percent and then caps the total liability, state and county surtax together, at eighteen thousand dollars. The cap has been in place since July of 2010. Above a purchase price of three hundred thousand dollars, the tax simply stops growing. A three-hundred-thousand-dollar boat and a five-million-dollar yacht owe the state of Florida exactly the same eighteen thousand dollars.
+
+Run the rates against each other. The person buying the average car pays about seven and a half percent. The person buying the five-million-dollar yacht pays about a third of one percent. In the units that matter, the car costs its buyer three weeks of life and the yacht costs its buyer an afternoon, and the yacht cost a hundred times more money.
+
+Notice what the argument did not require. No hidden agenda, no smoke-filled room, no assertion about anybody's private motives. The cap is in the statute book. It has a number, a date, and a legislative history, and anyone can look it up. The strongest version of this argument is not an accusation. It is a citation.
+
+VI. The Accounting
+
+Everything above is the principle. What follows is the bill. It is presented as a ledger rather than as an argument, because the effect of these charges is cumulative and no single line of it would ever be worth arguing about on its own. That is the whole point. Each entry below is small enough to shrug at. The reason to write them down in one place is that nobody ever does.
+
+The tax on eating
+
+Roughly ten to thirteen states still apply a sales tax to groceries, depending on how you count reduced rates and phase-downs. Idaho taxes food at the full six percent, Mississippi at five. Even where the state has stepped back, localities have not: Illinois abolished its one percent state grocery tax on the first of January, 2026, and more than half of Illinois residents went on paying a local one anyway. Louisiana, Alaska, Colorado, and Arizona all permit municipal food taxes over a state exemption.
+
+The distributional fact underneath this is not subtle. A household that spends a fifth of its income on food pays this tax on a fifth of its income. A household that spends two percent of its income on food pays it on two percent. The tax is flat, and its burden is upside down, and the counties in America with the worst food insecurity are disproportionately the ones that still charge it.
+
+The tax on drinking water and on staying warm
+
+Water is rarely taxed by name, which is why almost nobody notices paying for it. It is taxed by attachment. Utility user taxes, franchise fees paid by the utility and passed through, and municipal surcharges ride on the water bill, the sewer bill, and the electric bill, where they are bundled into a single figure that arrives monthly and gets paid without inspection.
+
+The federal gasoline tax has stood at 18.4 cents a gallon since 1993, which means it has been quietly falling in real terms for thirty-three years while the roads it funds have not gotten cheaper. State fuel taxes stack on top, and in most states they now exceed the federal charge. Mississippi, in the same 2025 legislation that cut the grocery tax from seven percent to five, raised the gas tax from eighteen cents to twenty-one. The household got relief at the register and paid for it at the pump, which is the sort of thing that only becomes visible if you are keeping a ledger.
+
+The tax on being reachable
+
+This one is worth stating precisely, because the number is genuinely startling. Taxes, fees, and government surcharges now make up 27.6 percent of the average American wireless bill, a record high. In Illinois the figure is 38.32 percent. In Washington, 34.98. In Idaho, the lowest in the country, 16.82. A family paying a hundred dollars a month is paying something north of three hundred and thirty dollars a year in charges that are not the price of the service.
+
+Buried in that stack is a three percent federal excise tax on telephone service that was first imposed to help pay for the Spanish-American War. That war ended in 1898. The tax did not.
+
+Meanwhile the base price of wireless service has fallen by roughly thirty percent since 2012, from about forty-seven dollars a line to about thirty-three. Households did not see most of that gain, because the surcharges rose while the price fell. And since something like four out of five low-income adults live in wireless-only households, with no landline to fall back on, this is a levy on the poorest households' only connection to employers, schools, clinics, and the benefits offices they are required to call.
+
+The tax on shelter
+
+Property tax is assessed against the value of a house rather than against the income of the person living in it, which means a retired teacher on a fixed income in a neighborhood that gentrified around her pays more each year for a house that produces nothing. And a renter who has never received a property tax bill in her life is paying one regardless, because the landlord's assessment is inside her rent, doing exactly what the 1870 tariff did inside the price of cloth.
+
+The tax on working, which is the largest one and the least understood
+
+The payroll tax is 7.65 percent, and the pay stub says so. What the pay stub does not say is that the employer pays another 7.65 percent, and that the economics profession is close to unanimous that this half comes out of wages too, in the form of a salary that would otherwise have been higher. The real rate on the first dollar of American wage income is therefore something like 15.3 percent, and half of it is charged to a person who never sees it, cannot calculate it, and would not recognize it as hers.
+
+Above a ceiling, the Social Security portion of that tax stops applying entirely, so its effective rate declines as income rises past the threshold. And wages are taxed at ordinary income rates while long-term capital gains are taxed at preferential ones. Put those two facts together and you arrive at the plainest sentence in this ledger: labor is the most heavily taxed asset class in the United States. The average American's entire portfolio consists of it.
+
+The tax on being educated
+
+To hold most jobs above the median, an American must now purchase a credential that public funds once largely covered. When that purchase is financed, the interest is a surcharge on the career the credential was supposed to make possible, and the interest is paid out of income that has already been taxed. The deduction for student loan interest is capped at twenty-five hundred dollars a year and phases out with income, so it disappears precisely as repayment becomes affordable.
+
+Strip the sentiment out and the structure is this: you pay income tax on the wages you are using to service the debt you took on in order to be permitted to earn those wages.
+
+The tax on paying taxes
+
+The tax code costs money and it also costs time, which by the terms of this essay is the same thing measured properly. Americans spent an estimated 6.93 billion hours complying with the tax system in 2025. The typical individual filer spends around thirteen hours and roughly two hundred and ninety dollars out of pocket to work out what she owes.
+
+Consider the shape of that obligation. The government already knows what most wage earners earned, because the employer reported it. It nevertheless requires the earner to compute the figure herself, at her own expense, on her own time, under penalty for getting it wrong. Thirteen hours is not a catastrophe. But it is two working days a year, taken from the people least able to spare two working days, to perform a calculation the state could have performed for them.
+
+The tax on having no cushion
+
+This is where the ledger stops being about tax law and starts being about structure, and it is also where the humiliation becomes literal.
+
+As a low-income household's earnings rise, its benefits withdraw. The Earned Income Tax Credit phases out. SNAP tapers. Medicaid eligibility ends at a threshold, and housing assistance at another. Each of these is individually sensible, and their interaction is not: across certain bands of income, an additional dollar earned can be met with a combined loss of benefits and increase in taxes that exceeds any marginal rate a wealthy household will ever face. A raise can leave a family worse off. There is no clearer illustration of the essay's thesis than a system in which working more hours is, over some ranges, financially punished.
+
+Then there is the lottery, which is a tax the state advertises. The implicit rate, the share of every dollar wagered that the state keeps, runs somewhere between about twenty-nine and thirty-five percent, which is four to five times the sales tax rate in most jurisdictions. Georgia keeps thirty-five cents on the dollar. Participation is concentrated among households with the least income and the fewest other routes to a large sum of money, and the product is marketed most heavily where those households live.
+
+Add to that the fee architecture that attaches to poverty and to contact with the courts: bail, booking fees, public defender fees, probation supervision fees charged monthly to the person being supervised, license suspension for nonpayment of fines that then makes it harder to reach the job that would pay them. A jurisdiction that funds a meaningful share of its budget through such charges has converted its justice system into a revenue instrument aimed at the people least able to fund it. And alongside all this sits the private version: overdraft charges, check-cashing fees, subprime auto interest, and security deposits, none of which are taxes and all of which are surcharges levied for the offense of having no buffer.
+
+The tax nobody voted for
+
+When a government spends more than it collects, the resources are consumed now and the claim is settled later, either through future taxes or through the slow erosion of purchasing power that follows monetary expansion. Inflation is a levy that requires no legislation, appears on no form, and cannot be appealed. It falls in proportion to how much of your net worth is denominated in dollars rather than held in assets that reprice. The household best insulated is the one whose wealth is in property and equities. The household least insulated is the one whose wealth is a checking account, which is to say most of them.
+
+The tax that came back
+
+And here the circle closes. This essay opened by pointing out that the early republic funded itself through tariffs, which are consumption taxes hidden in prices and paid hardest by people who spend everything they earn. That is not a historical curiosity any longer.
+
+As of 2026, the average effective tariff rate on American imports is somewhere around nine to ten percent, the highest in something like ninety years. What it costs a household is genuinely contested, and the range is wide enough that anyone quoting a single figure is selling something: the Yale Budget Lab and the Tax Foundation put it in the six-hundred to nine-hundred dollar range for the year, the Tax Policy Center at about nine hundred and twenty, and the Joint Economic Committee minority staff, using a different method, above twenty-five hundred. What is not contested is the direction of the burden. The Tax Policy Center finds the increase in effective federal tax rate to be larger for households in the bottom fifth than for households in the top fifth, for the obvious reason that tariffs land on goods and poorer households buy more goods per dollar of income.
+
+A tax that arrives inside the price, that carries no line item, that has no filing deadline and no name, and that falls hardest on people who spend what they earn. We have read that sentence before in this essay. It was describing 1870.
+
+The asymmetry, stated without adjectives
+
+Set the ledger against the arrangement available at the other end of the curve, and no rhetoric is required.
+
+Appreciation is not taxed until it is sold. Borrowing against an appreciated asset is not a sale, so it is not income, and the cash it produces is not taxed at all. At death, the cost basis of the asset resets to its market value, and the entire lifetime of gain that was never taxed on the way up is never taxed at all. This sequence is well known enough to have a name in tax practice. None of its three steps is a loophole in the sense of an oversight; each is the law working as written.
+
+Now set that against the wage earner, whose sole asset is her own labor, which cannot be held, cannot be deferred, cannot be borrowed against, and is taxed at the moment of production, at source, every two weeks, at the highest schedule of rates the code contains.
+
+That is the accounting. Not one line of it required anyone to have conspired.
+
+VII. Where the Years Actually Go
+
+Now the totals, including the part that complicates the headline.
+
+Start with what a household in the middle of the income distribution actually remits. The Congressional Budget Office puts the average federal tax rate for the middle fifth of American households at roughly thirteen percent, and that figure is generous in scope, since it includes not only income tax but payroll tax, excise taxes, and the household's assigned share of the corporate income tax. The Institute on Taxation and Economic Policy, looking at all fifty states, puts the effective state and local rate on that same middle fifth at about ten and a half percent, counting income, sales, excise, and property taxes together.
+
+Add them and you land near twenty-four percent. Applied across a forty-five-year working life, that is a shade under eleven years.
+
+Eleven years is the number a median household pays. It is not the number the state costs. Total government spending in the United States, adding federal, state, and local together, runs in the neighborhood of thirty-six to thirty-eight percent of everything the country produces. Applied to the same forty-five years, that is between sixteen and seventeen.
+
+The gap between eleven and seventeen is not a rounding error, and it is not a rhetorical trick. Roughly six years of working life separate what the middle household hands over from what the government it lives under actually spends, and that gap has exactly two components. Part of it is progressivity: households above the middle pay higher effective rates, so the median household's share of the bill is lower than the average cost. And part of it is borrowing, which is to say those years have been billed forward to people who have not started working yet.
+
+So the honest formulation of the headline, the one that will survive contact with a hostile reader, is this. The median American household pays about eleven years. The American state costs about seventeen. And neither figure includes the two working days a year spent filing, the three hundred and thirty dollars on the phone bill, the third of every lottery dollar, or the raise that cost a family its health coverage.
+
+VIII. The Return Trip
+
+An essay that stopped there would be dishonest by omission, so it should not stop there.
+
+The years do not vanish. They buy the interstate that the sedan drives on, the air traffic control that keeps the plane up, the water that arrives clean, the schools, the courts, the research that produced half the drugs in the medicine cabinet, and, above all, the two programs that dominate the federal budget and that most Americans will eventually depend on. A median earner who pays payroll taxes for four decades typically receives more back from Social Security and Medicare over a retirement than the payroll taxes themselves were worth, particularly on the medical side. The lease is real, but the tenant gets a building.
+
+The problem is one of timing and of visibility rather than of value. The extraction begins at twenty-two, is continuous, is legally compulsory, and is felt at the exact point in a life when the marginal utility of a dollar is highest, which is the years when people are forming households, servicing student debt, and trying to accumulate the first stake that everything afterward compounds from. The return arrives at sixty-seven, is conditional on surviving to collect it, and is politically revisable at any moment between now and then. Those are not equivalent positions, even if the lifetime totals were to balance perfectly.
+
+The claim of this essay is therefore narrower and more defensible than the one it might be mistaken for. It is not that the years are wasted. It is that they are years, that almost nobody counts them as years, and that a country which measured the cost of its government in human time rather than in nominal dollars would argue about that government very differently.
+
+Coda: Five Verbs, and Which of Them Earn Their Keep
+
+Regular readers will recognize a preoccupation from earlier essays in this series, and it applies here with unusual force, because taxation is a subject on which almost everybody reaches immediately for the wrong verbs.
+
+To frame. Frame presupposes only that somebody selected something, and since every sentence and every measurement ever made involves selection, the accusation is permanently available and therefore carries no information. Yes, this essay is framed. It chose hours over dollars, deliberately and in the first section, and told you it was doing so. The tax code is framed too, in dollars, for the excellent reason that dollars are what get remitted. Neither framing is a deception. That the honest frame produces a misleading impression is the interesting part, and it is a fact about arithmetic, not about anyone's intentions.
+
+To design. Design presupposes forethought and a purpose, which is a real empirical claim requiring evidence about who knew what and when. The claim is available in a handful of places in this essay and each one is paid for. Florida statute 212.05 caps the sales tax on a vessel at eighteen thousand dollars, and statutes do not accrete like sediment; somebody drafted that, somebody voted for it, and the date is a matter of record. The same is true of the Spanish-American War telephone excise and of every tariff schedule now in force. Everywhere else, the word is unearned. The overall regressive shape of the American tax system was not designed by anyone. It is the residue of a century of separate decisions taken by different people for unrelated reasons, most of whom never met, and the fact that the residue has a consistent slope is more troubling than a conspiracy would be, not less. A conspiracy could be prosecuted. A slope has to be argued about.
+
+To mask. Mask is the heaviest of them, because it requires three things: a truth, someone's knowledge of that truth, and an intention to conceal it. It is also the verb most often reached for and least often supported. Nothing in the ledger above is masked. The wireless surcharge is printed on the bill. The grocery rate is posted. The statute is public, the CBO tables are online, and the arithmetic was done in front of you with numbers you can check. What obscures the cost of taxation is not concealment but denomination and dispersal: a charge broken into forty pieces, arriving in forty places, in a unit whose meaning changes depending on the holder's wealth, does not need to be hidden. Its invisibility is a property of the measurement system, and a measurement system has no mind to hide anything with.
+
+To project. This one is new to the catalogue, and it is a double agent, which is why it is worth flagging. In ordinary English, to project is to cast an image outward, and that requires a projector, which is to say a mind and an intent. In fiscal English, to project is to extend a series forward under stated assumptions, which requires only a model. The Congressional Budget Office projects. The Social Security trustees project. Nobody in either sentence is casting an image at anybody. The trouble is that the word arrives carrying both meanings, so a reader who encounters a projection can hear an actuarial exercise or an act of stagecraft, and will usually hear whichever one confirms what she already suspected. You saw the problem live in the ledger above, where credible estimates of the household cost of tariffs ranged from six hundred dollars to twenty-five hundred, all of them honestly produced under different assumptions. The distinction between a forecast and an assertion is precisely the distinction between a process and a mind, and project is the single word in English most willing to blur it.
+
+To convert. This is the one verb here doing honest work, and it is the essay's actual thesis. Extraction did not appear in 1913 and it was not designed into the system by anyone; it converted. It converted from tariffs embedded in the price of imported goods, where it was invisible and regressive, into an income tax that was visible and narrow, then into a payroll deduction that is visible and universal, then further into a diffuse mesh of consumption taxes, utility surcharges, property assessments, benefit phase-outs, lottery takeouts, court fees, and deficit-financed spending settled by inflation, which is invisible again.
+
+And then, in 2025 and 2026, it converted the rest of the way back, to tariffs. Which is the strongest evidence available that convert is the right verb, because nobody designed a hundred-and-thirteen-year round trip. Each leg of it was taken for its own local reasons by people who were not in conversation with each other and most of whom are dead. The system arrived back where it started the way a river arrives at the sea, and the fact that the water is once again hidden in prices, once again unnamed, and once again heaviest on the people who spend everything they earn, is not the work of an author.
+
+Four of those five verbs require a mind. One requires only a process. The one that requires only a process is the one that turns out to be true, and that is not a comfort. A designed system can be redesigned by finding the designer. A converted one has to be measured before it can be argued about at all, which is why the argument has to start with the unit, and why the ledger had to be written down.
+
+The tax code is not a set of numbers. It is an allocation of human lifetimes. For the average American, the true cost of the state is not the figure debited from an account on the fifteenth of April; it is the commutes, the shifts, the Sundays, and the missed milestones spent clearing a balance that resets every January. Counting it in dollars is not wrong. It is just the wrong unit for a creature that runs out of time long before it runs out of dollars.

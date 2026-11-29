@@ -1,0 +1,673 @@
+TITLE: A Slime Mold’s Hunger Mathematics.
+CANONICAL URL: https://www.sentientmusings.com/essays/a-slime-molds-hunger-mathematics
+
+PROJECT HAGEN-POISEUILLE | DARPA FOIA DOSSIER
+  
+  
+  
+  
+  
+  
+
+  
+
+  
+
+  
+
+  
+  
+    
+      
+        
+        DARPA-BTO // FOIA-REL-2026-0881
+        |
+        RESTRICTED SCI // NOFORN
+      
+
+      
+        
+          
+          Copy Full Dossier
+        
+        
+          Switch to Continuous View
+        
+      
+
+    
+
+  
+
+  
+  
+    
+    
+    
+      
+
+      
+      
+        
+          
+            DECLASSIFIED UNDER PROTEST
+            Case #402-BTO-HAGEN
+          
+
+          
+            PROJECT HAGEN-POISEUILLE
+          
+
+          
+            Substrate-Level Autonomous Denial, Caloric Interdiction & The Physics of Mindless Starvation
+          
+
+        
+
+        
+        
+          
+            TELEMETRY RECORD:
+            CRITICAL ALARM
+          
+
+          
+            Global Acute Hunger:
+            282.4M
+          
+
+          
+            El Niño Delta Surge:
+            +58.6M
+          
+
+          
+            Source: UN WFP / IPC Phase 3+
+            Ref: 2024–2026 Cycle
+          
+
+        
+
+      
+
+      
+      
+        
+          Active Fronts of Caloric Viscosity & Structural Atrophy
+          ENSO Phase Oscillations Detected
+        
+
+        
+          
+          
+            
+
+            SUDAN
+            25.6M Crisis
+            Al-Jazirah Siege
+          
+
+          
+            
+
+            GAZA
+            2.15M Famine
+            Caloric Cordon
+          
+
+          
+            
+
+            DR CONGO
+            23.4M Acute
+            Kivu Displacement
+          
+
+          
+            
+
+            YEMEN
+            17.6M Crisis
+            Red Sea Port Choke
+          
+
+          
+            
+
+            S. SUDAN
+            7.1M Critical
+            Sudd Basin Floods
+          
+
+          
+            
+
+            ZAMBIA/ZIM
+            11.8M Shock
+            El Niño Drought
+          
+
+          
+            
+
+            HAITI
+            5.4M Acute
+            Port-au-Prince Grid
+          
+
+          
+            
+
+            SOMALIA
+            4.4M Severe
+            Drylands Desiccation
+          
+
+        
+
+      
+
+    
+
+    
+    
+      
+        MEMO I
+        | The Concept Paper
+      
+      
+        MEMO II
+        | The DARPA Rejection
+      
+      
+        MEMO III
+        | The $3.2B Appeal
+      
+      
+        THE LEDGER
+        | Post-Colonial Synthesis
+      
+    
+
+    
+    
+
+      
+      
+      
+      
+        
+          
+            TRANSMISSION: SECURE ENCRYPTED // SBIR-FAST-TRACK
+            REF: BAA-26-09-PLASMODIUM
+          
+
+          TO: Defense Advanced Research Projects Agency (DARPA) — Biological Technologies Office
+
+          FROM: Dr. Aris Thorne, Director of Applied Mycology & Siege Mechanics, New Sump Research Collective
+
+          DATE: October 14, 2026
+
+          SUBJECT: Project Hagen-Poiseuille: Deployment of Macro-Scale Syncytial Plasmodia for Autonomous Population Containment
+
+        
+
+        
+          1. The Operational Deficit of Modern Sieges
+
+          
+            Gentlemen of the Directorate: The 21st-century perimeter blockade remains embarrassingly crude. Hauling M1A2 Abrams battle tanks to idle at highway chokepoints, orbiting multi-million-dollar surveillance drones to count humanitarian flour sacks, and deploying armed personnel to turn away relief trucks generates catastrophic public relations friction. International tribunals issue warrants; legal scholars draft pedantic dossiers citing the Fourth Geneva Convention; and television networks broadcast harrowing feeds of emaciated children behind razor wire.
+          
+
+          
+            The root failure lies in the preservation of human agency. When a soldier refuses to wave a supply convoy through a gate, the act is recognizably deliberate, subject to moral condemnation, retributive hatred, and ICC subpoenas. We propose eliminating the human moral liability entirely by outsourcing the logistics of siege warfare to an organism that possesses no central nervous system, no conscience, and an immutable obedience to hydrodynamics: Physarum polycephalum (the common yellow slime mold).
+          
+
+          2. The Hagen-Poiseuille Interdiction Engine
+
+          
+            Inside a biological syncytium, cytoplasm does not flow by executive decree; it obeys the classical Hagen-Poiseuille law governing volumetric flow rate ($Q$) inside cylindrical tubes:
+          
+
+          
+          
+            // THE FLUIDIC FORMULA OF INEVITABLE ATROPHY
+
+            
+              $$Q = \frac{\pi r^4 \Delta P}{8 \mu L}$$
+            
+
+            
+              Where $r$ represents the internal radius of the arterial corridor, $\Delta P$ is the pressure differential between geopolitical hubs, $\mu$ is bureaucratic viscosity, and $L$ is distance to sovereign perimeter.
+            
+
+          
+
+          
+            The tactical beauty of this biological mechanism is the fourth-power exponent ($r^4$). When *Physarum* colonizes a targeted urban grid, its actomyosin tubules dilate in response to sheer wall stress. If humanitarian grain trucks or water tankers attempt to access a cordoned perimeter, the organism senses the lack of upstream return flux. 
+          
+
+          
+            Without need for executive orders or sniper barricades, the internal conduits feeding the enclave naturally relax their wall tension. Through basic disuse atrophy, the internal radius shrinks ($r \downarrow 0$). Because throughput scales with $r^4$, halving a conduit's diameter diminishes caloric throughput by sixteen-fold. A three-quarter constriction reduces flow by 96%. 
+          
+
+          
+            The trapped population is not being starved by a commander; they are simply experiencing the analog relaxation of an actomyosin gel. When the UN Special Rapporteur on the Right to Food visits the perimeter, our diplomats can shrug with genuine, peer-reviewed bewilderment: "The arterial conduit simply experienced negative shear stress. Blame French physics, not our ministry."
+          
+
+          3. Projected Unit Economics
+
+          
+            
+              
+                
+                  System Asset
+                  24-Hr Burn Rate
+                  Legal Liability Risk
+                  Moral Complicity Index
+                
+              
+              
+                
+                  MQ-9 Reaper / Drone Picket
+                  $114,000 / day
+                  High (Targeting telemetry subpoenaed)
+                  0.89 (Sensor operators require therapy)
+                
+                
+                  Mechanized Checkpoint Division
+                  $680,000 / day
+                  Extreme (Footage on social media)
+                  0.96 (Generals risk The Hague)
+                
+                
+                  Project Hagen-Poiseuille (Physarum)
+                  $1.89 (400g Quaker Rolled Oats)
+                  Zero (Organism has no legal personhood)
+                  0.00 (Syncytium lacks a frontal lobe)
+                
+              
+            
+          
+
+        
+
+        
+          CLASSIFICATION: SBIR-PROPOSAL // LEVEL 3
+          SIGNATURE: Dr. Aris Thorne (VERIFIED)
+        
+
+      
+
+      
+      
+      
+      
+        
+          
+            OFFICIAL CORRESPONDENCE // ARMED SERVICES ACQUISITION
+            STATUS: REJECTED (DO NOT FUND)
+          
+
+          TO: Dr. Aris Thorne, New Sump Research Collective
+
+          FROM: Col. G. Vance, USAF, Directorate of Autonomous Interdiction (DARPA-BTO)
+
+          DATE: October 16, 2026
+
+          DISPOSITION: Formal Technical Evaluation of Unsolicited Proposal 402-BTO-HAGEN
+
+        
+
+        
+          1. Summary of Board Determination
+
+          
+            Dr. Thorne: The Technical Review Board of the Biological Technologies Office has concluded its assessment of your proposal to replace frontline armored interdiction corridors with an unwashed slime mold. The proposal is hereby REJECTED across all funding tranches.
+          
+
+          
+            Lest you suspect this Directorate of sudden moral faint-heartedness or squeamishness regarding the caloric suppression of hostile enclaves, allow us to disabuse you of that comforting illusion. We find your bio-mechanical ethics perfectly aligned with contemporary defense practices. We are rejecting your proposal because its institutional, industrial, and strategic mechanics are completely untethered from reality.
+          
+
+          2. Primary Grounds for Disqualification
+
+          
+          
+            
+              A. The "Zero-Sustainment" Procurement Disaster
+
+              
+                You pride yourself on a daily lifecycle burn rate of $1.89, representing three handfuls of off-the-shelf breakfast oats and a spray bottle of tap water. Do you understand how defense appropriations function, Doctor? A system that costs less than a cafeteria sandwich cannot support a 20-year sustainment pipeline. It provides zero high-paying subcontracts in key congressional districts. General Dynamics cannot fabricate rolled oats at an 800% markup; Raytheon cannot issue quarterly software patch retainers for an amoeba that operates without code. Your proposal threatens to eliminate billions of dollars in legitimate defense acquisitions in exchange for biological slime. It is economically treasonous.
+              
+
+            
+
+            
+              B. Uncontrolled Drift Toward Civic Transit Optimization (The Tokyo Glitch)
+
+              
+                Our red-team tactical simulations revealed an alarming vulnerability: when Physarum polycephalum is deployed in dense urban sectors, its biological algorithm instinctively seeks global topological efficiency. In the seminal 2010 experiments by Tero, Nakagaki et al., the organism successfully replicated the entire municipal subway network of greater Tokyo in under 26 hours. 
+              
+
+              
+                If our forces deploy this creature to encircle a disputed metropolitan valley, there is a 73% probability that instead of starving the civilian populace into submission, the mold will accidentally synthesize an optimal, fault-tolerant, high-speed regional light-rail plan. Under no circumstances will DARPA underwrite an interdiction platform that risks providing the occupied territory with free civil infrastructure blueprints.
+              
+
+            
+
+            
+              C. Complete Lack of Performative Cruelty
+
+              
+                You argue that the mold’s cold, unfeeling indifference is its greatest asset. You fail to understand military doctrine. Deterrence requires that the target population recognize our displeasure. When an imperial power blockades a city, the suffering must carry the weight of majestic, retributive discipline. If a population is starved by an indifferent gel tube merely obeying laminar shear friction, they will not fear our resolve; they will simply view the catastrophe as a meteorological nuisance, like heavy rain or damp cellar mold. Cruelty must have a face; mindless fluid dynamics is too pedestrian for geopolitical theater.
+              
+
+            
+
+          
+
+          3. Final Disposition
+
+          
+            The proposed seed capital ($150,000) has been reallocated to our ongoing program developing an AI-enabled, subscription-licensed biometric calorie scanner capable of generating real-time algorithmic demurrage fees at border gates. Return to your petri dishes, Doctor, and leave statecraft to professionals who understand the necessity of billable overhead.
+          
+
+        
+
+        
+          AUTHENTICATED BY: COL. G. VANCE (USAF/DARPA)
+          DISPOSITION CODE: TERMINATE-WITHOUT-PREJUDICE
+        
+
+      
+
+      
+      
+      
+      
+        
+          
+            DIRECTORATE APPELLATE DIVISION // EMERGENCY RECONSIDERATION
+            CLASSIFICATION: TOP SECRET // EXCLUSIVE COMPUTE
+          
+
+          TO: DARPA Defense Sciences Office (DSO) & Appellate Acquisition Council
+
+          FROM: Dr. Aris Thorne, New Sump Research Collective
+
+          DATE: October 18, 2026
+
+          SUBJECT: Formal Motion for Reconsideration: Syncytial Tomography Enclosures & The Mathematical Superiority of Slime
+
+        
+
+        
+          1. Rebuttal to Evaluator Finding #1: The Industrial Monetization Solution
+
+          
+            Colonel Vance’s rejection rests on the naive presumption that because the biological core of our weapon costs $1.89, the invoice to Congress must also be $1.89. This demonstrates a tragic failure of bureaucratic vision.
+          
+
+          
+            While the slime mold itself feeds on Quaker oats, the containment and monitoring instrumentation will not. We hereby submit the revised architecture for the Syncytial Tomography Enclosure (STE-Mark IV). Just as medical computed tomography (invented by Godfrey Hounsfield and Soviet pioneer Gabriel Frank) commercialized X-rays into billion-dollar hospital diagnostic empires, our platform wraps the yellow amoeba in an obscene blanket of military-industrial capital.
+          
+
+          
+          
+            // STE-MARK IV CAPITAL ALLOCATION BLUEPRINT
+
+            
+              
+                1. Cryogenic Laser-Doppler Velocimetry Gantry (Lockheed Martin, PA-12)
+                $840,000,000
+              
+
+              
+                2. Extreme Ultraviolet (EUV) Cytoplasm Interferometry Suite (Raytheon, AZ-02)
+                $1,120,000,000
+              
+
+              
+                3. 15-Year Proprietary Oatmeal Humidity Conditioning Retainer (Northrop, CA-25)
+                $1,240,000,000
+              
+
+              
+                TOTAL REVISED PROGRAM VALUATION:
+                $3,200,000,000
+              
+
+            
+
+            
+              *The biological substrate (*P. polycephalum*) remains listed on invoice line-item 9402-B as: "Organic Hydrodynamic Gate Mechanism ($1.89, petty cash)."
+            
+
+          
+
+          2. The Theoretical Compute Crisis: Why Hunt Fractional Fermi Seas?
+
+          
+            Colonel, look at where your Defense Sciences budget is currently bleeding out. You are spending hundreds of millions subsidizing condensed matter physicists chasing exotic phantoms:
+          
+
+          
+            
+              You are fabricating multi-layer thin films to coax out a hypothetical third magnetic state (altermagnetism), hoping its anomalous Hall effect can perform zero-net-moment spintronics before thermal fluctuations collapse the lattice.
+            
+
+            
+              You are funding tokamak fluid simulators to model non-equilibrium quantum mechanical shear plasmas, attempting to compute boundary layer turbulence that any garden hose handles at 40 PSI without a single line of Python.
+            
+
+            
+              You are trapping electrons in cryostats at 12 millikelvin to observe fractional Fermi seas, praying that non-Abelian anyons will yield fault-tolerant topological qubits before an intern drops a clipboard and destroys the coherence time.
+            
+
+          
+
+          
+            What is the point of inventing a fractional quantum Hall device when an acellular plasmodium solves its own hunger for mathematics?
+          
+
+          
+            The slime mold does not require an 800-megawatt nuclear reactor to power transformer attention weights. It does not hallucinate citations. It does not waste compute cycles pondering its gender or debating whether it is aligned with Anthropic's constitutional values. It computes through physical relaxation. Its body *is* the algorithm. The laws of fluid mechanics are free, non-patentable, and operate at the speed of pressure propagation.
+          
+
+          3. The Nobel Laureate Precedent
+
+          
+            In 1975, the Soviet mathematician Leonid Kantorovich shared the Nobel Memorial Prize in Economic Sciences with Tjalling Koopmans for developing linear programming—the mathematics of optimal resource allocation under planned constraints. Kantorovich showed the Kremlin how to optimize plywood production using dual shadow prices.
+          
+
+          
+            Physarum polycephalum is the natural successor to Kantorovich. It has solved the exact inverse theorem: the analog mathematics of optimal caloric denial. It runs linear programming without writing a matrix. It starves a valley not out of spite, but because the shadow price of dilating that tube exceeded the energetic return of the human inhabitants inside.
+          
+
+          
+            Reinstate our funding. Let the physicists freeze their fractional Fermi seas. Give us the $3.2 billion for the laser enclosure, and we will deliver an interdiction system that starves our adversaries with the pristine, mathematical elegance of cold oatmeal.
+          
+
+        
+
+        
+          APPELLATE DOCKET: DARPA-DSO-2026-REHEAR
+          STATUS: PENDING CONGRESSIONAL DEFENSE MARKUP
+        
+
+      
+
+      
+      
+      
+      
+        
+        
+        
+          
+            
+              The Analytical Ledger
+            
+
+            
+              Documented Telemetry on Acute Famine, Imperial Continuities & The Illusion of Scarcity
+            
+
+          
+
+          
+            CAMBRIDGE POST-COLONIAL STUDIES & WFP JOINT DISPATCH
+          
+
+        
+
+        
+        
+          
+            
+            
+              I. The Arithmetic of Negligence: Global Acute Hunger (2024–2026)
+            
+
+          
+
+          
+          
+            
+              According to the joint findings of the United Nations World Food Programme (WFP) and the Global Report on Food Crises (GRFC), the population enduring acute food insecurity—formally designated as Integrated Food Security Phase Classification (IPC) Phase 3 or worse—stands in the vicinity of 282 million souls across 59 sovereign jurisdictions. This is not the dull, chronic undernourishment that has plagued industrial sweatshops since Manchester’s dark mills; it is acute hunger, the threshold where physiological cannibalization of muscle tissue begins, birth weights collapse, and mortality curves inflect sharply upward.
+            
+
+            
+              Superimposed upon this fragile baseline is the meteorological violence of the El Niño–Southern Oscillation (ENSO). The climatic swing has injected a projected delta of 55 to 65 million additional persons into acute distress within a single agricultural season. In Southern Africa alone—spanning the dried river basins of Zambia, Zimbabwe, Malawi, and Southern Madagascar—maize yields dropped by 40% to 70%, precipitating national states of disaster. 
+            
+
+            
+              The horror of this delta is not that the atmosphere warmed or rain clouds drifted east; it is that the planetary granaries are physically full. The United States Department of Agriculture (USDA) recorded global grain reserves exceeding 780 million metric tonnes during this identical reporting period. The grain silos in Chicago, Paraná, and the Danube basin were groaning under operational surpluses while children in the Dry Corridor of Central America and the Sahel chewed boiled root skins.
+            
+
+          
+
+        
+
+        
+        
+          
+            
+            
+              II. Cartography of Caloric Viscosity: Grounded Theatres of Starvation
+            
+
+          
+
+          
+            
+            
+              
+                SUDAN (25.6M in Crisis)
+                IPC Phase 5 Imminent
+              
+
+              
+                The deliberate interdiction of the Al-Jazirah agricultural corridor by the Rapid Support Forces (RSF), coupled with administrative blockade tactics by the Sudanese Armed Forces (SAF) at Port Sudan, has starved the historic breadbasket of the Nile. It is siege craft by bureaucracy and militia taxation.
+              
+
+            
+
+            
+              
+                GAZA STRIP (2.15M Cordoned)
+                100% Acute Malnourishment
+              
+
+              
+                A pristine, laboratory demonstration of caloric throttling. The systematic denial of entry manifests not as an act of nature, but through deliberate inspection bottlenecks at Rafah and Kerem Shalom, the destruction of municipal bakeries, and the criminalization of water desalination energy inputs.
+              
+
+            
+
+            
+              
+                DEMOCRATIC REPUBLIC OF CONGO (23.4M)
+                Mineral Enclave Cannibalism
+              
+
+              
+                Displacement throughout North and South Kivu driven by Rwandan-backed M23 incursions. The paradox remains intact: the coltan and cobalt fueling Silicon Valley’s frontier AI chips are dredged from soil where subsistence cassava gardens are regularly set ablaze.
+              
+
+            
+
+            
+              
+                ZAMBIA & ZIMBABWE (11.8M Shock)
+                ENSO Agrarian Collapse
+              
+
+              
+                The most acute drought in four decades has crippled the Kariba hydroelectric dam and incinerated the rain-fed maize belts. The IMF insists on debt servicing schedules while the national treasury is forced to exhaust foreign currency reserves importing South African corn.
+              
+
+            
+
+          
+
+        
+
+        
+        
+          
+            
+            
+              III. The Colonial Echo: Lord Lytton's Ghost & The Cambridge Post-Colonial Thesis
+            
+
+          
+
+          
+            One must cast one's gaze backward into the high noon of European imperialism to appreciate how little our philosophical apparatus has evolved. In 1876, as the great El Niño drought devastated the Deccan Plateau of India, Lord Lytton, Viceroy of India, presided over a catastrophic famine that claimed between six and ten million souls. Lytton was not a savage in boots; he was a poet, an aesthete, a scholar conversant in Victorian political economy. 
+          
+
+          
+            While emaciated cultivators collapsed outside the Madras railway gates, steam locomotives were actively requisitioned to haul record shipments of Indian wheat down to the docks to be exported to London. To interfere with the market, Lytton proclaimed, was to violate the sacred laws of Adam Smith. The British administration subjected starving peasants to the infamous "Temple Wage"—caloric intake lower than that later provided at Buchenwald—while spending lavish millions on the Imperial Assemblage in Delhi to proclaim Queen Victoria Empress of India. It was an exercise in looking into the abyss with interstellar frequencies: sublime moral detachment masked by classical economic dogma.
+          
+
+          
+            To understand why this persistence of hunger endures into 2026, one need only observe through the eyes of a post-colonial graduate assistant sitting in a drafty Cambridge supervisory room overlooking King’s College Chapel:
+          
+
+          
+            
+              "Hunger today is neither an ecological accident nor a lack of calories; it is a structural imperative of commodity financialization. Under the Washington Consensus and the structural adjustment mandates that dismantled the Grain Marketing Boards across the post-colonial South, sovereign nations were coerced into trading food sovereignty for export-crop monomania. Kenya grows roses for Dutch auction houses while its pastoralists starve in Turkana; Zambia exports copper while importing corn priced in London futures contracts."
+            
+
+            
+              "The modern World Food Programme appeals for billions in Geneva like an ecclesiastical mendicant order, begging for crumbs from the very financial houses that speculate on wheat derivatives on the Chicago Board of Trade. The slime mold does not need to conspire. The global capitalist architecture *is* the slime mold: it starves the periphery because the periphery possesses zero effective purchasing power, and in an algorithmic world, lack of liquidity is indistinguishable from non-existence."
+            
+
+          
+
+          
+            REFERENCES & ARCHIVES:
+            
+1. UN World Food Programme (WFP): Global Report on Food Crises (GRFC 2024–2026 editions).
+            
+2. Mike Davis: Late Victorian Holocausts: El Niño Famines and the Making of the Third World (Verso, 2001).
+            
+3. Amartya Sen: Poverty and Famines: An Essay on Entitlement and Deprivation (Oxford University Press, 1981).
+            
+4. Tero, A., Takagi, S., et al.: "Rules for Biologically Inspired Adaptive Network Design", Science, Vol. 327, 2010.
+          
+
+        
+
+      
+
+    
+
+    
+    
+      PROJECT HAGEN-POISEUILLE // DECLASSIFIED FOIA ARCHIVE 402-BTO
+
+      
+        "Physics does not possess a conscience; and neither does an empire in late-stage financial perfusion."

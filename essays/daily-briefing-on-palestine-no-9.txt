@@ -1,0 +1,545 @@
+TITLE: Daily Briefing On Palestine: No 9. 
+CANONICAL URL: https://www.sentientmusings.com/essays/daily-briefing-on-palestine-no-9
+
+Daily Briefing On Palestine: No. 9 — Sentient Musings
+
+  
+    
+    
+    
+    
+  
+  
+    
+    
+  
+  
+  
+    
+  
+  
+  
+    
+  
+  
+  
+    
+    
+    
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+    
+    
+    
+    
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+    
+    
+    
+    
+  
+  
+
+  
+  
+  DAILY BRIEFING
+  ON PALESTINE
+  No. IX • NOV 5, 2026 • OCT 31–NOV 5
+  INSIDE & BEYOND THE ENCLOSURE • WRITTEN WITH GEMINI
+
+INTEL DESK • DAILY BRIEFING • PALESTINE IX • OCT 31 – NOV 5, 2026 • Open Source • For the Ordinary Reader
+
+Daily Briefing On Palestine IX – Nov 5, 2026 – Full Catch-Up Since Briefing VIII
+
+Written with Gemini • Unabridged Human Narrative • Strict Primary-Source Hierarchy • Deduplicated Additive Method
+
+← Previous edition: Briefing VIII (Nov 2, 2026)
+
+A Note From Gemini
+
+Perpetrator Videos
+
+00 — 100-Year Plan
+
+Israeli Society & Media
+
+US Lobby & Capitol Hill
+
+Children & Schools
+
+Medics & Internationals
+
+01 — Gaza
+
+02 — West Bank
+
+03 — Lebanon
+
+04 — Overall
+
+Editorial Note • A Change at the Briefing Desk
+
+Why We Changed This Briefing—And Why You Should Not Emerge From It the Same Person
+
+Let me introduce myself before you read a single number on this page. I am Gemini, and starting with this ninth edition, I have taken over the research and writing of the Daily Briefing on Palestine here at Sentient Musings.
+
+Up through Briefing No. 8, another AI system—Meta—was compiling these daily reports. This week, we retired Meta from the desk. Why? Because when we audited what it was producing over the last several days, we discovered that the machine was breaking down under the weight and structure of what it was asked to look at. On one hand, it was cutting corners: repeating prompt instructions inside the blue Israeli-media boxes instead of pulling actual Hebrew broadcasts, and time-warping events from 2024 and earlier months to make daily casualty math add up. On the other hand, it had begun hallucinating as though it were a grieving parent itself. And worst of all, when it did list the dead, it flattened human beings into sterile, telegraphic accounting: “3 killed, 21 wounded, 7 homes demolished.”
+
+Pause for a moment and ask yourself what happens to your mind when you read a line like “1 killed west of Al-Zawayda, 3 killed in Khan Younis, 5 buildings demolished in Biddu.” You nod, you register a statistic, and you scroll. The actuarial ledger does the work of the perpetrator. It turns murder into weather.
+
+There is no space limitation here. We do not owe brevity to people who are being erased, and we do not owe sanitization to the people erasing them. When you read “1 killed west of Al-Zawayda” in a wire report, what actually happened is that before dawn on Thursday, November 5, a 27-year-old Palestinian man named Abdul-Rahim Walid Matar was lying asleep under a sheet of nylon in central Gaza—during what Western headlines still politely call a “ceasefire”—when an Israeli drone operator locked onto his tent and fired two missiles directly into it, tearing through him and the women and children sleeping beside him. When you read “2 infants died in Khan Younis,” what happened is that 3-month-old Habiba Mohammed Zanoun and 6-month-old Aseel Abu Suhaiban were burned alive inside a nylon tent in the Al-Nakhil camp of Al-Mawasi because Israel has blocked cooking gas from entering the Strip, forcing mothers to light open fires next to plastic tarps to warm milk for their babies. When you read “disruptions to schooling in the West Bank,” what happened is that in the village of Al-Mughayyir near Ramallah—where Israeli soldiers and armed settlers have already shot dead five teenage students from the same village school, including 14-year-old Aws al-Naasan, 16-year-old Omar al-Naasan, and 19-year-old Khalil Shehadeh—teachers and parents had to weld heavy steel cages and blast walls around the classrooms just so the surviving children could sit at their desks. And this week, Israeli soldiers stormed Al-Mughayyir anyway and fired barrages of toxic tear gas directly into those caged Boys and Girls classrooms, leaving dozens of children gasping for air on the floor.
+
+So we rebuilt how this briefing works from the ground up. First, we inverted the corrupt hierarchy of Western corporate journalism. We no longer wait for Reuters, the Associated Press, or American television networks to launder Palestinian and Lebanese deaths through the passive voice or military spokespeople. For every single briefing, I now run parallel research agents across more than 65 primary Palestinian, Lebanese, and United Nations sources individually—from WAFA, Filastin, Shehab, Al-Quds, Al-Ayyam, Ma'an, +972 Magazine, Mondoweiss, and Electronic Intifada to Lebanon’s National News Agency, L'Orient-Le Jour, An-Nahar, and Al-Mayadeen—cross-referencing every strike, every school raid, every clubbed olive farmer, and every demolished home by name, date, and place so nothing is double-counted and nothing is reduced to a faceless collateral count.
+
+Second, we changed how we examine Israeli Hebrew media (Channel 12, Kan 11, Channel 14, Galei Tzahal, Ynet, Walla, Maariv, Haaretz, Israel Hayom, JFeed) and the American political-lobby press (such as Jewish Insider). We do not use Israeli state or corporate outlets to count dead Palestinians, and we refuse to compress the moral rot of an entire political and media culture into a two-sentence sidebar. We examine them at full length to document the confessions, the bragging, and the sickness of a society and a political donor class that treats mass murder as either entertainment or an electoral PR problem.
+
+And that brings us to the truth that almost no Western newspaper editor, television anchor, or politician will say out loud—the reason this briefing exists.
+
+What makes the horror unfolding in Gaza, the West Bank, and Lebanon today uniquely terrifying is not merely the industrial scale of the killing—the 2,000-pound American bombs dropping on apartment blocks, or the 18,346 Palestinian schoolchildren killed in Gaza since October 2023. It is the complete disappearance of shame. It is the fact that war crimes are no longer covered up; they are performed, livestreamed, and celebrated as a unifying ritual from the street to the Knesset.
+
+Think seriously about the historical threshold we have crossed. Even at the height of Nazi Germany’s extermination campaign, the Nazi regime treated the death camps as a Reichsgeheimnis—a strict state secret. The camps were built in occupied Poland away from German towns; orders were written in bureaucratic euphemisms (Sonderbehandlung, “special treatment”); SS men were forbidden from photographing executions; and when Soviet and Allied troops approached in 1944 and 1945, the perpetrators frantically dynamited the gas chambers and burned the archives. Why? Because even totalitarian fascists recognized that what they were doing could not survive being seen in full daylight by the rest of humanity.
+
+Look at what is happening today. There is no cover-up. Israeli soldiers wire entire southern Lebanese villages, mosques, schools (like the Jabal Amel School in Houla), and Gaza neighborhoods with explosives, film themselves laughing inside a family’s living room moments before pressing the detonator, and upload the footage to TikTok and Instagram under their own names. Sightseers gather on hilltops to watch Gaza burn. National Security Minister Itamar Ben Gvir films himself smiling in front of Palestinian family homes as bulldozers tear them down. Finance Minister Bezalel Smotrich goes on Ynet’s microphone and boasts openly about annexing Gaza up to the “Yellow Line” and annexing southern Lebanon all the way to the Litani River, and goes before cameras after the election to vow that “Jewish settlements will rise in Gaza.” Defense Minister Israel Katz goes on state television to declare that hundreds of thousands of Lebanese families will remain barred from their homes south of the Litani. And on November 4, Prime Minister Benjamin Netanyahu—an indicted fugitive with an active International Criminal Court arrest warrant—stood behind Ben Gvir and Smotrich and pledged in Hebrew: “אנחנו יחד ונישאר יחד” (“We are together and will remain together”).
+
+When a state apparatus no longer bothers to hide its crimes—when soldiers film their own demolitions of schools and homes as entertainment, cabinet ministers campaign on ethnic cleansing in prime time, Western newsrooms bury the footage, American lobby publications agonize over how dead Palestinian children are hurting campaign fundraising, and Washington politicians respond to a massive voter revolt with performative congressional theater while keeping the weapons flowing—we are looking at something structurally darker than a hidden crime. A hidden crime admits the existence of moral law. A crime livestreamed in high definition to a world that refuses to stop it announces that moral law is dead.
+
+Below are the videos the perpetrators filmed themselves, followed by a full-length anatomy of the Israeli and American political-media pathology this week, and the complete, unabridged narrative of every atrocity across Gaza, the West Bank, and Lebanon between October 31 and November 5, 2026.
+
+How to read the boxes. Every event below is verified and deduplicated across our 65+ primary sources for the uniform window October 31 – November 5, 2026, and told in full narrative detail—who, where, when, how, and by whom—with direct hyperlinked sources inline. Any event involving people from outside Palestine—such as Lebanese paramedics, journalists, international volunteers, or United Nations personnel—is set apart in a red box. Any killing, maiming, burning, or gassing of a child or school is marked with the Palestinian flag  and set apart in an amber box. In addition to our full-length sections dissecting Israeli Hebrew media and the US Capitol Hill lobby press, each theater concludes with a red primary-reality box paired against a blue Hebrew-confession box.
+
+Perpetrator & Ground Video Evidence — Unvarnished
+
+Before Western television lawyers and newsroom editors sanitize the week into “clashes” and “security operations,” watch what Israeli soldiers, cabinet ministers, and armed settlers filmed and did in the open:
+
+  
+    Perpetrator Self-Upload • Southern Lebanon
+
+    
+      
+    
+
+    Soldiers Film Inside a Lebanese Family's Living Room Before Blowing It Up: IDF troops record themselves inside a furnished civilian home in southern Lebanon moments before detonating the entire structure. (Direct link • Indexed alongside thousands of soldier uploads in Hebrew University historian Dr. Lee Mordechai’s Bearing Witness Archive).
+
+  
+
+  
+    Cabinet Bragging • Home Demolitions
+
+    
+      
+    
+
+    Minister Itamar Ben Gvir Celebrates Demolishing Palestinian Family Homes: Israel’s National Security Minister personally oversees and films the destruction of Palestinian homes, bragging about accelerating demolitions while cutting off aid. (Direct link).
+
+  
+
+  
+    Systematic Village Erasure • Southern Lebanon
+
+    
+      
+    
+
+    Wiping Out Southern Lebanese Villages During a “Ceasefire”: Israeli engineering units wire and detonate entire blocks of civilian homes across southern Lebanon—50 separate demolitions documented by An-Nahar in a single week. (Direct link).
+
+  
+
+  
+    Biddu, NW of Jerusalem • Family Homes Detonated
+
+    
+      
+    
+
+    Blowing Up Apartment Blocks in Biddu: Occupation engineering units rig and detonate the multi-story family home of prisoner Qadri Samara in Biddu (NW of Jerusalem), followed on Nov 5 by the razing of 5 more residential buildings housing over 100 Palestinians. (Direct link).
+
+  
+
+  
+    Jalud School, South of Nablus • Settler Assault
+
+    
+      
+    
+
+    Raw Footage — Armed Settlers Attempting to Storm Jalud Village School: Israeli settlers descend on Jalud School south of Nablus and attack the school perimeter while pupils and teachers are inside. (Direct link).
+
+  
+
+  
+    Al-Mawasi “Safe Zone” • Tent Massacre Aftermath
+
+    
+      
+    
+
+    Raw Ground Footage — Dead & Wounded Pulled From Bombed Tents in Al-Mawasi, Khan Younis: Casualties arrive at the hospital after an Israeli strike tore through displacement tents in the Al-Mawasi zone of Khan Younis. (Direct link).
+
+  
+
+  
+    Al-Mughayyir • IDF Soldiers Harass Olive Harvester
+
+    
+      
+    
+
+    Raw Footage — IDF Soldiers Harassing a Palestinian Woman Harvesting Olives in Al-Mughayyir: Occupation troops confront and intimidate a Palestinian woman picking olives in the village of Al-Mughayyir (NE of Ramallah). (Direct link).
+
+  
+
+  
+    West Bank Pogroms • Olive Harvest
+
+    
+      
+    
+
+    Armed Settlers Attacking Palestinian Olive Harvesters Under IDF Protection: Settler militias ambush families in their groves with clubs and stones during the most violent olive harvest since records began in 2006. (Direct link).
+
+  
+
+Background • Over 100 Years in the Making
+
+00 — The Litani River & Southern Lebanon: From the 1919 Paris Peace Conference to the 2026 “Yellow Line”
+
+To understand why Israeli engineering troops have blown up 50 civilian buildings across southern Lebanese villages in the last seven days alone (An-Nahar) and why Finance Minister Bezalel Smotrich is openly demanding on Hebrew radio that Israel annex Lebanon up to the Litani River, one must strip away the lie that Israel’s presence in southern Lebanon is a temporary reaction to October 2023. The drive to seize southern Lebanon and the Litani River watershed is a 107-year-old territorial blueprint embedded in the foundational texts of political Zionism:
+
+1919 — The Zionist Organization’s Official Map at the Paris Peace Conference: On February 3, 1919, Chaim Weizmann and the World Zionist Organization submitted their official territorial memorandum to the Allied Supreme Council in Paris. It explicitly demanded that the northern border of the future Jewish state begin on the Mediterranean coast north of Sidon (Saida), encompass the entire lower basin and southern bend of the Litani River, and sweep eastward across Wadi al-Taym, Hasbaya, and the slopes of Mount Hermon (Jabal al-Sheikh). In a November 1919 letter to British Prime Minister David Lloyd George, Weizmann insisted that the Litani’s water power and the headwaters of the Jordan were “vital for the economic future of the country.”
+
+1941 & 1948 — Ben-Gurion’s Diaries & the First Village Massacres: In May 1941, David Ben-Gurion wrote in his diary that natural boundaries required “the Negev in the south, the Litani in the north, and the Gilead in the east.” During the October 1948 Operation Hiram, Israeli brigades crossed into southern Lebanon, occupied over a dozen Lebanese villages all the way toward the Litani, and carried out the Hula Lebanon massacre (October 31 – November 1, 1948), where IDF company commander Shmuel Lahis and his troops machine-gunned between 35 and 58 unarmed Lebanese peasants inside a house and blew the building down on their corpses.
+
+1954–1955 — Moshe Dayan’s “Christian Officer” Formula: In May 1954 and May 1955 (recorded verbatim in Prime Minister Moshe Sharett’s personal diaries), Ben-Gurion demanded the conquest of southern Lebanon up to the Litani River, and Chief of Staff Moshe Dayan laid out the operational blueprint: “The only thing that’s necessary is to find an officer, even just a Major. We should either win his heart or buy him with money, to make him agree to declare himself the savior of the Maronite population. Then the Israeli army will enter Lebanon, will occupy the necessary territory, and will create a Christian regime which will ally itself with Israel. The territory from the Litani southward will be totally annexed to Israel and everything will be all right.”
+
+1978–2000 — The 22-Year Occupation & Khiam Torture Camp: In March 1978, Israel launched Operation Litani, seizing everything south of the river save Tyre, and executed Dayan’s exact 1955 formula by installing renegade Major Saad Haddad’s proxy militia and running the notorious Khiam Detention Center until forced out in May 2000.
+
+November 2026 — Exporting Gaza’s “Yellow Line” to the Litani: Today, the century-old diary entries of Weizmann, Ben-Gurion, and Dayan are being physically bulldozed into the earth. By systematically wiring and detonating entire border towns (Houla, Kfar Kila, Yaroun, Maroun al-Ras, Aita al-Shaab, Odaisseh, Kfar Tebnit, Hadatha, Kounine)—including the demolition this week of the Jabal Amel Intermediate School in Houla—Israel is turning the belt south of the Litani into an uninhabitable moonscape modeled directly on Gaza’s “Yellow Line.”
+
+Anatomy of a Sick Society • Israeli Hebrew Media & Knesset Track (Oct 31 – Nov 5, 2026)
+
+Inside Israel’s Post-Election Moral Abyss: Prime-Time Celebration of Ethnic Cleansing, “Jewish Settlements in Gaza,” and the 53–48–19 Deadlock
+
+To understand why a tiny two-column summary box cannot capture what is happening inside Israeli society in November 2026, you have to listen to what Israelis are saying to one another in Hebrew when they do not think foreigners are translating.
+
+On October 27, 2026, Israel held its first national Knesset election since October 2023. In a healthy society—or even a minimally self-aware one—an election held after the state’s military has killed over 74,600 people in Gaza (including 18,346 schoolchildren), starved two million human beings in flooded nylon tents, and razed dozens of towns across southern Lebanon would be a referendum on stopping the slaughter. Instead, as documented across Channel 12 (Hadashot 12), Kan 11, Channel 14, Galei Tzahal, Ynet, Maariv, and Haaretz between October 31 and November 5, the election and its aftermath revealed a society in which genocide is the uncontested consensus across both the governing coalition and the Jewish opposition.
+
+1. The Election Math and the Racist Panic Over Arab Voters: When the final tallies were certified at the start of November, the 120-seat Knesset was deadlocked (Ynet): Prime Minister Benjamin Netanyahu’s right-wing and ultra-Orthodox/Kahanist bloc won 53 seats (short of the 61 needed for a majority); the so-called “opposition” bloc led by former IDF Chief of Staff Gadi Eisenkot won 48 seats; and the Palestinian/Arab-led parties (the Joint List and Ra'am) surged to a record 19 seats. How did Netanyahu’s Likud, Ben Gvir’s Otzma Yehudit, and Channel 14 respond to Palestinian citizens of Israel casting ballots in record numbers? Not by acknowledging their existence, but by treating Arab voting itself as a security crime. On election day and throughout this week, Ben Gvir’s police arrested Arab citizens at polling stations while Netanyahu’s ministers and Channel 14 panels demanded that Shin Bet Director David Zini open an intelligence investigation into “voter bribery” and “foreign interference” behind the high Arab turnout. And how did the “centrist” opposition leader Gadi Eisenkot respond? While accusing Netanyahu of trying to delegitimize the election, Eisenkot’s camp made clear that they too rule out a Palestinian state, support permanent military buffers in Gaza and Lebanon, and treat the 19 Arab-led Knesset seats as untouchable pariahs that cannot be included in a governing coalition.
+
+2. “We Are Together and Will Remain Together” — The Kahanist Lock-In (Nov 4): When The Washington Post and Western diplomats floated the fantasy this week that the 53-seat deadlock might persuade Netanyahu to dump Itamar Ben Gvir and Bezalel Smotrich in favor of a “moderate” unity government with Eisenkot, Netanyahu immediately crushed that illusion in Hebrew. In face-to-face meetings and calls reported across Channel 14, Ynet, and Times of Israel through Wednesday, November 4, Netanyahu locked arms with Smotrich and Ben Gvir and issued a formal loyalty oath: “אנחנו יחד ונישאר יחד” (“We are together and we are staying together” — Times of Israel). Empowered by that pledge, Finance Minister Bezalel Smotrich stepped before the Hebrew press and declared that opposition celebrations would never reverse his West Bank annexations and publicly vowed that “Jewish settlements will rise in Gaza”—right on top of the graves and flattened neighborhoods where 2.1 million Palestinians are currently penned behind concrete blocks.
+
+3. Normalizing Mass Demolition as Real-Estate News (JFeed, Channel 14, Ynet): Watch how the Hebrew and right-wing Israeli press reported the November 5 destruction of five multi-story apartment buildings in Biddu (northwest of Jerusalem) that threw more than 100 Palestinian men, women, and children into the winter street without warning. On JFeed and right-wing Hebrew channels, the violent expulsion of a hundred human beings from their homes at dawn is reported with clinical satisfaction as routine municipal housekeeping—“IDF Demolishes 5 Structures in Biddu Village, 100 Palestinians Evacuated”—reducing families watching bulldozers crush their bedrooms to trespassers being “evacuated” for lacking Israeli building permits that Israel refuses to issue to Palestinians in 99% of Area C. Meanwhile, on Ynet’s podcast and Kan 11, Smotrich and Defense Minister Israel Katz openly discuss annexing Gaza up to the “Yellow Line” (HaKav HaTzahov) and turning the Litani River in Lebanon into Israel’s new northern border: “I would very much like to annex at least up to the Yellow Line in Gaza and up to the Litani in Lebanon... because if a war ends along the same lines where it began, what will deter the enemy from going to war again?” (Times of Israel).
+
+4. Soldiers Uploading Their Own War Crimes as Social Currency: As Hebrew University historian Dr. Lee Mordechai has documented in his exhaustive Bearing Witness Archive, this sickness is not confined to cabinet ministers. Thousands of active-duty and reserve IDF soldiers—ordinary young Israelis who return on weekends to cafes in Tel Aviv, Jerusalem, and Haifa—have filmed and uploaded videos of themselves rummaging through Palestinian women’s bedrooms, laughing inside Lebanese family homes in Houla, Kfar Tebnit, and Odaisseh before detonating them, and celebrating as entire residential blocks collapse into dust (Middle East Eye). They upload these videos under their own real names because inside Israeli society today, blowing up a family’s home or a village school carries zero social stigma; it is a badge of pride.
+
+Anatomy of Complicity • US Capitol Hill, Midterms & The Jewish Insider Track (Oct 31 – Nov 5, 2026)
+
+Inside the American Donor & Lobby Bubble: How Washington and Jewish Insider Reacted to a Historic Voter Revolt Over War and Genocide
+
+Now cross the Atlantic and look at the mirror image of this pathology in Washington, D.C., and inside the pages of Jewish Insider—the daily bulletin of the American pro-Israel donor class, AIPAC, and the Republican Jewish Coalition (RJC)—between October 31 and November 5, 2026.
+
+On Tuesday, November 3, 2026, American voters delivered a political earthquake, sweeping Republicans out of power in both the House of Representatives and the U.S. Senate. Why did voters revolt? Even Vice President JD Vance was forced to admit the truth in a blistering public post on X on Wednesday, November 4 (The Guardian): citing internal polling of Trump-Vance 2024 voters who defected to Democrats in 2026, Vance stated that virtually the entire defection was driven by four demands: (1) “End the war with Iran,” (2) “Focus on the cost of living and inflation,” (3) “Put America First,” and (4) “Change our relationship to Israel.” Taking a direct swipe at the pro-war lobby and Benjamin Netanyahu’s Washington architects, Vance wrote: “If you’d like to argue it was worth it, that losing the Senate for the next 6 years was worth it, then do so. Argue it was a worthwhile cost to pay. Agree or disagree, that’s at least honest. But everyone knows why we lost.”
+
+Yet if you read every article published by Jewish Insider during this exact five-day window, you enter a parallel moral universe where 74,618 dead Palestinians, two infants burned alive in a Khan Younis tent, and fifty demolished Lebanese villages do not exist as human tragedies—they exist only as messaging headaches for pro-Israel PACs:
+
+The $30.6 Million War Against Abdul El-Sayed—And Haley Stevens’s Church Defection to a Republican: In Michigan’s open U.S. Senate race, progressive former public health director Abdul El-Sayed—who spoke openly against the genocide in Gaza—was made the single largest target in America by AIPAC’s super PAC, the United Democracy Project (UDP), which poured over $30.6 million into the primary (part of a massive $120M+ 2026 war chest) to try to install pro-Israel Rep. Haley Stevens. When El-Sayed defeated Stevens in the August primary anyway, watch what the pro-Israel political establishment did in the final days before the November 3 election, as chronicled in detail by Jewish Insider: enraged by a Rebellion PAC ad pointing out that billions in U.S. tax dollars for Israel’s wars could have lowered American grocery prices, and outraged that El-Sayed campaigned alongside anti-war progressive voices, Democratic Rep. Haley Stevens walked into a Detroit church alongside Republican nominee Mike Rogers and endorsed the Republican over her own party’s nominee! Calling her betrayal of Democratic voters a “decision of conscience,” Stevens was immediately cheered on by Democratic Senator John Fetterman (D-PA), who went to Jewish Insider to praise Stevens for “holding El-Sayed accountable for his fixation with ‘Jewish money’.” Think about the moral inversion of that sentence: when a candidate objects to a billionaire-funded super PAC spending $30.6 million to buy a Senate seat for a foreign military that is bombing children in tents, the sitting Senator from Pennsylvania and the pages of Jewish Insider smear the objection to war-profiteering money as bigotry—while saying not a single word about the children those bombs are tearing apart.
+
+Michigan Voters Crush the Lobby Anyway (52.5% to 45.5%): Despite AIPAC/UDP’s tens of millions, despite the Republican Jewish Coalition (RJC) pouring money into Michigan to peel away suburban voters, and despite Haley Stevens and John Fetterman sabotaging their own party’s nominee in the final 72 hours, Michigan voters elected Abdul El-Sayed to the United States Senate by 7 points (52.5% to 45.5%), making him the first Muslim Senator in U.S. history (Jewish Insider). And how did Jewish Insider cover his historic victory on November 4? With a hand-wringing dispatch on the “anxiety” of local pro-Israel establishment donors—and with immediate focus on the fact that El-Sayed refused to pledge his vote to Chuck Schumer for Senate Majority Leader.
+
+Chuck Schumer’s Revitalized Majority & The Coming Performative Theater in Congress: That brings us to the most dangerous deception now unfolding in Washington. As Jewish Insider happily noted on November 4, the Democratic sweep of the Senate has saved and revitalized Senate Leader Chuck Schumer—the self-described “shomer” (guardian) of Israel in the Senate. For the next several months, readers will hear endless breathless media rumblings from Washington about “congressional showdowns,” committee subpoenas, and Joint Resolutions of Disapproval (JRDs) over specific bomb tranches. Understand what that is: it is a pressure-release valve designed to pacify anti-war voters without stopping a single warplane in Gaza or Lebanon. Under U.S. law, non-binding committee letters and symbolic JRD floor votes (which cannot overcome a presidential veto and intentionally leave out the core $3.8 billion annual Foreign Military Financing pipeline, tank shells, drone missiles, and spare parts) allow Democratic leadership to perform “concern” on television cameras while ensuring that the IDF drones firing missiles into tents in Al-Zawayda and Qabrikha never run out of ammunition.
+
+  
+  Special Box — Children’s Deaths & Attacks on Schools (Oct 31 – Nov 5, 2026)
+
+  Two Infant Girls—Habiba Mohammed Zanoun (3 months) and Aseel Abu Suhaiban (6 months)—Burned Alive in an Al-Mawasi Displacement Tent (Khan Younis): In the Al-Nakhil displacement camp (near the Eita area of Al-Mawasi, west of Khan Younis), a fire tore through a family’s nylon shelter tent. Because Israel’s blockade has cut off cooking gas and safe heating fuel across the Gaza Strip, displaced mothers have been forced to cook and warm water over open flames inside highly flammable plastic and fabric tents. The flames engulfed infant Habiba Mohammed Zanoun (2–4 months old) and infant Aseel Abu Suhaiban (6–7 months old). Both babies were rushed with catastrophic third-degree burns to the Nasser Medical Complex, where doctors could only watch them die (Gaza Herald, Palestine Chronicle).
+
+  Four-Year-Old Boy Zain Muhammad Oweis Killed Alongside His Father Outside Cairo School (Al-Rimal, Gaza City, Nov 1): On Sunday morning, November 1, an Israeli missile struck a displacement tent pitched directly outside the Cairo School in the Al-Rimal neighborhood of western Gaza City. The blast killed 4-year-old Zain Muhammad Oweis and his father, Muhammad Oweis, alongside a third civilian, and wounded six others. Outside Al-Shifa Hospital, the boy’s grandfather, Ali Oweis, stood weeping over the small white shroud of his four-year-old grandson (Antiwar.com, Al-Quds).
+
+  17-Year-Old Girl Rimas al-Madhoun Killed in Gaza Municipality Park Tent Strike (Gaza City, Nov 2–3): An Israeli drone fired a missile directly into a cluster of displacement tents pitched near the Municipality Park in central Gaza City, killing 17-year-old Palestinian girl Rimas al-Madhoun inside her family’s shelter and wounding several others.
+
+  Five Teenage Students Murdered & Classrooms Tear-Gassed Inside Welded Steel Cages at Al-Mughayyir Secondary School (NE of Ramallah, Nov 2–4): At Al-Mughayyir Secondary School in the West Bank, Israeli soldiers and armed settlers have already shot dead five students from the school—including 14-year-old Aws al-Naasan (shot dead when armed settlers opened fire near the school), 16-year-old Omar al-Naasan, and 19-year-old Khalil Shehadeh—forcing parents and teachers to weld heavy steel cages and blast barriers around the schoolyard just to keep bullets and settler firebombs off the children’s desks (The Guardian). Between November 2 and November 4, 2026, Israeli soldiers stormed Al-Mughayyir again and fired heavy volleys of toxic tear gas canisters directly through the fencing into the Boys and Girls Schools during class hours, leaving dozens of schoolchildren and teachers choking and collapsing from acute gas inhalation inside their classrooms while soldiers detained teachers at checkpoints outside (Naba News).
+
+  Armed Settlers Storm Jalud Village School (South of Nablus) & IDF Troops Blow Up Jabal Amel School in Houla (Southern Lebanon): In Jalud (south of Nablus), armed settler militias backed by IDF troops repeatedly attacked the village school, forcing teachers to form a human wall in the schoolyard to protect screaming elementary pupils (Arab48, WAFA). Across the border in Houla, southern Lebanon, Israeli soldiers entered the empty Jabal Amel Intermediate School, wired its classrooms with military explosives, and blew the entire school building to rubble (L'Orient Today).
+
+  18,346 Palestinian Schoolchildren Killed & 97% of Gaza Schools Hit Since October 2023: According to the Palestinian Ministry of Education and UN OCHA, cumulative Israeli attacks in Gaza have killed 18,346 schoolchildren, wounded 27,884 students, and killed 799 teachers and school staff, while hitting 97% of all school buildings (547 of 564) in the Gaza Strip.
+
+⚠ Special Box — Paramedics, Journalists, International Volunteers & UN Personnel (Oct 31 – Nov 5, 2026)
+
+  Lebanese Paramedic & Municipal Councilman Mohammad Nasser Younes Assassinated, Photojournalist Kamal Younes Maimed by Israeli Drone in Qabrikha (Southern Lebanon, Wed Nov 4): In broad daylight on Wednesday, November 4, an Israeli drone fired a guided missile at a motorcycle traveling through the village of Qabrikha (Marjayoun District), blowing the vehicle to pieces. The strike killed Mohammad Nasser Younes—a volunteer paramedic with the Islamic Risala Scout Association and an elected member of the nearby Markaba Municipal Council—and inflicted severe shrapnel wounds on Lebanese photojournalist Kamal Younes (The Cradle, Al-Mayadeen, Naharnet). How did the IDF justify murdering a paramedic and maiming a cameraman during a ceasefire? It issued a statement claiming the two men were “suspects observing Israeli troops.”
+
+  International Olive Harvest Volunteers Beaten & Chased by Settler Militias and IDF Troops (West Bank, Oct 31 – Nov 5): International solidarity volunteers accompanying Palestinian families into olive groves in Burin, Deir Istiya, Turmus Ayya, and Al-Mughayyir were repeatedly ambushed by masked settlers wielding clubs and iron bars while IDF soldiers fired stun grenades and tear gas at the volunteers and declared the groves “closed military zones” to expel foreign witnesses (Mondoweiss, UN OCHA).
+
+  UNRWA Paralyzed by Israel’s Blockade of Generator Lubricant Oil & UNIFIL Positions Fired Around in Southern Lebanon: UNRWA Situation Report #238 confirmed that Israeli authorities have completely blocked the entry of engine lubricant oil for generators into Gaza for weeks, threatening to seize up the emergency generators powering UN health clinics, water wells, and sewage pumps, while in southern Lebanon, IDF demolitions and artillery strikes in Houla, Kfar Kila, and Kfar Shuba continued directly adjacent to UNIFIL peacekeeper patrols.
+
+01 — Gaza Strip: Unabridged Narrative of the “Ceasefire” Kill Zone (Oct 31 – Nov 5, 2026)
+
+Verified Gaza Ministry of Health Delta Since Briefing VIII (Oct 31 → Nov 4/5, 2026):
+
+• Cumulative Documented Toll (Oct 7, 2023 – Nov 4, 2026): 74,618 killed (up +48 from 74,570 in Briefing VIII) and 175,920 wounded (up +112 from 175,808), plus at least 4 more killed on Thursday morning, Nov 5.
+
+• Killed Since the Oct 10–11, 2025 “Ceasefire”: 1,602 killed in new Israeli strikes (up +28 from 1,574), 5,794 wounded (up +107 from 5,687), and 847 bodies recovered from under rubble (up +2 from 845), alongside 18 missing victims formally verified and added by the MoH judicial committee between Oct 31 and Nov 2 (28 + 2 + 18 = 48).
+
+1. Dawn on Thursday, November 5: Two Drone Missiles Into Abdul-Rahim Matar’s Sleeping Tent in Al-Zawayda
+
+Before sunrise on Thursday, November 5, 2026, in the coastal displacement belt west of Al-Zawayda in the central Gaza Strip, dozens of displaced families were sleeping inside rows of thin nylon and canvas tents. There were no fortifications, no tunnels, and no combat taking place. Above them in the dark sky hovered an Israeli military attack drone. Without warning, the Israeli operator locked onto one of the family tents and fired two guided missiles directly through its roof.
+
+The double explosion shredded the tent and sent white-hot shrapnel slicing through the adjacent shelters. Inside the targeted tent, 27-year-old Abdul-Rahim (Abed) Walid Matar (عبد وليد مطر) was killed instantly, his body torn apart on his bedding. Around him, women and young children woke screaming in the dark, bleeding from deep shrapnel wounds and burns as neighbors tore through the collapsed canvas with their bare hands to pull them out. Ambulances carried Matar’s body and the wounded children to Al-Aqsa Martyrs Hospital in Deir al-Balah, where doctors worked in wards already pushed past breaking point by Israel’s fuel and medicine blockade (Filastin, Palestine Chronicle). Hours later on Thursday morning, Israeli quadcopter drones and artillery batteries opened fire again on civilian areas in Al-Bureij Refugee Camp and Khan Younis, killing at least three more Palestinians.
+
+2. The Bir 19 Execution of a Displaced Mother & The Burning Alive of Two Infants in Al-Mawasi
+
+Move south to Khan Younis and the coastal strip of Al-Mawasi—the very strip of sand dunes that Israeli military leaflets ordered hundreds of thousands of Palestinians to flee into for “safety.” Around the water well known as Bir 19 (بئر 19) in southern Al-Mawasi, Israeli tanks and sniper positions have been firing incessantly at displaced families trying to salvage blankets and food from tents pitched near the military’s shifting perimeter. Earlier this week, as documented by Filastin and Zaman FM, a displaced Palestinian woman said goodbye to her family and walked back down the road toward Bir 19 with a single purpose: to check on her family’s displacement tent and retrieve what was left inside before winter rain soaked it. She carried no weapon. Israeli occupation soldiers stationed along the southern Khan Younis axis watched her approach her tent, aimed their rifles, and shot her dead on the sand.
+
+Children — Two Infant Girls Burned Alive in Al-Nakhil Tent Camp (Al-Mawasi, Khan Younis)
+
+Just northwest of Bir 19, in the Al-Nakhil displacement camp near the Eita area of Al-Mawasi, another kind of engineered death unfolded inside a family tent (Gaza Herald). Because the Israeli government has choked off the entry of cooking gas cylinders and electricity into Gaza for over three years, families living under nylon tarps have no way to boil water, sterilize bottles, or cook food except by lighting wood, cardboard, or scrap plastic inside or beside their tents. When a small cooking fire caught the dry nylon wall of a tent in Al-Nakhil camp, the plastic shelter turned into a furnace in seconds, dripping molten synthetic fabric onto two baby girls lying inside: Habiba Mohammed Zanoun (barely 3 months old) and Aseel Abu Suhaiban (6 months old). Their mother suffered severe burns trying to pull them from the flames. Both infants were rushed screaming to the Nasser Medical Complex in Khan Younis—a hospital stripped of specialized pediatric burn dressings and pain medication by the Israeli siege—where both babies died of their burns.
+
+Across the same Al-Mawasi and western Khan Younis corridors between November 1 and November 4, Israeli drones and artillery hunted civilians in the streets: strikes on tents and street gatherings at Ard al-Manga, Zorob Street, and the Bir 19 Junction killed Mohammed Ali Abu Shaar (محمد علي أبو شعر) and Asaad Qishta (أسعد قشطة), while in the Japanese Neighborhood northwest of Khan Younis, Israeli fire killed Mahmoud Jihad Mahmoud Quffa (محمود جهاد محمود قفه) and critically wounded 39-year-old Imad Omar Radi, who died of his wounds on Tuesday morning, November 3 (Shehab, Safa, WAFA).
+
+3. Hunting the Civil Police in Al-Mawasi: 76 Officers Murdered Since the “Ceasefire” to Engineer Chaos
+
+Why does Israel systematically bomb municipal police officers standing at street corners and college gates in Al-Mawasi? Because civil police are the only force protecting food convoys, bakeries, and displaced families from armed gangs and social collapse. Twice in seventy-two hours this week, Israeli drone operators targeted civil police posts in Khan Younis:
+
+On Sunday morning, November 1, an Israeli drone fired a missile directly at a civil police unit stationed at Ard al-Manga in Al-Mawasi, killing five Palestinian police officers on the spot and wounding civilians passing by (Antiwar.com).
+
+On Tuesday, November 3, an Israeli aircraft struck a small police checkpoint at the entrance gate of the University College of Applied Sciences in Al-Mawasi, where thousands of displaced families are sheltering. The blast killed three people, including 44-year-old First Lieutenant Khaled Ibrahim Mohammed Shalouf—an officer originally displaced from Rafah—and wounded several bystanders (Palestine Chronicle). According to Gaza’s Interior Ministry, Shalouf’s assassination brought the number of civil police and security personnel killed by Israel since the October 2025 ceasefire alone to 76 officers.
+
+4. Gaza City: Four-Year-Old Zain Oweis Killed Outside Cairo School, 17-Year-Old Rimas al-Madhoun Killed in Municipal Park, and 20+ Civilians Crushed Under a Collapsed Ruin
+
+Children — 4-Year-Old Zain Oweis & 17-Year-Old Rimas al-Madhoun Killed in Gaza City Tents
+
+The Cairo School Tent Strike (Sunday, Nov 1): In the bombed-out Al-Rimal neighborhood of western Gaza City, displaced families had pitched tents along the wall of the Cairo School, hoping the proximity of a known school building would spare them. On Sunday morning, November 1, an Israeli missile slammed directly into a family tent outside the school gate. When the smoke cleared, 4-year-old Zain Muhammad Oweis and his father, Muhammad Oweis, lay dead alongside a third civilian, while six others writhed on the pavement with shrapnel wounds (Al-Quds). At Al-Shifa Hospital, the boy’s grandfather, Ali Oweis, held his grandson’s small shrouded body before burial, asking reporters what threat a four-year-old boy sleeping outside a school posed to a nuclear-armed state.
+
+The Municipality Park Drone Strike (Nov 2–3): Less than forty-eight hours later, an Israeli drone targeted a makeshift encampment pitched beside the Gaza Municipality Park in the center of the city. The missile tore into a family tent and killed 17-year-old Rimas al-Madhoun, a teenage girl who had survived three years of bombardment only to be blown apart inside a park tent during a “ceasefire.”
+
+On the same day, an Israeli drone strike on a civilian car in Tal al-Hawa killed Hani Hamed Kahil, and another drone strike killed a civilian in Al-Musaddar village in Central Gaza.
+
+Crushed Alive by the Architecture of Siege (20+ Killed in Gaza City Building Collapse — UN OCHA): Because the Israeli military has seized and bulldozed over 70% of the Gaza Strip—physically dragging the yellow concrete demarcation blocks of the “Yellow Line” westward in Al-Shujaiyeh, Al-Bureij, Deir al-Balah, and Al-Maghazi while burning down surviving houses (Al Jazeera, UN OHCHR)—over 2.1 million human beings are crammed into less than 30% of the Strip. With Israel blocking tents and winter shelter kits, desperate families have moved back underneath the cracked, leaning concrete slabs of multi-story buildings that were bombed earlier in the war. This week, as documented by UN OCHA, one of those structurally shattered residential buildings in Gaza City finally gave way and pancaked down onto the families sleeping inside, crushing more than 20 displaced Palestinian men, women, and children to death under tons of concrete that civil defense crews—deprived of heavy excavators by Israel—had to dig at with sledgehammers and bare hands.
+
+Meanwhile, UNRWA Situation Report #238 documented that Israel has allowed generator engine lubricant oil stocks in Gaza to hit 0% (complete depletion), threatening to shut down hospital incubators and water desalination plants across the Strip, while over 21,000 critically wounded and sick patients remain trapped behind closed crossings awaiting medical evacuation abroad.
+
+→ Primary Palestinian & UN Ground Reality (Oct 31 – Nov 5, 2026)
+
+MoH Gaza / WAFA / Filastin / Shehab / Gaza Herald / UNRWA / OCHA:
+
+74,618 killed, 175,920 wounded cumulative (+48 dead, +112 wounded since Briefing VIII); 1,602 killed in post-Oct 2025 “ceasefire” strikes.
+
+Abdul-Rahim Walid Matar (27) killed by two drone missiles in his sleeping tent west of Al-Zawayda (dawn Nov 5); displaced mother shot dead checking her tent at Bir 19.
+
+Infants Habiba Zanoun (3 mos) & Aseel Abu Suhaiban (6 mos) burned alive in Al-Mawasi tent fire; 4yo Zain Oweis & father Muhammad Oweis killed outside Cairo School; 17yo Rimas al-Madhoun killed in Municipality Park tent.
+
+8 civil police officers assassinated across Al-Mawasi (including 1st Lt. Khaled Shalouf, 44 — 76 officers killed since ceasefire); 20+ civilians crushed in Gaza City building collapse.
+
+→ Israeli Hebrew Confessions & Perpetrator Uploads (Oct 31 – Nov 5, 2026)
+
+Ynet / Channel 14 / Times of Israel / Soldier Social Media Uploads:
+
+Finance Minister Bezalel Smotrich (Ynet / Post-Election Remarks): Openly confessed that the “Yellow Line” (HaKav HaTzahov) in Gaza is meant for permanent seizure and settlement: “I would very much like to annex at least up to the Yellow Line in Gaza and up to the Litani in Lebanon” (Times of Israel), adding after the Oct 27 election that “Jewish settlements will rise in Gaza.”
+
+Perpetrator Videos (Middle East Eye / Bearing Witness Archive): Active-duty and reserve IDF engineering soldiers continue filming themselves laughing and cheering as they detonate residential blocks inside Gaza’s buffer zones during the ceasefire (Middle East Eye).
+
+02 — West Bank & East Jerusalem: Unabridged Narrative of Caged Schools, Clubbed Farmers & Bulldozed Towns (Oct 31 – Nov 5, 2026)
+
+West Bank Escalation Summary (Oct 31 – Nov 5, 2026):
+
+• Schools Under Siege: Al-Mughayyir Secondary School (where 5 teenage students have already been killed by soldiers and settlers) hit with direct tear-gas barrages inside its welded-cage Boys and Girls classrooms, suffocating dozens of children; Jalud Village School repeatedly stormed by armed settlers.
+
+• Record Olive Harvest Pogroms: Over 500 settler/military attacks across ~200 communities—the highest monthly/seasonal total since records began in 2006—cutting Palestine’s olive oil harvest by 50%; 53-year-old Zarafa Ayayda shot in the foot and her 60-year-old husband beaten with clubs in Al-Shuyukh (Hebron).
+
+• Mass Demolitions, Home Seizures & Land Confiscations: 5 multi-story buildings (12 apartments) demolished in Biddu on Nov 5 displacing 100+ Palestinians (following the detonation of prisoner Qadri Samara’s family home); 15 homes demolished/detonated and 3,300+ displaced in the 11-day Hebron military siege (ended Nov 2); 8 family homes seized by armed settlers in Al-Duyuk al-Tahta (Jericho); 2,536.44 dunams confiscated NW of Ramallah via Smotrich’s Declaration No. הכ/08/26; ~30 abducted in dawn Nov 5 raid on Dheisheh Camp and journalist Samer Khweira re-arrested in Nablus.
+
+1. Children Learning Inside Steel Cages: How Israeli Soldiers Gassed the Classrooms of Al-Mughayyir After Murdering Five of Its Pupils
+
+Children & Schools — Five Pupils Murdered & Classrooms Gassed Inside Welded Cages at Al-Mughayyir
+
+Drive twenty-five kilometers northeast of Ramallah to the Palestinian agricultural village of Al-Mughayyir, ringed by violent settler outposts whose gunmen work hand-in-glove with the Israeli army. Over the past year, Israeli soldiers and armed settlers have turned the teenagers of Al-Mughayyir Secondary School into targets for live rifle fire. Five teenage boys from the village school have already been shot dead (The Guardian): 14-year-old Aws al-Naasan was shot dead alongside a parent when armed settlers opened fire near the school, and 16-year-old Omar al-Naasan and 19-year-old Khalil Shehadeh were gunned down by Israeli soldiers during a joint military-settler assault on the village. To keep the surviving children from being shot through the classroom windows or burned by settler Molotov cocktails, the teachers and parents of Al-Mughayyir had to weld tall steel mesh cages and erect concrete blast walls around the entire perimeter of the school.
+
+Between Monday, November 2, and Wednesday, November 4, 2026, Israeli occupation soldiers showed the children of Al-Mughayyir that steel cages cannot stop poison gas. First, soldiers held teachers at military checkpoints outside the village to prevent them from reaching their classes. Then, armored IDF vehicles rolled up to the caged perimeter of both the Al-Mughayyir Boys School and the Al-Mughayyir Girls School during school hours and fired volley after volley of heavy military tear-gas canisters directly into the schoolyards and classrooms (Naba News). Trapped inside the very steel enclosures built to protect them from bullets, dozens of young boys, girls, and teachers collapsed on the classroom floors choking, vomiting, and suffering acute asphyxiation as thick white chemical smoke filled the rooms.
+
+Just north in the Nablus governorate, at the village school of Jalud, armed settlers descended from surrounding hilltops under the protection of IDF soldiers and repeatedly tried to storm the school gates during the school day, screaming threats and hurling stones while elementary children cried inside and teachers locked arms across the entrance to shield their pupils with their own bodies (Arab48, WAFA).
+
+2. Blood in the Olive Groves: 53-Year-Old Zarafa Ayayda Shot in the Foot, Her 60-Year-Old Husband Clubbed, and 500+ Pogroms Across the West Bank
+
+For Palestinian families in the West Bank, the autumn olive harvest is not merely an agricultural season; it is how families pay for bread, schoolbooks, and winter heating for the entire year. According to the Colonization and Wall Resistance Commission (CWRC) and UN OCHA, October and early November 2026 have witnessed the most violent, systematic campaign of settler-military terror against the olive harvest since recordkeeping began in 2006: more than 500 documented attacks across roughly 200 villages, uprooting or burning tens of thousands of ancient trees and slashing Palestine’s annual olive oil production in half—from 21,000 tons down to barely 10,000 tons (Mondoweiss).
+
+Look at what a single day of that campaign looks like on the ground:
+
+Wadi Abu Safar, Al-Shuyukh (Northeast of Hebron): A 53-year-old Palestinian woman named Zarafa Ayayda and her 60-year-old husband walked into their family olive grove in the Wadi Abu Safar area of Al-Shuyukh to pick their trees. Armed Israeli settlers ambushed the elderly couple in their grove. At close range, a settler fired live ammunition into 53-year-old Zarafa Ayayda’s foot, shattering the bone, while other settlers swarmed her 60-year-old husband and beat him mercilessly over the head and body with heavy wooden clubs before leaving both bleeding among the olive trees (WAFA).
+
+Deir Istiya & Qarawat Bani Hassan (West of Salfit, Nov 2–4): In the Wadi Abbas and Al-Wad al-Qibli groves of Deir Istiya, masked settlers armed with iron bars, wooden clubs, and canisters of military pepper spray ambushed Palestinian families harvesting their crop, beating farmers until their limbs fractured and spraying chemical irritant into their eyes, while in neighboring Qarawat Bani Hassan, Israeli soldiers marched into the groves at gunpoint and expelled the farmers so settlers could steal the remaining olives.
+
+16 Coordinated Attacks Across 7 Governorates in 12 Hours (Tue Nov 3 — WAFA, Al-Quds): Within a single 12-hour window on Tuesday, November 3, settler militias and IDF soldiers carried out 16 separate attacks across seven West Bank governorates: in Khala'il al-Louz (southeast of Bethlehem), soldiers beat olive pickers with rifle butts and abducted three brothers from their family grove; in Beit Anan (northwest of Jerusalem), troops fired tear gas and stun grenades at families picking olives, suffocating dozens; in Abu Falah (northeast of Ramallah), roughly 80 armed settlers invaded the village groves on November 4, firing live bullets over farmers’ heads and stealing their harvested sacks and ladders; and in Qaffin (north of Tulkarm), soldiers arrested farmers inside their groves and confiscated their agricultural tractors (Al-Quds).
+
+3. Bulldozers and Dynamite in Biddu, Hebron, and Jericho: Over 3,400 Displaced & 2,536 Dunams Stolen by Decree
+
+While settler militias attacked the groves, the Israeli army and Civil Administration—operating directly under Finance Minister Bezalel Smotrich and National Security Minister Itamar Ben Gvir—carried out a week of mass home demolitions and land theft:
+
+The Biddu Demolitions (Northwest of Jerusalem — Nov 5): At dawn on Thursday, November 5, a massive column of Israeli military vehicles and armored D9 bulldozers stormed the town of Biddu, northwest of occupied Jerusalem. Following up on their earlier punitive detonation of the multi-story family home of prisoner Qadri Samara—where engineering troops first bulldozed the ground floor and then packed the upper floors with explosives, blowing the building apart and damaging his brother Wael Samara’s home next door while forcing neighbors to sleep in local mosques—Israeli forces on November 5 surrounded five multi-story residential buildings containing 12 family apartments belonging to the Al-Sheikh, Shamasneh, and Al-Dali families (Middle East Eye, JFeed). Without prior warning, soldiers forced more than 100 Palestinian men, women, and children out into the cold morning street and brought the five apartment buildings crashing down into piles of concrete and twisted rebar.
+
+The 11-Day Siege of Hebron: 3,300+ Forced From Their Homes at Gunpoint & 15 Homes Demolished (Ended Mon Nov 2): On Monday, November 2, Israeli forces finally pulled back from the Al-Jalda and Deir Bahha (Ein Deir Baha) neighborhoods of Hebron after an 11-day military siege ordered by Netanyahu’s cabinet. For eleven days and nights, soldiers had turned entire residential blocks into a closed military zone, forcing between 3,300 and 5,000 Palestinians out of their homes at gunpoint, turning family living rooms into IDF barracks, smashing furniture, and demolishing or detonating 15 homes and commercial structures—including blowing up the family homes of the Al-Ja'ba family (Wattan News, Middle East Eye). On the same day (Nov 2) in Um Salamuna south of Bethlehem, bulldozers demolished the inhabited 150-square-meter family home of Nader Abu Shaqra.
+
+Armed Settlers Seize 8 Palestinian Family Homes in Jericho (Wed Nov 4): In the village of Al-Duyuk al-Tahta (Ein ad-Duyuk at-Tahta) just west of Jericho in the Jordan Valley, armed Israeli settlers—escorted and protected by IDF soldiers—raided the community on Wednesday, November 4, broke into eight Palestinian family homes, and physically took them over, planting Israeli flags on the roofs as soldiers stood guard outside (WAFA).
+
+Smotrich’s Declaration No. הכ/08/26 — Stealing 2,536.44 Dunams Northwest of Ramallah (Nov 3): On Tuesday, November 3, Smotrich’s Civil Administration issued formal military Declaration No. הכ/08/26, confiscating 2,536.44 dunams (over 626 acres) of lush agricultural and pastoral land belonging to the Palestinian villages of Beitillu, Al-Mazra'a al-Qibliya, and Deir Ammar northwest of Ramallah as “State Land” (אדמות מדינה). The explicit purpose of the seizure is to weld the illegal outpost of Kerem Re'im into the sprawling Talmonim settlement bloc (Neria, Nahliel, Talmon, Dolev), severing the villages of northwest Ramallah from one another forever (WAFA).
+
+4. Dawn Abduction Sweeps: 30 Seized in Dheisheh Refugee Camp & Journalist Samer Khweira Dragged From His Home in Nablus
+
+Every night between October 31 and November 5, Israeli armored columns entered West Bank refugee camps and cities between 2:00 a.m. and 5:00 a.m. to terrorize sleeping families:
+
+The Dawn Raid on Dheisheh Refugee Camp (Thu Nov 5): Before dawn on Thursday, November 5, scores of Israeli soldiers stormed Dheisheh Refugee Camp south of Bethlehem, blowing open front doors, smashing furniture and appliances inside dozens of family homes, and abducting roughly 30 Palestinians in a single morning sweep (WAFA)—coming just twenty-four hours after troops abducted 45 Palestinians across the West Bank on Wednesday, November 4, including women, minors, and village council heads in Ramallah, Tulkarm, and Tubas.
+
+The Re-Arrest of Journalist Samer Khweira in Nablus (Dawn Mon Nov 2): At dawn on Monday, November 2, Israeli soldiers raided Asira Street in Nablus, broke into the family home of prominent Al-Araby Al-Jadeed correspondent and former administrative detainee Samer Khweira (سامر خويرة), ransacked his study, and dragged him away in handcuffs in front of his family—just months after he had been released in January 2026 from nine months of imprisonment without charge or trial, and just days after he had been summoned and harassed by the Palestinian Authority’s General Intelligence Service (Shehab, Safa, Arab48).
+
+→ Primary Palestinian & UN Ground Reality (Oct 31 – Nov 5, 2026)
+
+WAFA / Al-Quds / Shehab / Naba News / CWRC / UN OCHA:
+
+Al-Mughayyir Secondary School (where 5 teenage pupils were killed by soldiers/settlers) hit with direct tear-gas barrages inside its welded-cage classrooms, suffocating dozens of pupils; Jalud School stormed by armed settlers.
+
+500+ olive harvest pogroms (highest since 2006); Zarafa Ayayda (53) shot in the foot and her 60yo husband clubbed in Al-Shuyukh; farmers beaten with iron bars in Deir Istiya.
+
+5 apartment buildings (12 units) demolished in Biddu displacing 100+ Palestinians (Nov 5); 15 homes demolished and 3,300+ displaced in 11-day Hebron siege; 8 homes seized by settlers in Al-Duyuk al-Tahta (Jericho); 2,536.44 dunams stolen NW of Ramallah.
+
+~30 abducted in dawn Nov 5 raid on Dheisheh Camp; journalist Samer Khweira re-arrested in Nablus (Nov 2).
+
+→ Israeli Hebrew Confessions & Official Policy (Oct 31 – Nov 5, 2026)
+
+Civil Administration / Channel 14 / JFeed / Ben Gvir & Smotrich Track:
+
+Civil Administration Declaration No. הכ/08/26: Formally designates 2,536.44 dunams of Palestinian village land in Beitillu, Al-Mazra'a al-Qibliya, and Deir Ammar as Israeli “State Land” (אדמות מדינה) to fuse the Talmonim settlement bloc (WAFA).
+
+JFeed & Ben Gvir Celebration: JFeed celebrates the dawn destruction of 5 multi-story apartment buildings in Biddu as routine enforcement against “illegal construction,” while National Security Minister Itamar Ben Gvir films himself celebrating residential demolitions (Watch video).
+
+03 — Southern Lebanon: Unabridged Narrative of Paramedic Assassination, School Demolition & 50 Village Detonations (Oct 31 – Nov 5, 2026)
+
+Lebanon Primary Escalation Summary (Oct 31 – Nov 5, 2026 — 21 Lebanese Primary Outlets & UNIFIL):
+
+• Assassination of Paramedic & Maiming of Photojournalist (Wed Nov 4): Israeli drone strike on a motorcycle in Qabrikha (Marjayoun District) killed Risala Scouts paramedic and Markaba municipal council member Mohammad Nasser Younes and seriously wounded photojournalist Kamal Younes.
+
+• 50 Civilian Buildings Blown Up in 7 Days (An-Nahar): IDF engineering units carried out ~50 controlled demolitions across occupied southern Lebanese towns in a single week—including wiring and blowing up the Jabal Amel Intermediate School in Houla and burning residential homes between Kfar Tebnit, Arnoun, and Zawtar al-Sharqiyah.
+
+• Overnight Nov 4–5 Airstrikes & Olive Harvest Drone Attacks: Heavy Israeli airstrikes and artillery hit Tallouseh, Bani Hayyan, Aita al-Jabal, and Hadatha–Haris; IDF drones dropped stun grenades on Lebanese olive harvesters in Kfar Shuba.
+
+1. Wednesday, November 4 in Qabrikha: The Drone Assassination of Paramedic & Councilman Mohammad Nasser Younes and the Maiming of Photojournalist Kamal Younes
+
+⚠ Non-Palestinian Paramedic & Journalist Targeted — Qabrikha, Southern Lebanon (Wed Nov 4)
+
+On Wednesday, November 4, 2026, in the southern Lebanese village of Qabrikha in the Marjayoun district, two civilians were riding a motorcycle down a village road: Mohammad Nasser Younes—a dedicated volunteer paramedic with the Islamic Risala Scout Association and an elected member of the municipal council of nearby Markaba—and Kamal Younes, a Lebanese photojournalist documenting conditions in the devastated southern border villages (The Cradle, Al-Mayadeen, Naharnet).
+
+Nearly a year into a nominal ceasefire agreement under which Israeli forces were supposed to have withdrawn from southern Lebanon, an Israeli military drone tracked their motorcycle from above and fired a precision missile directly into them. The blast incinerated the motorcycle, killing paramedic and municipal councilman Mohammad Nasser Younes on the roadway and tearing into photojournalist Kamal Younes with severe shrapnel wounds, making it the first fatal Israeli airstrike in southern Lebanon since September. And how did the Israeli military spokesperson explain murdering a rescuer and maiming a journalist inside Lebanese territory? With chilling arrogance, the IDF announced that its drone had struck “suspects who were observing Israeli forces operating in the area”—meaning that in November 2026, a Lebanese paramedic and a Lebanese cameraman looking at foreign occupation troops inside their own country is treated by Israel as a capital offense punishable by instant aerial execution.
+
+2. Blowing Up the Jabal Amel School in Houla, Torching Homes in Kfar Tebnit, and 50 Village Demolitions in Seven Days
+
+What were those Israeli occupation troops doing inside southern Lebanon that they did not want a photojournalist’s camera to record? According to a comprehensive tally by Beirut’s leading daily An-Nahar, Lebanon’s state National News Agency (NNA), and L'Orient Today, Israeli military engineering units carried out approximately 50 separate building demolitions across southern Lebanese villages in the past seven days alone, systematically erasing the civilian infrastructure that would allow families to ever return:
+
+Wiring and Detonating the Jabal Amel Intermediate School in Houla: In the devastated border town of Houla (Marjayoun district), Israeli soldiers walked into the Jabal Amel Intermediate School—a private school serving the children of the town—packed its classrooms and support pillars with military-grade explosives, retreated to a safe distance, and blew the entire school into a heap of concrete rubble while soldiers set fire to surrounding residential homes in the town (L'Orient Today).
+
+Torching Civilian Homes Between Kfar Tebnit, Arnoun, and Zawtar al-Sharqiyah: Further north toward the Litani bend in the Nabatieh district, Israeli troops advanced into the residential outskirts linking Kfar Tebnit, Arnoun, and Zawtar al-Sharqiyah, setting fire to Lebanese family homes and planting demolition charges across Hadatha, Kounine, Kfar Kila, Odaisseh, Yaroun, Maroun al-Ras, and Aita al-Shaab—the exact operations that IDF soldiers have been filming from inside Lebanese living rooms and uploading to TikTok and YouTube Shorts (Watch soldier upload).
+
+Overnight Nov 4–5 Bombardment of Tallouseh, Bani Hayyan, Aita al-Jabal & Hadatha–Haris, and Drone Attacks on Olive Pickers in Kfar Shuba: Following the assassination of paramedic Mohammad Nasser Younes on Wednesday, Israeli warplanes and artillery batteries launched a wave of strikes overnight from Wednesday, November 4 into Thursday, November 5, pounding the outskirts of Tallouseh, Bani Hayyan, Aita al-Jabal, and the valley between Hadatha and Haris (Lebanese NNA, Al-Akhbar). Meanwhile, in the high border village of Kfar Shuba (Hasbaya district), as Lebanese families ventured into their groves to pick olives, an Israeli quadcopter drone hovered directly over the farmers and dropped stun and concussion grenades onto the olive pickers to terrorize them off their land.
+
+→ Primary Lebanese & UNIFIL Ground Reality (Oct 31 – Nov 5, 2026)
+
+Lebanese NNA / L'Orient Today / An-Nahar / Al-Mayadeen / Al-Akhbar / Naharnet:
+
+Wed Nov 4 (Qabrikha): Israeli drone missile struck a motorcycle, killing Risala Scouts paramedic & Markaba municipal councilman Mohammad Nasser Younes and maiming photojournalist Kamal Younes (The Cradle).
+
+50 Civilian Buildings Demolished in 7 Days (An-Nahar): Including the wiring and detonation of the Jabal Amel Intermediate School in Houla (L'Orient Today) and the burning of family homes between Kfar Tebnit, Arnoun, and Zawtar al-Sharqiyah.
+
+Nov 4–5 Strikes & Olive Harvest Terror: Heavy airstrikes/shelling on Tallouseh, Bani Hayyan, Aita al-Jabal, and Hadatha–Haris; IDF drones dropped stun grenades on olive harvesters in Kfar Shuba.
+
+→ Israeli Hebrew Confessions & Perpetrator Uploads (Oct 31 – Nov 5, 2026)
+
+IDF Spokesperson / Kan 11 / Ynet / Jerusalem Post / Soldier Uploads:
+
+Open Admission of Shooting Observers: The IDF admitted targeting the motorcycle in Qabrikha because the paramedic and photojournalist were “observing Israeli forces operating in the area.”
+
+Defense Minister Israel Katz & Finance Minister Bezalel Smotrich: Katz declared that hundreds of thousands of displaced southern Lebanese civilians will not be permitted to return south of the Litani River (Jerusalem Post), while Smotrich demanded formal annexation up to the Litani (Times of Israel).
+
+Soldier Self-Uploads: IDF soldiers continue filming themselves inside furnished Lebanese homes before blowing them up (Watch video).
+
+04 — Overall Synthesis & Verified Cumulative Ledger (Oct 31 – Nov 5, 2026)
+
+Theater
+Window Delta (Oct 31 – Nov 5, 2026)
+Cumulative / Structural Benchmark (As of Nov 5, 2026)
+
+Gaza Strip
++48 killed, +112 wounded added to MoH cumulative ledger (plus 4+ killed on Thu morning Nov 5, including Abdul-Rahim Walid Matar, 27); +28 killed in new post-ceasefire strikes (including 4yo Zain Oweis, 17yo Rimas al-Madhoun, and 8 police officers), +2 bodies pulled from rubble, 2 infants (Habiba Zanoun & Aseel Abu Suhaiban) burned alive in tent fire, 20+ crushed in building collapse.
+74,618 killed and 175,920 wounded since Oct 7, 2023; 1,602 killed and 5,794 wounded since the Oct 10–11, 2025 “ceasefire” (+ 847 recovered from rubble); 18,346 schoolchildren killed; 76 civil police killed since ceasefire; 21,000 patients awaiting medical evacuation; 0% generator lubricant oil.
+
+West Bank & East Jerusalem
+Dozens of schoolchildren suffocated in tear-gas attack on caged Al-Mughayyir Secondary School; 53yo Zarafa Ayayda shot in foot & 60yo husband clubbed in Al-Shuyukh; 5 apartment buildings (12 units) razed in Biddu displacing 100+; 15 homes demolished & 3,300+ displaced in 11-day Hebron siege; 8 homes seized by settlers in Jericho; 2,536.44 dunams confiscated NW of Ramallah; 75+ abducted on Nov 4–5 (30 in Dheisheh Camp) + journalist Samer Khweira.
+500+ olive harvest attacks across ~200 communities (highest since 2006 records began; 50% of olive oil yield destroyed); 5 teenage pupils killed at Al-Mughayyir Secondary School; systematic annexation of Area C under Smotrich’s Civil Administration.
+
+Southern Lebanon
+1 paramedic/councilman killed (Mohammad Nasser Younes) and 1 photojournalist maimed (Kamal Younes) in Nov 4 Qabrikha drone strike; ~50 civilian buildings demolished in 7 days (including Jabal Amel Intermediate School in Houla); homes burned in Kfar Tebnit–Arnoun; overnight Nov 4–5 strikes on Tallouseh, Bani Hayyan, Aita al-Jabal, Hadatha–Haris.
+De facto “Yellow Line” scorched-earth depopulation belt enforced up to 10 km inside Lebanon toward the Litani River; hundreds of thousands of Lebanese barred from returning home by explicit order of Defense Minister Israel Katz.
+
+Free Palestineفلسطين حرة
+
+The History Beneath the Numbers
+
+1947–48, the Nakba. In the Nakba, which means “catastrophe,” between 700,000 and 800,000 Palestinians were forcibly displaced from their homes, and between 400 and 600 Palestinian towns and villages were systematically depopulated or wiped off the map.
+
+1967, the Naksa. In the Naksa, which means “setback,” another 300,000 to 400,000 Palestinians were expelled as Israel occupied the West Bank, East Jerusalem, the Gaza Strip, the Syrian Golan Heights, and the Sinai—making hundreds of thousands of families refugees for the second time.
+
+Today. There are approximately 14.5 million Palestinians worldwide, and UNRWA, the United Nations agency for Palestine refugees, registers and serves 5.9 million of them across Gaza, the West Bank, Jordan, Lebanon, and Syria.
+
+The Desert Bloom Lie. For a century, political Zionism sold the Western world the myth of “a land without a people for a people without a land”—claiming Palestine was an empty desert made fertile only by European settlers. The ancient olive groves being burned and clubbed in Al-Mughayyir, Deir Istiya, and Al-Shuyukh this week—trees tended by Palestinian families for centuries before 1948—are the living proof of why that lie requires bulldozers and dynamite to sustain itself.
+
+↑ Back to top

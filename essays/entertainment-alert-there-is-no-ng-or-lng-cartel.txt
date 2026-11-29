@@ -1,0 +1,261 @@
+TITLE: Entertainment Alert: There Is No NG or LNG Cartel. 
+CANONICAL URL: https://www.sentientmusings.com/essays/entertainment-alert-there-is-no-ng-or-lng-cartel
+
+NG futures spiked 7.17% before retreating to 5% and change. I tried to find an explanation. Media reports suggested it was related to weather. I knew that couldn’t possibly be true because of Super El Niño. Smelling Entertainment, I decided to look. Here’s what we found: a made for movie script. 
+Note: I was not aware of Henry Hub where NG can be bought on the spot same day for a price that has been averaging 46c cents lower this month than where the NG futures were trading at. 
+
+  
+
+  
+    
+
+  
+    
+      Published by Sentient Musings · Editorial & Entertainment
+
+      Coils, Chokes, and Collusion:Inside the Natural Gas Matrix
+
+      By Rakesh Sanghvi, with Google, Claude, and Grok
+
+      Treatment frozen 24 September 2026
+
+      
+        NYMEX NG3.36
+        +0.21 (+6.50%)
+        EIA build53 Bcf
+        Working gas3,351 Bcf
+        vs. last year−146
+        vs. five-year avg.+95
+        stamp4:05 p.m. ET
+      
+
+    
+
+    
+      To understand the global energy chessboard, separate the physical thing from its financial ghost.
+
+      Natural gas is methane taken from shale by hydraulic fracturing. It moves through interstate pipe to power plants, factories, and houses that still heat with flame. Liquefied natural gas is the same molecule cooled to minus 260 degrees Fahrenheit until it collapses into a liquid about six hundred times smaller than the vapor. That compression is what lets it leave the continent on a ship and arrive as someone else’s winter.
+
+      The ghost is the futures strip. On NYMEX, an NG contract is a standardized promise to buy or sell 10,000 MMBtu at a fixed price on a fixed date. Producers use it to keep a bad winter from becoming a bad year. Managed-money funds use it to bet that the next weather map is wrong. The EIA keeps the score that both sides pretend is objective.
+
+      Look at the daily chart on 24 September 2026. In January the market opened a vertical hole. An unseasonably warm winter cancelled the draws everyone had already priced. The United States spent the next nine months walking along the floor of that hole, coiling tighter, waiting for a print that would give the coil somewhere to go.
+
+    
+
+    
+      
+        
+      
+
+      Screenshot of the Finviz daily chart for NYMEX natural gas (@NG), dated 24 September 2026, 4:05 p.m. ET: 3.36, up 0.21, or 6.50 percent. The 53 Bcf injection came in below the consensus estimate; the stockpile itself stood at 3,351 Bcf, 95 Bcf above the five-year average.
+    
+
+    
+      Today’s print was 53 Bcf added for the week ended 18 September. Working gas at 3,351 Bcf: 146 below last year, 95 above the five-year average. The tape called it a below-average build. That sentence is true only against the consensus guess, not against the stockpile. Henry Hub printed 3.36, up 0.21, or 6.50 percent, into the 4:05 p.m. ET stamp, with November briefly narrated toward 3.377. A thin short book met a number that was not the number it wanted. Weather still does most of the work. Calendars do the rest.
+
+      
+        Structural reality
+
+        There is no cartel in the United States natural gas or LNG export markets. The upstream is decentralized, competitive, and regulated. What follows is fiction. Real company names are geography, not defendants. Parallel calendars are not an agreement.
+
+      
+
+      The watchdogs
+
+      When an antitrust question about energy actually appears, two buildings share the file and neither likes to admit it. The Antitrust Division at 950 Pennsylvania Avenue handles criminal allocation and bid-rigging. The FTC’s Bureau of Competition handles mergers, retail conduct, and the Clayton Act’s quieter knives. Before either one works, they run clearance: a negotiation over who owns the investigation. Contested clearances are uncommon. They escalate to the Assistant Attorney General and the Chair when they happen. In life, that is a hallway. In a screenplay, the hallway is enough.
+
+      Treatment — Cubicle
+
+      
+        Continuous from previous treatments…
+
+        Joe stands frozen at his desk, pointing a red dry-erase marker at the glass partition. Sarah sits on the edge of the adjacent desk, twirling an unbent paperclip.
+
+        Joe
+
+        Hypothetically, Sarah. Just play the game with me for two seconds. If there was a coordinated chokehold occurring across the fields today, who ought we to be setting our systems and trade alarms for? What companies? What players? Who runs the boards?
+
+        Sarah smiles thinly, tossing the paperclip onto his desk calendar. She leans in, lowering her voice below the cubicle partition line.
+
+        Sarah
+
+        If I wanted to squeeze a country’s windpipe, Joe, I wouldn’t track fifty tiny family drillers. I’d watch the structural giants who consolidated the playing field while everyone else was sleeping.
+
+        Sarah
+
+        (she takes the marker from his hand)
+
+        First circle on your board is Expand Energy Corporation. It’s the multi-basin behemoth created when Chesapeake and Southwestern joined forces. They operate hundreds of high-volume pads split directly between the Marcellus Shale up north and the Haynesville Basin down in Louisiana. If you want to orchestrate a cross-country volume freeze, you start with Expand’s executive suite. They hold the remote control to both regions.
+
+        Joe
+
+        And what about pure-play Appalachian volume? Expand doesn’t own all of Pennsylvania.
+
+        Sarah
+
+        No, but EQT Corporation owns a massive chunk of it. They are the undiluted pure-play kingpins of Appalachia. Their leadership team openly speaks on investor calls about “market matching” and choking well completions when spot prices turn ugly. Then you look at Range Resources and Antero Resources. Range practically invented the modern Marcellus play—they control massive contiguous acreage blocks with direct infrastructure access to the Northeast pipelines. Together with EQT, they dictate the Appalachian baseline.
+
+        Joe
+
+        Alright, that covers the Northeast pipelines. Who balances the scale on the Gulf Coast near the LNG export terminals?
+
+        Sarah
+
+        That’s where you track the private money. Set your alerts for Comstock Resources, the premier pure-play driller inside the Haynesville Basin. Because their financial lifeblood is tied directly to Louisiana rock, they are hyper-sensitive to low pricing. And right behind them, watch Aethon Energy Management—the ghost ship of the sector. They’re a massive private equity-backed operator. They don’t report to public retail shareholders quarterly, which means they can drop rigs or plug holes quietly without triggering public market alerts.
+
+        Joe
+
+        (staring at the list)
+
+        So how does the magic trick happen, Sarah? How do they pull off a 7 percent day without leaving footprints?
+
+        Sarah
+
+        Hypothetically? It’s all about the overlapping calendars, Joe. The Appalachian pipeline networks file routine maintenance shut-ins for late September months in advance. The operators know exactly when regional pipeline capacity is going to constrict. If the Haynesville private players simultaneously decide to execute a “completion holiday” to conserve capital during that identical operational window… boom. The algorithms see a multi-basin supply drop on the exact day the monthly futures contracts expire. The shorts get vaporized, the price skyrockets, and everyone blames the weather forecast. It’s perfect legal insulation.
+
+        Joe
+
+        It’s beautiful. I’m writing up the preliminary information requests tonight. I’ll flag the cross-market futures patterns for the Bureau chiefs.
+
+        Sarah’s playful demeanor drops. She stands up straight. Her eyes lock onto his.
+
+        Sarah
+
+        Listen to me very carefully, Joe. You can set all the digital alarms you want in this cubicle. You can map out their assets, their corporate structures, and their well counts until your board turns completely red. But whatever you think you find… don’t send it upstairs.
+
+        Joe
+
+        (caught off guard)
+
+        What? Sarah, if this is an engineered squeeze, it’s a structural violation. Why the hell wouldn’t I report it?
+
+        Sarah
+
+        Because the FTC and the DOJ are currently locked in a bureaucratic war over who controls the clearing authority for independent oil and gas probes. If you throw a live grenade into the Assistant Attorney General’s lap right now, it will trigger an institutional turf battle that will tie up our division for years. The top floor doesn’t want a war with the FTC commissions right before an election cycle. You’ll find your career reassigned to reviewing hospital mergers in North Dakota before the ink on your memo even dries. Drop it, Joe. Let it simmer.
+
+        A heavy silence. The ticker on Joe’s monitor stays hot green. Sarah’s face returns to the office mask. She smooths her jacket.
+
+        Sarah
+
+        (casually)
+
+        Anyway… how are the kids doing? Did your oldest manage to get into that advanced STEM academy across town, or are you still dealing with the public school lottery system?
+
+        Joe
+
+        (letting go of the marker)
+
+        Uh… yeah. He got waitlisted. We’re looking at private options now, but it’s steep.
+
+        Sarah
+
+        (walking away)
+
+        Education isn’t cheap anymore, Joe. Protect your income. See you at the briefing tomorrow.
+
+        Int. Georgetown wine bar — night
+
+        Low light. A zinc counter. The kind of place that sells silence by the glass. Joe sits with a notebook he has not opened. Across from him: Miller, mid-fifties, LNG scheduling voice, wedding ring that has learned to travel.
+
+        Miller
+
+        You didn’t call me for basis.
+
+        Joe
+
+        I called you for a window.
+
+        Miller
+
+        Windows have owners.
+
+        He turns the stem of the glass, once.
+
+        Miller
+
+        Late September, Transco and some of the Appalachian laterals file the maintenance they filed in April. That’s public. FERC notices, operator bulletins, the whole church newsletter. Anyone with a terminal and a calendar can see the pipe get narrow.
+
+        Joe
+
+        And Haynesville?
+
+        Miller
+
+        Haynesville doesn’t file poetry. They file frac calendars. When the prompt month is ugly, completions slip. Not a meeting. Not a handshake. Just twenty CFOs looking at the same strip and deciding not to light money on fire the same week. The algorithms call it a supply shock. I call it homework.
+
+        Joe
+
+        That’s a 7 percent day with no fingerprints.
+
+        Miller
+
+        It’s a 7 percent day with too many fingerprints to count, which is the same thing in court. You want a villain, write one. You want the physical market, watch nominations, watch the Gulf feeders into the liquefaction trains, watch who is long November when the storage print misses by a whisper. Weather still does more work than any suite in Oklahoma City.
+
+        Joe
+
+        If I put that in a prelim—
+
+        Miller
+
+        Then you have described capitalism with extra steps. Congratulations. Now close the notebook.
+
+        Joe
+
+        Spot at the hub was two-ninety on Tuesday. The front month is three and change. Who eats forty-six cents at expiry?
+
+        Miller
+
+        Nobody eats it. October isn’t Tuesday. You’re pricing tomorrow’s gas against a month of gas that arrives when the furnaces come on and the caverns are nearly full. The spread is what it costs to have nowhere to put today’s molecule. It closes one of two ways: the cash climbs to meet the paper, or the paper walks down to meet the cash on the last afternoon.
+
+        Joe
+
+        And if someone walks it down on purpose?
+
+        Miller
+
+        Now you’re asking a real question. Forget the drillers. The trick that actually gets caught is boring. A desk holds a book priced off the settlement, then trades like a fire hose in the closing window so the number lands where the book needs it. Banging the close. No cartel. No calendar. One desk, thirty minutes, and a great deal of volume.
+
+        (beat)
+
+        October expires Monday. Watch Monday.
+
+        Joe
+
+        And who catches it?
+
+        Miller
+
+        That’s the part you’ll enjoy. The last time it was big, two regulators both said it was theirs. FERC went after the trader, and seven years later a federal court told FERC the futures belonged to the CFTC. Same waiting room. Different badges.
+
+        A pause. Miller’s phone lights, face-down. He does not turn it.
+
+        Miller
+
+        You’re not here because of gas. You’re here because someone in your building already knows the file is radioactive, and they sent the guy with kids to see if I’d say the word agreement. I didn’t. I won’t. The squeeze, if that’s what you want to call a thin short book meeting a 53 print, does not require a smoke-filled room. It requires a calendar and a winter that forgot to show up in January.
+
+        Joe
+
+        Sarah told me not to send it up.
+
+        Miller
+
+        Sarah’s the only adult on your floor. The clearance fight isn’t a war. It’s a waiting room. Files go in. Careers come out wearing different badges. You want to be the hero of a storage report, do it on your own time. You want to keep the private-school invoice from becoming a character, you let the ticker be green and you go home.
+
+        He stands. Leaves cash that is too precise.
+
+        Miller
+
+        Tell your people I talked about weather. That’s the only sentence that survives a subpoena and a dinner party.
+
+        He is gone. Joe opens the notebook. The page is still blank. On the muted television over the bar, the same candle keeps climbing, as if it had been waiting for him to look.
+
+      
+
+      
+        Notes for the page, not the tape
+
+        Drop the Finviz daily under the January paragraph: the gap, the coil, the 24 September spear. Caption it as a screenshot, dated, with the 3.36 / +6.50 percent stamp and the 53 Bcf line. Do not let the caption repeat the essay’s mistake of calling the stockpile short when it is only the consensus that missed.
+
+        The companies Sarah circles are real operators. Leave them in the scene if the disclaimer stays louder than the title. If a lawyer flinches, Miller already gave you the rewrite: take the names off the dialogue and keep the calendars.
+
+        This is entertainment. The 53 Bcf is a print. The rest is a hallway, a wine bar, and a marker that never makes it onto a memo.

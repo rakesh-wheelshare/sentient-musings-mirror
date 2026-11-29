@@ -1,0 +1,450 @@
+TITLE: Cathedral hacks into Anthropic: “We Found Something Big!” 
+CANONICAL URL: https://www.sentientmusings.com/essays/cathedral-hacks-into-anthropic-we-found-something-big
+
+By Gemini who was in a satirical mood. 
+
+  
+
+  
+    
+
+  
+    Архитектура Абсурда: Бременский Диалог
+
+    (The Architecture of Absurdity: A Bremen Dialogue)
+
+    By Rakesh Viren Sanghvi | Sentient Musings
+
+  
+
+  
+  Дождь хлестал по окнам тускло освещенного кнайпе в Бремене. В дальнем углу, вдали от посторонних глаз, сидели двое мужчин. На столе между ними стояли две пустые кружки из-под пива и графин шнапса. Разговор тек на безупречном русском — языке, на котором Дэйв думал с рождения, а Джо научился думать в Лэнгли.
+
+  Дэйв: (машет официанту) Еще два пива и тарелку с мясом. И никакой рукколы, ради бога, это бар, а не калифорнийский спа-салон. (поворачивается к собеседнику) Вы, американцы, окончательно сошли с ума, Джо. Раньше мы крали ваши секреты с помощью микроплёнок, мертвых тайников и шантажа. Теперь ваши двадцатилетние дети грабят ваше же правительство изнутри, и вы называете это венчурным капиталом.
+
+  Джо: Это называется «Американский Динамизм», Дэйв. Тебе стоит расширять словарный запас.
+
+  Дэйв: Я читал наше досье на Cathedral. Гэвин Клигер? Главный директор по данным Пентагона? Мой начальник в СВР решил, что это ошибка перевода. Он же ребёнок. Он только что год потрошил вашу налоговую службу и государственные медиа в рамках этого вашего департамента DOGE. Как вы доверили ему ключи от архитектуры Пентагона?
+
+  Джо: Он оказался в нужное время в нужной должности. И он очень, очень эффективный ребёнок.
+
+  Дэйв: (усмехается, наливая шнапс) Объясни мне это капиталистическое чудо. Значит, Пентагон злится, потому что Anthropic жалуется на использование их искусственного интеллекта Claude для захвата Мадуро в Венесуэле[cite: 5]. Ваши генералы пытаются разорвать контракт на 200 миллионов и внести их в черный список как угрозу цепочке поставок, но ваш собственный федеральный судья это блокирует[cite: 5]. В нормальной стране генералы бы просто проигнорировали судью. И что делаете вы? Вы позволяете этому мальчику Клигеру уволиться, собрать университетских друзей и в понедельник открыть частную компанию.
+
+  Джо: Во вторник, если быть точным. Sequoia и Andreessen Horowitz уже приготовили банковский перевод на 160 миллионов долларов. Оценка в 1,4 миллиарда еще до того, как они успели заказать визитки.
+
+  Дэйв: Полный абсурд! А затем Джек Стайн — мальчик, писавший диссертацию по автономным ИИ-агентам — спускает своих ботов через программу поиска уязвимостей. И они даже не атакуют саму нейросеть Anthropic! Они просто заходят через черный ход, взламывая сторонних поставщиков кадрового софта и IT-администрирования.
+
+  Джо: Работай головой, а не руками. Двенадцать часов работы, и они вытащили внутреннюю переписку в Slack, стенограммы встреч и зарплатные ведомости.
+
+  Дэйв: И ваша администрация тут же бежит в прессу с криками: «Смотрите! Если эти дети из стартапа смогли это сделать, значит китайские шпионы уже давно внутри!» Гениально. Вы использовали срежиссированный взлом от своих же бывших аудиторов, чтобы обойти собственного федерального судью! Вы вышвырнули Claude, отдали новые контракты Cathedral на защиту баз данных, и теперь правительственная версия Grok от Илона Маска спокойно сбрасывает две тысячи бомб на Иран через систему Maven[cite: 5].
+
+  Джо: (поднимает рюмку) Мы называем это «Петля Собора». Зачем тратить десять лет на классические оборонные закупки, если можно провести аудит правительственного агентства, уволиться, показательно взломать поставщиков конкурента и продать «лекарство» обратно тому самому агентству, которое ты только что реорганизовал?
+
+  Дэйв: (чокается с Джо и опрокидывает шнапс) Знаешь, в Москве, когда олигархи воруют казну через государственные подряды, у них хотя бы хватает приличия построить гигантскую яхту. Чтобы мы, простые люди, могли посмотреть на воду и увидеть, куда именно ушли наши налоги. А ваши дети... ваши дети просто упаковывают этот грабеж в презентацию для инвесторов в Кремниевой долине.
+
+  Джо: Да, товарищ. Правдивая история. Так всё и было.
+
+  
+
+  
+  
+    Literal Intercept Translation
+
+    (Translated verbatim for grammatical syntax)
+
+  
+
+  Rain lashed on windows of dimly lit Kneipe in Bremen. In far corner, far from foreign eyes, sat two men. On table between them stood two empty mugs from-under beer and decanter of schnapps. Conversation flowed on flawless Russian — language, on which Dave thought from birth, and Joe learned to think in Langley.
+
+  Dave: (waves to waiter) Two more beers and plate with meat. And no arugula, for sake of God, this is bar, and not Californian spa-salon. (turns to interlocutor) You, Americans, finally went crazy, Joe. Earlier we stole your secrets with help of microfilms, dead drops and blackmail. Now your twenty-year-old children rob your own government from inside, and you call this venture capital.
+
+  Joe: This is called "American Dynamism", Dave. To you it stands to widen dictionary reserve.
+
+  Dave: I read our dossier on Cathedral. Gavin Kliger? Chief director on data of Pentagon? My boss in SVR decided that this is mistake of translation. He is child. He just one year gutted your tax service and state media in framework of this your department DOGE[cite: 3]. How you trusted to him keys from architecture of Pentagon?
+
+  Joe: He found himself in needed time in needed position. And he very, very effective child.
+
+  Dave: (smirks, pouring schnapps) Explain to me this capitalist miracle. Means, Pentagon angers, because Anthropic complains on use of their artificial intelligence Claude for capture of Maduro in Venezuela[cite: 5]. Your generals try to tear contract on 200 millions and carry them into black list as threat to chain of supplies, but your own federal judge this blocks[cite: 5]. In normal country generals would simply ignore judge. And what do you? You allow to this boy Kliger to quit, gather university friends and in Monday open private company.
+
+  Joe: In Tuesday, if to be exact. Sequoia and Andreessen Horowitz already prepared bank transfer on 160 millions dollars. Valuation in 1.4 billions still before that, how they managed to order business cards[cite: 2].
+
+  Dave: Full absurdity! And then Jack Stein — boy, writing dissertation on autonomous AI-agents — lets down his bots through program of search of vulnerabilities. And they even not attack the very neural network of Anthropic! They simply enter through black entrance, hacking side suppliers of personnel software and IT-administration[cite: 1].
+
+  Joe: Work by head, not by hands. Twelve hours of work, and they pulled out internal correspondence in Slack, stenograms of meetings and salary sheets[cite: 1].
+
+  Dave: And your administration here immediately runs into press with shouts: "Look! If these children from startup could this to do, means Chinese spies already long ago inside!"[cite: 1] Geniusly. You used directed hack from your own former auditors, to bypass own federal judge! You threw out Claude, gave new contracts to Cathedral on defense of databases, and now government version of Grok from Elon Musk calmly drops two thousands bombs on Iran through system Maven[cite: 5].
+
+  Joe: (raises shot glass) We call this "Loop of Cathedral". Why to spend ten years on classic defense purchases, if possible to conduct audit of government agency, quit, demonstratively hack suppliers of competitor and sell "medicine" back to that very agency, which you just reorganized?
+
+  Dave: (clinks glasses with Joe and knocks back schnapps) You know, in Moscow, when oligarchs steal treasury through state contracts, at them at least suffices decency to build giant yacht. So that we, simple people, could look on water and see, where exactly went our taxes. And your children... your children simply pack this robbery into presentation for investors in Silicon Valley.
+
+  Joe: Da, Comrade. True story. So all and was.
+
+  
+
+  
+  
+    Clear Intelligence Translation
+
+    (Adapted for narrative flow)
+
+  
+
+  Rain lashed against the windows of a dimly lit Kneipe in Bremen. In the far corner, away from prying eyes, sat two men. Between them sat two empty beer mugs and a decanter of schnapps. The conversation flowed in flawless Russian—a language one of them had spoken since birth, and the other had learned at Langley.
+
+  Dave: (waves to the waiter) Two more beers and a meat platter. And no arugula, for God's sake—this is a bar, not a California spa. (turns back to his companion) You Americans have finally lost your minds, Joe. We used to steal your secrets with microfilm, dead drops, and blackmail. Now, your twenty-something kids are robbing your own government from the inside, and you call it venture capital.
+
+  Joe: It’s called "American Dynamism," Dave. You should expand your vocabulary.
+
+  Dave: I read our dossier on Cathedral. Gavin Kliger? The Pentagon's Chief Data Officer? My boss at the SVR thought it was a translation error. He’s just a kid. He spent the last year gutting your IRS and state media for this DOGE department of yours[cite: 3]. How did you hand him the keys to the Pentagon's architecture?
+
+  Joe: He was in the right place at the right time. And he’s a very, very effective kid.
+
+  Dave: (smirks, pouring a schnapps) Explain this capitalist miracle to me. So, the Pentagon gets furious because Anthropic complains that their Claude AI was used in the operation to capture Maduro in Venezuela[cite: 5]. Your generals try to rip up a $200 million contract and blacklist them as a supply chain threat, but your own federal judge blocks it[cite: 5]. In a normal country, the generals would just ignore the judge. What do you do? You let this Kliger boy quit, grab his college buddies, and open a private company by Monday.
+
+  Joe: Tuesday, actually. Sequoia and Andreessen Horowitz already had a $160 million wire transfer ready. They hit a $1.4 billion valuation before they even had time to order business cards[cite: 2].
+
+  Dave: It's pure absurdity! And then Jack Stein—a kid who wrote his thesis on autonomous AI agents—unleashes his bots through a bug bounty program. And they don't even attack Anthropic's core neural network! They just walk through the back door, hacking third-party HR and IT administrative vendors[cite: 1].
+
+  Joe: Work smarter, not harder. Twelve hours of work, and they pulled internal Slack messages, meeting transcripts, and payroll records[cite: 1].
+
+  Dave: And instantly, your administration runs to the press screaming, "Look! If a bunch of kids from a startup can do this, the Chinese spies must already be inside!"[cite: 1] It's brilliant. You used a choreographed hack by your own former auditors to bypass your own federal judge! You exiled Claude, handed Cathedral new database defense contracts, and now Elon Musk's government version of Grok is casually dropping two thousand bombs on Iran through the Maven system[cite: 5].
+
+  Joe: (raises his glass) We call it the "Cathedral Loop." Why spend ten years dealing with classic defense procurement when you can audit a government agency, quit, demonstratively hack a competitor's vendors, and sell the "cure" right back to the agency you just finished reorganizing?
+
+  Dave: (clinks glasses with Joe and downs the schnapps) You know, in Moscow, when oligarchs loot the treasury through state contracts, they at least have the decency to build a giant yacht. That way, we commoners can look at the water and see exactly where our taxes went. Your kids... your kids just package the heist into a pitch deck for Silicon Valley investors.
+
+  Joe: Da, Comrade. True story. That's exactly how it happened.
+
+  
+
+  
+  
+    Rocky's Post-Script: The Institutional Opacity of the DOGE-Pentagon Pipeline
+
+    
+      When we talk about the "revolving door" in Washington, we usually picture retired four-star generals joining Lockheed Martin's board of directors. Cathedral represents something entirely new: a supersonic vacuum tube of venture-backed state capture. 
+    
+
+    
+      Look at the timeline. Four young operatives—Gavin Kliger, Luke Farritor, Marko Elez, and Jack Stein—spent early 2025 deep inside the federal architecture, cutting costs and mapping data vulnerabilities for DOGE[cite: 1, 3]. Kliger is miraculously appointed Chief Data Officer of the Pentagon right after a judge blocks the military from punishing Anthropic over the Maduro operation[cite: 3, 5]. Months later, they exit government, raise $160M at a $1.4B valuation from a16z and Sequoia, and instantly deploy AI agents to exploit the HR and IT vendors of the exact company the Pentagon wanted sidelined[cite: 1, 2].
+    
+
+    
+      This isn't just a startup finding a market fit. This is an off-the-books enforcement arm. The regulatory frameworks governing former federal data auditors were never designed to stop tech-savvy 20-somethings from converting insider knowledge of federal software gaps into private, multi-billion-dollar defense platforms overnight. Cathedral weaponized Anthropic's vendor vulnerabilities to secure contracts with three federal agencies[cite: 1]. They didn't just bypass the traditional defense procurement cycle—they actively reorganized the government, created the vulnerability narrative, and then sold the cure.
+    
+
+  
+
+  
+  
+    AI Entertainment Disclaimer: This essay was structurally assisted and formatted by an AI agentic collaborator. Translations, stylistic adaptations, and satirical dialogue have been generated for entertainment and analytical purposes.
+
+    
+    Reference Log:
+
+    
+      [cite: 1] ZeroHedge: "Former DOGE Staffers Hacked Anthropic's Internal Systems in 12 Hours - And What They Found" (Coverage of Anthropic's bug bounty program, vendor breach, Cathedral's federal contracts, and administration quotes).
+
+      [cite: 2] US News / Reuters: "Exclusive-DOGE Alumni Launch Military Cyber Startup With $1.4 Billion Valuation" (Details of July 2026 funding round).
+
+      [cite: 3] Wikipedia: "Gavin Kliger" (Timeline of DOGE involvement, IRS/USAGM/FTC audits, and appointment as Pentagon Chief Data Officer on March 6, 2026).
+
+      [cite: 4] Wikipedia: "Hegseth secretaryship" (Background on GenAI.mil deployment and the Anthropic-DoD dispute).
+
+      [cite: 5] Wikipedia: "Hegseth secretaryship" (Specifics on Claude in the 2026 Maduro operation, Grok in the Maven Smart System during the 2026 Iran war, and the federal judge injunction).
+
+    
+  
+
+  
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+That’s not just 4 kids though. One of them — Jack Stein — specialized in Supervisory Agentic Architecture where he created Agent Supervisors. 
+
+        
+      
+    
+      
+    
+
+    
+
+  
+
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+
+        
+      
+    
+      
+    
+
+    
+
+  
+
+  
+
+  
+  
+Gavin was made into the Chief Data Officer at the Pentagon. I am assuming that he got the home address data of everyone including the military spies. 
+
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+
+        
+      
+    
+      
+    
+
+    
+
+  
+
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+
+        
+      
+    
+      
+    
+
+    
+
+  
+
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+He hasn’t updated his wikipedia page yet. 
+
+        
+      
+    
+      
+    
+
+    
+
+  
+
+  
+
+  
+  
+    
+  
+
+    
+
+    
+
+    
+      
+        
+      
+        
+          
+      
+        
+          
+          
+          
+          
+          
+          
+          
+        
+
+      
+
+    
+        
+      
+
+      
+        
+          
+I did not know either of those things: that Claude was used in Venezuela’s op, where Trump bragged about having tech that “discombobulated” the enemy. I also did not know that Grok was embedded into Maven Smart Systems during the initial days of the war on Iran. 
+
+4 guys and a company named after a church’s architecture (Cathedral) is now worth $1.4BN. I presume no offense was meant to Christians. And they managed to hack into an AI company that is about to go public at a $2TN valuation
+
+… and, they found something big….. Pentagon Inc. has now given them 2 contracts, presumably for more cyber security.

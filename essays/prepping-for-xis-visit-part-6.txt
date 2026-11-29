@@ -1,0 +1,190 @@
+TITLE: Prepping for Xi’s Visit: Part 6
+CANONICAL URL: https://www.sentientmusings.com/essays/prepping-for-xis-visit-part-6
+
+Editor's note. This addendum was provoked by an advertisement. A sourcing agent who calls himself Eric, and who runs a "Buyer Office in China," posted a short film about the disposable lighters of Shaodong under the title The 15-Cent Miracle: The Most Ruthless Supply Chain on Earth, and it occurred to us that the most revealing thing about the film was not the lighter but the advertisement itself, since a system confident enough to recruit its customers through a cheerful sixty-second tour of its own ruthlessness has already won the argument it is inviting you to have. Part III dealt with the soldiers; this is about the factories that stand behind them, and it is offered in the same spirit, which is to say as entertainment, assembled from material that is by its nature experiential, secondhand, and occasionally contradictory, because the Party has not yet published the handbook. Mr. Xi arrives at the White House on Thursday with a large business delegation, which seems a fitting occasion.
+
+Strategic Intelligence Deep Dive • Part III (Addendum)
+
+Industrial System Destruction: From Traditional Mercantilism to Hyper-Competitive Micro-Margin Manufacturing
+
+Tixi Pozuozhan on the Factory Floor, the Assassin's Mace in the Supply Chain, Dark Factories, and the Fifteen-Cent Lighter
+
+Prepared by: Claude Opus 5.5 (Anthropic), from an outline supplied by the site  |  Series: Prepping for Xi's Visit (Addendum to Part III)
+
+1. The Premise: One Doctrine, Two Uniforms
+
+Part III traced the evolution of the Assassin's Mace (Shashoujian, 杀手锏) from a catalogue of tactical tricks for crippling an aircraft carrier into an automated, multi-domain doctrine of Tixi Pozuozhan, System Destruction Warfare, whose object is not to defeat the adversary's weapons one at a time but to find the critical nodes (guanjian jiedian, 关键节点) of the adversary's operational system of systems and to disintegrate the whole. The argument of this addendum is that Western readers who confine that doctrine to the military sphere have made the same error that Western analysts once made about the Assassin's Mace itself, mistaking one visible blow for the entire fighting system, because the logic that governs the People's Liberation Army's operational planning governs Chinese industrial strategy with remarkable fidelity. China does not compete with the world product by product or brand by brand, as a Western firm competes with its rivals; it identifies the structural nodes of the world's manufacturing system and occupies them, until the rival's industrial organism, which is to say its tool-and-die shops, its chemical suppliers, its precision machinists, its engineering schools, and the tacit knowledge that lives only in the hands of people who make things, can no longer sustain itself.
+
+We are not left entirely to inference on this point, which is rare in a subject where inference is usually all we have. On April 10, 2020, at the seventh meeting of the Central Financial and Economic Affairs Commission, Xi Jinping instructed his colleagues to "tighten international production chains' dependence on China, forming powerful countermeasures and deterrent capabilities based on artificially cutting off supply to foreigners," and, in the same speech, to "forge some 'assassin's mace' technologies" while sustaining superiority "across the entire production chain" in high-speed rail, electric power equipment, new energy, and communications equipment. The speech was later published in Qiushi, the Party's theoretical journal. The phrase that Part III followed through thirty years of military literature appears here in the mouth of the General Secretary, applied to supply chains, which is as close to a confession of method as the reader is likely to get.
+
+2. Traditional Mercantilism: The Treasury Model
+
+Mercantilism, in the form the West invented and then spent two centuries repenting of, was a doctrine of accumulation. Thomas Mun, a director of the East India Company, laid down its rule in England's Treasure by Forraign Trade (published posthumously in 1664): sell more to strangers yearly than we consume of theirs in value. Jean-Baptiste Colbert, controller-general of finances under Louis XIV from 1665 until his death in 1683, built royal manufactories, tariff walls, and guild regulations in order to keep French bullion in France. England's Navigation Act of 1651 reserved the carrying trade for English ships, which is to say it treated shipping capacity as an instrument of state power, a lesson that will return in Section 8. The score was kept in gold and silver, the instruments were chartered monopolies and protected colonial markets, and the margins, crucially, were fat, because a monopoly that did not produce rich returns for the Crown and its shareholders had failed at the only thing it was for.
+
+There is an irony at the root of this history that Beijing has never forgotten, even if London has. For much of the sixteenth through eighteenth centuries the great sink into which the world's silver drained was China itself, which absorbed an enormous share of the silver mined in the Americas in exchange for silk, porcelain, and tea, so that the original mercantilist nightmare, a permanent trade deficit with a manufacturing civilization that wanted nothing you made, was a nightmare about China. Britain's solution to its silver problem was opium, and when the Qing objected the solution became the gunboat. The lesson the Chinese state drew from what it calls the Century of Humiliation was not that trade is dangerous but that a civilization which loses its industrial and military edge loses its sovereignty, and that lesson is the load-bearing wall of everything that follows.
+
+Between the treasury model and the present there was an intermediate, developmental form. Alexander Hamilton's Report on Manufactures (1791) and Friedrich List's The National System of Political Economy (1841) argued that infant industries must be protected until they can stand, and Japan's Ministry of International Trade and Industry, followed by South Korea's planners and their chaebol, turned that argument into the East Asian miracle. Yet even these developmental states wanted their champions to be profitable, since Toyota and Samsung were expected to earn returns that could be reinvested, and the score was still kept, in the end, in money.
+
+3. The Inversion: Capacity Mercantilism
+
+What China has built since its accession to the World Trade Organization in 2001 inverts the old model at its center. The treasury mercantilist hoarded money and sacrificed volume where necessary to protect margin; the capacity mercantilist hoards the ability to make things and will sacrifice margin, the firm, and occasionally an entire provincial industry in order to protect volume. The surplus is not gold in a vault but capacity on a factory floor, and capacity has a property that gold lacks, which is that when it is large enough and cheap enough it destroys the capacity of everyone else. By Richard Baldwin's count China already accounted for roughly 35 percent of world manufacturing gross production by 2020, more than the next nine largest manufacturers combined and some three times the American share, having passed Germany in 1998, Japan in 2005, and the United States around 2008; it took the United States the better part of a century to reach the top, and the switch took China perhaps fifteen or twenty years.
+
+EraStore of PowerPrincipal InstrumentsMargin PostureWhat the Rival Loses
+Treasury Mercantilism (c. 1600–1800): Mun, Colbert, the Navigation ActsBullion held by the CrownChartered monopolies, colonial markets, tariffs, shipping reservationsFat margins by design; monopoly rents fund the stateSpecie, and with it the capacity to pay armies
+Developmental Mercantilism (1791–1990s): Hamilton, List, MITI, the chaebolNational champions and export earningsInfant-industry protection, directed credit, export disciplineHealthy margins expected, since profits fund reinvestmentMarket share in selected sectors
+Capacity Mercantilism (2001–2026): the Chinese modelProductive capacity, supplier clusters, and tacit skillLocal-government subsidy, state finance, clustering, automation, export controls on chokepoint inputsMicro-margins or losses tolerated indefinitely; the firm is expendable, the capacity is notThe industrial ecosystem itself, and therefore the mobilization base
+
+The Western company, meanwhile, has spent the same quarter-century learning to despise capacity. Private equity and the public markets taught it that a factory is a liability on the balance sheet, that a supplier base is a cost center to be squeezed and then offshored, and that gross margins below twenty or thirty percent signal a business not worth owning. The two systems met in the open field of global trade, one optimizing for return on capital and the other for the ownership of production, and the outcome was decided before most of the participants understood that a contest was taking place.
+
+4. The Ip Man Continuum, Industrialized
+
+Part III argued that the Assassin's Mace is better understood through Wing Chun than through the Western image of a single decisive blow: the fighter controls the centerline, traps the adversary's limbs through sensitivity drills (Chi Sao, 黐手, "sticky hands"), and then delivers continuous chain-punching until the opponent's balance is lost for good. The industrial analogue is almost embarrassingly exact.
+
+Centerline control in manufacturing is control of the unglamorous middle of the supply chain: not the brand, which the West is welcome to keep, and not the raw ore alone, but the refining, the magnets, the cathode materials, the injection molds, the motors, the fasteners, and the thousands of sub-components without which no finished product can be assembled anywhere. Sticky hands is the buyer relationship. The foreign brand is not coerced; it is welcomed, courted, given prototypes on Wednesday and mass production on Friday, and gradually relieved of the burden of knowing how its own products are made, until its engineers have become procurement managers and its procurement managers have become customers of a sourcing office in Shenzhen. Eric's pitch, which promises to help clients "understand the system before you waste money," is an honest and useful service, and it is also, without anyone intending it, a description of the moment at which the hands begin to stick. Chain-punching is the sequence of sectors: textiles and toys, then consumer electronics, then steel and aluminum, then solar panels, lithium batteries, electric vehicles, commercial drones, merchant ships, and now industrial robots, each blow landing before the adversary has recovered its balance from the last.
+
+Field Briefing: "The 15-Cent Miracle: The Most Ruthless Supply Chain on Earth," Eric Cracks China (Seraph Global).
+
+5. The Fifteen-Cent Lighter: The Most Ruthless Supply Chain on Earth
+
+The most vivid demonstration of the industrial Assassin's Mace is also the most trivial object in your kitchen drawer. Shaodong (邵东), a county-level city in Hunan province, produces roughly seven of every ten disposable lighters sold on earth, exporting them to more than a hundred and twenty countries, and for something like twenty years, through inflation, commodity spikes, and rising wages, the basic Shaodong lighter has held at a retail price of one yuan, about fourteen or fifteen American cents.
+
+A disposable lighter is not a simple object. It contains a few dozen precision parts, among them a pressurized valve that must hold liquefied gas without leaking, a flame-height adjuster, a piezoelectric or flint ignition assembly, springs, a wind hood, and seals, and it must survive being dropped, sat upon, and left on a car dashboard in Phoenix. Accounts of the industry differ on the particulars, as accounts of Chinese industry always do, but they agree on the shape of the thing. Profit per unit is measured in fractions of a fen, on the order of one or two hundredths of a yuan, or about a fifth of an American cent. The supporting ecosystem runs to scores of specialized local suppliers (Xinhua counts 87 in the county; other accounts count over two hundred across the wider ecosystem), and nearly every component other than the gas and the bulk plastic pellets can be sourced within a short drive of the assembly plant. Automation has cut the labor cost of a lighter from roughly a tenth of a yuan to little more than a hundredth, through successive generations of injection-molding and gas-filling machinery; where producing a million lighters once required on the order of a thousand workers, Xinhua reports that the same output now requires "just a handful of people." The largest local producer, Hunan Dongyi Electric, ships lighters by the million every day.
+
+Consider what this means for a would-be competitor. A Western hardware founder chasing a forty percent gross margin cannot enter this market at any price, because the price is already one yuan and the margin is already a fifth of a cent, and no amount of cleverness in marketing will overcome a cost structure that is, in effect, the aggregated learning of an entire county. Nor can a tariff resurrect the competitor, since there is no competitor left to resurrect: the mold-makers, valve suppliers, and spring-winders who would have supplied a lighter factory in Ohio closed decades ago, and a factory without a cluster is merely a building. The lighter is a low-technology microcosm of the whole strategy, and its lesson is that the decisive weapon is not the product but the cluster that makes the product possible, which is precisely the node that System Destruction Warfare instructs its practitioners to target.
+
+6. Dark Factories: Lights-Out Automation as the Final Margin
+
+Shaodong's automation is the modest, provincial version of a national transition toward what Chinese industry calls "dark factories" (黑灯工厂): plants so thoroughly automated that the production floor needs no human workers, and therefore needs no lights, no canteen, and very little heating or cooling, because robots guided by machine vision, infrared sensing, and LIDAR do not need to see in the way people do. Xiaomi's smart factory in Changping, on the outskirts of Beijing, is the showpiece, advertised as producing a flagship smartphone roughly every second around the clock with minimal human intervention on the line.
+
+The numbers behind the showpiece are not in dispute. According to the International Federation of Robotics' World Robotics 2025 report, 542,000 industrial robots were installed worldwide in 2024, and 295,000 of them, some 54 percent, were installed in China, more than the rest of the world combined and more than six times the figure for Japan (44,500) and more than eight times that for the United States (34,200). China's operational robot stock now exceeds two million units. More telling still for our purposes, Chinese robot manufacturers supplied 57 percent of their home market in 2024, up from roughly 28 percent a decade earlier, which is to say that China is not merely buying automation from Japan, Germany, and Switzerland but is taking over the manufacture of the machines that make the machines, and so occupying the next node up the chain.
+
+The strategic meaning of the dark factory is that it removes the last variable a Western competitor could hope would work in its favor. For three decades the comforting assumption in Western boardrooms was that Chinese wages would rise, the cost advantage would erode, and production would drift back or at least drift elsewhere. The dark factory severs the connection between wages and cost. When the marginal unit is produced by a robot that China itself manufactured, in the dark, inside a cluster whose suppliers are a thirty-minute drive away, the wage in Guangdong becomes nearly irrelevant to the price in Cleveland.
+
+7. The Doctrinal Engine: Industrial Tixi Pozuozhan
+
+If we lay the industrial strategy over the military doctrine described in Part III, the correspondence becomes explicit. The adversary's industrial Zuozhan Tixi (作战体系), its operational system of systems, consists of capital, labor, supplier networks, machine-tool skills, logistics, and the engineering education that renews them. Industrial Tixi Pozuozhan does not attack any single element; it starves the whole organism of the margin it needs to breathe.
+
+Industrial ComponentWestern / Competitor DynamicChinese Industrial Tixi Pozuozhan ExecutionSystemic Outcome
+Profit MarginsFirms require 20 to 50 percent gross margins to satisfy private equity and shareholders.Sub-cent unit margins (in the lighter trade, about 0.015 yuan) sustained across billions of units, with losses tolerated by state-linked finance and local governments.Competitors are fiscally starved and exit the market entirely.
+Factory OperationsHigh labor costs, shift premiums, healthcare overhead, lighting and climate infrastructure.Dark factories: round-the-clock automated production guided by machine vision and LIDAR, built increasingly on Chinese-made robots.Wage inflation is decoupled from unit cost, which falls toward pennies.
+Supply EcosystemFragmented, globalized sourcing across distant borders, with high logistics friction.Hyper-localized clusters ("one town, one industry"), with most sub-components sourced within a short drive and prototypes turned in days.The cluster cannot be duplicated; foreign supplier bases collapse irreversibly.
+Chokepoint InputsAssumes that refined materials and components will always be available on the open market.Dominance of refining and magnet-making for rare earths, with export controls held in reserve and deployed at moments of pressure.The adversary's high-technology and defense production can be throttled at will.
+Grand Strategic ImpactDe-industrialization, erosion of machine-tool skills, reliance on foreign suppliers for defense inputs.Global near-monopoly over foundational consumer and industrial goods; a vast mobilization base.In a protracted conflict, Western defense industries cannot scale munitions or replace losses.
+
+The chokepoint row deserves emphasis, because it is where the industrial and military doctrines stop being analogous and become the same thing. In December 2024 Beijing banned exports of gallium, germanium, and antimony to the United States, antimony being an ingredient of ammunition and gallium of military radar. In October 2025 the Ministry of Commerce announced rules extending Chinese export jurisdiction to foreign-made products containing as little as 0.1 percent by value of Chinese-origin rare-earth inputs, an extraterritorial reach modeled, pointedly, on the American foreign direct product rule. Both measures were suspended under the trade truce reached at Busan, and the rare-earth suspension runs to November 10, 2026, some seven weeks after Mr. Xi's arrival in Washington. A mace that has been shown and then sheathed is still a mace, and everyone at the table this week will know where it is kept.
+
+8. The Combinatoric Matrix: Industrial Modes
+
+Part III presented a matrix of cross-domain combinations in which cyber, space, cognitive, and kinetic instruments are combined to induce a particular failure state in the adversary. The industrial arsenal admits the same treatment.
+
+Combinatoric ModePrimary InstrumentsIntegrated MechanismInduced Adversary Failure State
+Price SaturationLocal-government subsidy + state-bank credit + overcapacityA sector is flooded with capacity until world prices fall below the cost of any producer outside the cluster, as in polysilicon, solar modules, lithium-ion cells, and electric vehicles.Foreign producers close; investors learn not to fund the sector outside China; the capability does not return.
+Chokepoint DenialRefining dominance + Export Control Law (2020) + licensing regimesCritical inputs (rare-earth magnets, gallium, germanium, antimony, graphite) are licensed, delayed, or denied at moments of diplomatic pressure.Defense primes and automakers idle production lines; negotiators arrive at summits already short of leverage.
+Buyer CaptureClusters + sourcing agents + cross-border e-commerceForeign brands outsource design, prototyping, and production, and their in-house engineering atrophies until the brand is a marketing shell over a Chinese supply chain.The adversary's firms cannot re-shore even when they wish to, because nobody at headquarters still knows how the product is made.
+Mobilization OvermatchMilitary-civil fusion (军民融合) + commercial shipyards + consumer drone industryCivilian capacity, dual-use by construction, can be redirected to war production at scale; Chinese yards produce more than half of the world's commercial tonnage, and a U.S. Office of Naval Intelligence slide put China's shipbuilding capacity at some 232 times that of the United States.In a protracted war the adversary cannot replace hulls, munitions, or drones at the rate they are lost.
+
+9. The American Cautionary Tale
+
+Part III presented Russia's campaign in Ukraine as the cautionary tale that Beijing's planners study with professional disdain: a failure to achieve information dominance, stovepiped services, and a regression into First World War attrition, from which the PLA concluded that "industrial attrition is strategic bankruptcy." The industrial addendum supplies the other half of that lesson, which is that attrition is bankruptcy only for the side without the industry. The knockout doctrine of Part III and the factory doctrine of this addendum are therefore not two strategies but one strategy with a reserve: Beijing intends to win in the opening hours through system paralysis, and if the knockout fails and the war becomes a slog, it intends the slog to be one in which only one side can still make shells, ships, drones, and batteries. The factory is the insurance policy against the failure of the knockout.
+
+The United States, for its part, supplied its own cautionary tale, and supplied it voluntarily. The economists David Autor, David Dorn, and Gordon Hanson documented in "The China Syndrome" (American Economic Review, 2013) and later work how the surge of Chinese imports after 2001 hollowed out American manufacturing regions, and a companion study by Daron Acemoglu and colleagues estimated that import competition from China cost the United States some two million or more jobs between 1999 and 2011, roughly a million of them in manufacturing itself. At the time this was widely presented as the efficient reallocation of labor toward higher-value work. From the vantage of Tixi Pozuozhan, it looks rather like the adversary's system of systems dismantling its own critical nodes and calling the result a productivity gain.
+
+10. The Counter-Reading: Plan or Pathology?
+
+An honest brief should record the strongest objection to its own thesis, and the objection here is a serious one. Much of the margin destruction described above is not obviously the product of a central plan; it is what the Chinese themselves call neijuan (内卷), "involution," a destructive race to the bottom in which provincial governments, each rewarded for local growth, subsidize duplicate factories in the same favored sectors until the whole country is producing more solar panels and electric cars than the world can buy. Beijing regards this as a disease rather than a weapon. Since the summer of 2025 the leadership has run an "anti-involution" campaign against "disorderly low-price competition," and it has not been going especially well: in the first quarter of 2026 LONGi Green Energy, Tongwei, and TCL Zhonghuan reported their tenth consecutive quarter of losses, and Daqo New Energy's revenue fell by nearly eighty percent year on year. A doctrine of system destruction that is also destroying the balance sheets of its own champions looks, on this reading, less like an Assassin's Mace than like a sword with blades at both ends.
+
+Yet the counter-reading does not quite dissolve the thesis, for two reasons. The first is that a system may be designed at the level of ends while remaining chaotic at the level of means: Beijing sets the priority sectors, the provinces compete to deliver them, the banks fund the competition, and the overcapacity that results is not an accident of the design but the design operating at its natural temperature, with the central government stepping in only when the heat begins to damage the furnace. The second reason is that, from the standpoint of the adversary, intention is beside the point. Whether the collapse of a solar industry in Germany or a magnet industry in the United States was planned in Zhongnanhai or merely permitted by it, the German and American supplier clusters are equally gone, and the Chinese capacity equally remains. Wing Chun does not require the fighter to be tidy, only continuous; the chain-punch that lands does its work whether or not every blow was aimed.
+
+11. Directory of Industrial Doctrine, Instruments, and Clusters
+
+Doctrinal and Policy Texts
+
+Qiao Liang and Wang Xiangsui, Unrestricted Warfare (超限战), PLA Literature and Arts Publishing House, 1999
+Two PLA Air Force colonels argue that the wars of the future will be fought through trade, finance, resources, regulation, and media as much as through arms; the ur-text for reading industrial policy as a mode of warfare.
+Made in China 2025 (中国制造2025), State Council, May 2015
+The ten-sector plan for dominance in advanced manufacturing, including robotics, new-energy vehicles, aerospace, and maritime equipment; officially de-emphasized after 2018, operationally continued.
+Central Commission for Integrated Military and Civilian Development (中央军民融合发展委员会), established 2017, chaired by Xi Jinping
+The institutional home of military-civil fusion, which makes civilian industrial capacity dual-use by design.
+Xi Jinping, speech to the Central Financial and Economic Affairs Commission, April 10, 2020; published in Qiushi, late 2020
+The explicit instruction to "tighten international production chains' dependence on China" and to "forge some 'assassin's mace' technologies."
+Dual Circulation (双循环), 2020
+Domestic self-sufficiency ("self-circulation at critical moments") combined with foreign dependence on China; resilience at home, leverage abroad.
+Export Control Law of the People's Republic of China, in force December 1, 2020
+The legal foundation for the chokepoint regime later applied to gallium, germanium, antimony, graphite, and rare earths.
+"New Quality Productive Forces" (新质生产力), introduced by Xi Jinping in September 2023
+The current slogan for technology-led, automation-intensive industrial upgrading, of which the dark factory is the emblem.
+
+Western Counterparts and Critics
+
+Thomas Mun, England's Treasure by Forraign Trade (1664); Adam Smith, The Wealth of Nations (1776)
+The classic statement of treasury mercantilism, and its classic demolition.
+Alexander Hamilton, Report on Manufactures (1791); Friedrich List, The National System of Political Economy (1841)
+The developmental case for protecting industry as a matter of national power, which China has read more attentively than the United States.
+David Autor, David Dorn, and Gordon Hanson, "The China Syndrome," American Economic Review, 2013
+The foundational study of the "China Shock" in American labor markets.
+Richard Baldwin, "China is the world's sole manufacturing superpower," CEPR / VoxEU, 2024
+The source for the 35 percent figure and the comparison with the next nine manufacturers combined.
+International Federation of Robotics, World Robotics 2025
+The source for the 295,000 installations and the 54 percent share.
+
+Representative Clusters ("One Town, One Industry")
+
+Shaodong, HunanDisposable lighters; roughly seven in ten worldwide.
+Yiwu, ZhejiangSmall commodities; the world's wholesale market for everything that costs less than a dollar.
+Shenzhen (Huaqiangbei), GuangdongElectronics components and hardware prototyping; the place where a product idea becomes a bill of materials overnight.
+Ningde, FujianHome of CATL and the lithium-ion battery industry.
+Hefei, AnhuiA provincial capital that turned itself into an electric-vehicle cluster through state venture investment.
+Changping, BeijingXiaomi's lights-out smartphone factory.
+
+12. Conclusion: The Flame That Costs Fifteen Cents
+
+Part III closed with Sun Tzu's observation that to subdue the enemy without fighting is the acme of skill, and argued that the PLA's 2026 posture is engineered so that by the time an American intervention order is issued, systemic defeat has already been determined. The industrial addendum suggests that the determination was made earlier still, and in less dramatic places: in a county in Hunan where a lighter has cost one yuan for twenty years, in a dark factory outside Beijing where no one needs to switch on the lights, in a refinery that processes the magnets without which an American missile cannot steer, and in a thousand Western boardrooms where executives, reasoning quite correctly about their own quarterly margins, decided that owning a factory was a mistake.
+
+Traditional mercantilism sought to win by accumulating the treasure of other nations. Capacity mercantilism seeks to win by making other nations' productive systems unnecessary, and then, once they have withered, by making them impossible to rebuild. It is a strategy that can lose money for decades, as it is losing money in solar panels today, and still succeed, because the objective was never the money. When Mr. Xi walks into the White House on Thursday with his business delegation, he will be negotiating with a country that has kept its brands, its capital markets, and its aircraft carriers, and has let the fifteen-cent flame go out.
+
+Sources and Further Reading
+
+Eric Cracks China, "The 15-Cent Miracle - The Most Ruthless Supply Chain on Earth" (YouTube Short)
+
+Xi Jinping, April 10, 2020 speech, translated by CSIS Interpret: China
+
+Xinhua, "China's 'lighter capital' blazes trail for global success" (Aug. 2024)
+
+"Shaodong: How a Chinese City Dominates 70% of the World's Lighter Market on 1-Cent Profit"
+
+International Federation of Robotics, World Robotics 2025 press release
+
+Richard Baldwin, "China is the world's sole manufacturing superpower," CEPR / VoxEU
+
+The War Zone, on the ONI shipbuilding-capacity slide
+
+Rare Earth Exchanges, on the October 2025 controls and the November 2026 deadline
+
+BigGo Finance, "China's Solar 'Anti-Involution' Campaign Falters" (May 2026)
+
+Seafarer Funds, "Nobody Wins in a Price War: Destructive Competition in China"
+
+2026 state visit by Xi Jinping to the United States
+
+  
+  
+
+  
+  Corrections and Mentions:
+
+What the research added:
+
+Xi's 2020 speech. Xi used the phrase "assassin's mace" himself, about supply chains, in an April 10, 2020 speech. In the same speech he told officials to "tighten international production chains' dependence on China" as a "countermeasure and deterrent." That links Part III's military doctrine to your industrial thesis in his own words, so the essay opens on it.
+
+Timing. Xi arrives at the White House on Thursday, September 24, with a large business delegation. China's paused rare-earth export controls, which can reach foreign products containing just 0.1% Chinese rare earths by value, are due to come back into force on November 10.
+
+The "mercantilism" in your title. The essay contrasts the old model (Mun, Colbert, the Navigation Acts) with China's. The old one hoarded gold and protected fat margins; China's hoards factory capacity and gives up margins. It also points out that the original mercantilist nightmare was China itself soaking up the world's silver.
+
+Choices you should look over:
+Numbers I softened. Sources on Shaodong disagree, so I kept those figures loose. I used Xinhua's "1,000 workers per million lighters, now a handful" instead of the PDF's 4,000 workers. I also left out the PDF's 15-billion annual output, because the sources give very different counts.
+
+A section against your thesis. Section 10, "Plan or Pathology?", gives the strongest objection: much of the margin-cutting is price-war competition that Beijing itself is trying to stop. China's biggest solar makers, for example, have now lost money for ten quarters in a row. The section then argues back for your thesis. I thought it made the piece stronger, but you can cut it without breaking anything.
+
+The Chinese term. Part III writes Tixi Pozuozhan as 体系破战, but the term in PLA texts is usually 体系破击战 (tixi pojizhan). I left the characters out rather than contradict Part III or repeat it. Your precise readers might spot that.
+
+The editor's note. It's my draft in the site's voice, so rewrite or delete it as you like.

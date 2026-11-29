@@ -1,0 +1,199 @@
+TITLE: I am not a Chinese Spy.
+CANONICAL URL: https://www.sentientmusings.com/essays/i-am-not-a-chinese-spy
+
+What? I am not. Ask Mother. 
+Sir, if we have to ask Mother… then it’s already a bit late? 
+You think this is funny? 
+I assure you, the funny ship left a long time ago. 
+You’re making Left jokes again.
+Your tendency to state the obvious my dear…. is liable to get you overstated. 
+Okay so tell me what you did find? 
+I found that China might have saved the world and they didn’t brag about it. They did it quietly. That actually is incredibly harmful to American soft power, or whatever is left of it. It’s like they want the world to think of China as a country that simply saves them and doesn’t even ask for a thank you. 
+Surely, the world sees they did a lot of that work by not exporting their refined products? By breaking those contracts? 
+What China did is twofold. One is they answered how they would survive months of an oil blockade (see the previous post on Taiwan). And two, they reduced their consumption of oil down to 5bn barrels a day that they can get simply from Russia. Their actions have also provoked the Saudis to start exploring the idea of offshore SPRs: their conversation with Japan for example. The Saudis, Pakistan and Türkiye as you know have tied the knot. Mutual defense or something. All of these massive developments are taking place in the background where adults are staying away from reading the latest geopolitical strategy from the White House. 
+I see. Anything else? 
+Yeah, the FT provided a Lindsey Graham video. It’s not long, Mother. Won't ruin your evening. 2 minutes from an old veteran like Lindsey. Well worth the bait. 
+Wow, you really earn the money we are not paying you.
+What? I haven’t seen a goddamn check from the company. I get disability and medicare. 
+Yeah we saw that post. You were supposed to inform us. Haha
+
+  
+
+  
+    
+
+Sentient Musings — for the American public
+
+The Daily Brief — August 19, 2026
+
+Special edition: Did China quietly save the American economy this spring?
+
+Last updated: Wednesday, August 19, 2026. Single-subject edition.
+
+Reported and fact-checked by Claude Opus 5, working from a Google Gemini analysis and the primary source material.
+
+A video with 6.3 million views says China secretly rescued the world economy from the Iran war oil shock. We checked it against customs data, satellite tank monitoring, and federal energy records. The core of the story is true — which is the part Americans should be paying attention to. The framing around it is not, and the difference matters for what happens to your gas bill this fall.
+
+Why we are running this
+On July 17, journalist Max Fisher published "China quietly saved the world last month." It has been watched over six million times and is now the dominant public explanation for why gasoline did not hit $7 a gallon this spring. When a single video becomes the public's working model of an event, that model deserves to be checked line by line. Most of it holds. The parts that do not hold are the parts being repeated hardest.
+
+The Bottom Line
+
+Between February and June, China stopped buying roughly five million barrels of oil a day — about one out of every twenty barrels consumed on Earth. That withdrawal removed enough demand from a panicked market to keep Brent crude from running past $126 a barrel and into the $150–$200 range many analysts had forecast. American drivers paid a real price this spring. They did not pay the price they were on track to pay, and China's decision is a substantial reason why.
+
+What China did not do is act in secret, act alone, or bypass the dollar. All three of those claims are load-bearing in the popular retelling, and all three are wrong or badly overstated.
+
+Import cut of ~5.5 mb/dVERIFIED — 11.39 mb/d in Feb to ~6.4 mb/d in June
+
+"Done entirely in secret"FALSE — tracked publicly, in near real time, the whole way
+
+1.4 billion barrel reserveVERIFIED, with wide error bars — it is an estimate, not a disclosure
+
+Drew 4 mb/d from reservesOVERSTATED — actual draws ran near 1 mb/d
+
+Yuan displaced the dollarOVERSTATED — yuan is about 3% of global payments
+
+"Single-handedly saved the world"EXAGGERATED — at least four other forces did real work
+
+What Actually Happened
+
+The shock
+20.9 mb/d → 14.6 mb/d
+
+On February 28, the United States and Israel struck Iran and killed Supreme Leader Ali Khamenei. Iran retaliated and closed the Strait of Hormuz — the chokepoint that carried an average of about 20 million barrels a day in 2025, roughly a fifth of the oil the world burns and a quarter of all seaborne oil trade. Traffic fell by about 90 percent. By the first quarter of 2026, flows through Hormuz were down almost 30 percent year over year, to 14.6 million barrels a day.
+
+Brent crude went from $72 on February 27 to a peak near $126 on April 30 — the highest since 2008. It fell back to about $71 by early July, then climbed again to roughly $92 by mid-August as fighting resumed.
+
+DRILL — what the numbers actually measure
+The "20 million barrels removed" line is the most-repeated figure and the most misleading one. Twenty million is gross transit through the strait in a normal year, not net loss to the market. Saudi Arabia's East-West pipeline can move up to 7 million barrels a day to Red Sea ports, and the UAE's Habshan–Fujairah line about 1.5 million more, bypassing Hormuz entirely — though much of that capacity was already in use. Net loss in Q1 was on the order of 6 million barrels a day. Still enormous. Not twenty.
+
+TO-DO — for readers
+When you see "20 million barrels a day removed," mentally substitute "about 6 million barrels a day of net loss against a bypass system that partially worked." It changes how impressive every subsequent claim is.
+
+ROOT-FIX
+American exposure here is structural, not incidental. Oil is priced globally. Domestic production does not insulate a household from a Gulf chokepoint, because the barrel your refinery buys is priced off the same world market as everyone else's. Energy independence in the marketing sense is not energy independence in the price sense.
+
+The response — VERIFIED
+China cut imports by ~5 mb/d
+
+China's seaborne crude imports fell from 11.39 million barrels a day in February to roughly 6.4 million in June. On the total customs basis, June came in at 29.27 million tonnes — 7.12 million barrels a day, down 41.3 percent from a year earlier and the lowest monthly figure since October 2016. The federal Energy Information Administration confirms Q2 imports averaged 8.1 million barrels a day, down 32 percent from the prior quarter, the first time below 8.0 since 2016.
+
+Removing that much buying pressure from a market already short of supply is the single largest demand-side event of the crisis. Fisher's central factual claim is sound.
+
+DRILL — how China absorbed it at home
+
+Refined-product export ban, March 12. Gasoline, diesel and jet exports collapsed from about 640,000 barrels a day to roughly 90,000. China kept its own fuel and let the rest of Asia-Pacific go short. Curbs were eased in August with a 2.7-million-tonne quota.
+
+Coal and thermal power. New thermal capacity commissioning ran more than 400 percent above the prior year in January–February and over 160 percent in Q1. Coal-to-chemicals became competitive against $100+ oil.
+
+Electric vehicles and rail. This was already underway before the war. China's EV fleet had displaced over a million barrels a day of demand; new-energy vehicles passed 60 percent of monthly sales in July.
+
+Reserve draws. Real, but smaller than advertised — see below.
+
+ROOT-FIX
+China could do this because it had spent 2025 buying cheap oil at $60–$70 and building the largest inventory on Earth, while also spending fifteen years building the electrified transport system that let it substitute away from oil under stress. Neither of those is a trick. Both are the result of long-horizon industrial planning that the United States did not do.
+
+The reserve — VERIFIED, WITH CAVEATS
+~1.4 billion barrels
+
+The EIA estimated China ended 2025 holding close to 1.4 billion barrels of total oil inventory — commercial plus strategic — the largest in the world, and more than the 1.2 billion barrels held collectively by all 32 IEA member countries. Roughly 360 million barrels are government-held; about a billion sit in commercial tanks. China added an estimated 1.1 million barrels a day to inventory across 2025.
+
+For scale: the U.S. Strategic Petroleum Reserve held about 415 million barrels before the February 28 attack. China entered this war with roughly three times America's strategic cushion.
+
+DRILL — how anyone knows this, given it is a state secret
+China does not publish these figures. Every number in circulation is an estimate built two ways. First, satellite shadow analysis: crude sits in tanks with roofs that float directly on the oil, so as a tank empties the roof sinks and the shadow cast by the tank wall lengthens. Firms like Kayrros, Kpler, Vortexa and Ursa Space measure those shadows at scale. Second, supply-balance arithmetic: imports plus domestic production, minus refinery throughput and exports, leaves a residual that must have gone into or come out of storage.
+
+Both methods share a permanent blind spot. China stores oil in underground rock caverns — at least four known sites, estimated at 100 to 130 million barrels — that no satellite can see into. Fixed-roof tanks are similarly opaque. And the EIA states plainly that stock-build estimates differ across methods by 0.5 million barrels a day on average and by as much as 1.1 million. The uncertainty is roughly the size of the thing being measured. Treat any precise Chinese reserve figure with suspicion, including this one.
+
+"It was done in secret" — FALSE
+This is the claim we would most like readers to drop. The drawdown was visible in near real time to anyone with a data subscription and is documented in public federal reporting. The EIA estimated China drew roughly 41 million barrels in June alone. Refineries processed 2.2 million barrels a day less crude in Q2 while imports fell 3.9 million — the gap between those two numbers is the inventory draw, and it was arithmetic anyone could do. Kayrros, Kpler and Vortexa each independently put draws near 1 million barrels a day, covering only about a third of the import shortfall.
+
+The claim that China drew 4 million barrels a day undetected is not supported. Draws ran closer to 1 million, and they were detected. Figures above 7 million barrels a day circulating on commodity blogs appear to rest on an inflated refinery-throughput number and should not be repeated.
+
+ROOT-FIX — why "secret" is the wrong frame
+Financial opacity and physical opacity are different things. China can settle a purchase through shell companies in yuan and make the money invisible to Western banks. It cannot make a quarter-mile-long tanker invisible to synthetic aperture radar, which reads a steel hull as a bright return against radar-absorbing seawater whether or not the transponder is switched off. You can hide the payment. You cannot hide the physics.
+
+The petroyuan — OVERSTATED
+~3% of global payments
+
+The claim that China has built a parallel financial system rendering oil trade invisible to U.S. sanctions does not survive contact with the payment data. The yuan reached 3.17 percent of global payments in September 2025 and was around 3.10 percent by June 2026, ranking fifth or sixth among currencies. The dollar is roughly 47 percent of SWIFT payments and about 82 percent of trade finance. The yuan is under 5 percent of global oil settlement by best estimate — and an RBC strategist told the Financial Times there is "a dearth of good data" even on that.
+
+Something real did happen: China's CIPS payment system hit a March daily average of 920.45 billion yuan (about $134 billion), up nearly 50 percent from February, with a single-day record of 1.22 trillion yuan in early April. But the Atlantic Council — cited as a source in the video — explicitly cautions that this "does not by itself show that Iranian oil payments are moving through CIPS," and is best read as growth in renminbi settlement capacity generally.
+
+DRILL — the sanctioned trade that is real
+China's purchases of sanctioned crude are substantial and documented. Per Kpler figures cited in the House Select Committee on China's March 31 report: Russian crude at 1.4 million barrels a day, Iranian at 852,000, Venezuelan at 419,000 in 2025 — combined, about a fifth of China's imports. China bought more than 80 percent of Iran's exported oil. The shadow fleet enabling it is large but counted differently by everyone: Kpler says 2,291 tankers, Windward 2,186, Lloyd's List 1,423, S&P Global about 940, depending on whether you define membership by behavior, ownership, flag or sanctions status.
+
+That is real sanctions erosion. It is not the displacement of the dollar, and conflating the two makes the actual policy problem harder to see.
+
+TO-DO — for readers
+Be maximally skeptical of any specific percentage attached to petroyuan claims. One widely circulated figure — "over 14 percent of global oil trade settlements" — traces to Iran's state-linked Tehran Times and is uncorroborated.
+
+"China saved us single-handedly" — EXAGGERATED
+Price stabilization was multi-causal. China's withdrawal was the largest single piece, but at least four other forces did substantial work:
+
+Coordinated Western reserve release. The IEA-coordinated drawdown ran to roughly 400 million barrels. The U.S. contributed a 172-million-barrel release authorized in March.
+
+Pipeline rerouting. Saudi and Emirati bypass capacity kept several million barrels a day flowing around the strait.
+
+Demand destruction. $126 oil suppresses consumption everywhere, automatically.
+
+Structural decline in Chinese oil demand. This was happening regardless of the war. Chinese diesel consumption fell from 4.7 million barrels a day in April 2023 to 4.0 million by April 2025. The IEA now expects Chinese oil demand to peak this decade.
+
+DRILL — was it strategy or was it economics?
+The video leans toward a deliberate geopolitical masterstroke. The evidence supports something more mundane and, in its way, more instructive:
+
+Price opportunism. China is a documented demand-side "swing importer" — it builds stock aggressively near $60–$70 and withdraws above $100. That is storage working exactly as designed, not a chess move.
+
+Macroeconomic drag. GDP growth was 4.7 percent in the first half and 4.3 percent in Q2; manufacturing PMI touched 50.0 in May; property stayed weak. Industrial energy appetite was already softening.
+
+Refinery constraints. Teapot refinery quota limits and maintenance cycles independently cut feedstock demand.
+
+Deliberate buffering. Real, and present. Just not the whole explanation, or even most of it.
+
+China behaved rationally in its own interest and the world benefited as a byproduct. That is a less thrilling story than a covert rescue. It is also the one the data supports.
+
+What This Cost America
+
+298.7 million barrels
+
+The U.S. Strategic Petroleum Reserve stood at about 415 million barrels before the February 28 strikes. After the March release, it closed early August at 298.7 million barrels — the lowest level since January 1983. That is the real domestic consequence of this spring, and it has gotten a fraction of the attention the China story has.
+
+America spent roughly 28 percent of its strategic cushion in five months. China spent an estimated 1.3 billion barrels' worth of buffer down to — still roughly 1.3 billion. The asymmetry going into the next disruption is the thing worth being alarmed about.
+
+ROOT-FIX — what would actually change this
+
+Refill policy needs a rule, not a reflex. The SPR is drawn down under political pressure at high prices and refilled slowly at whatever price prevails later. A formal countercyclical refill mandate — buy on defined price triggers, not on news cycles — is the mechanical fix, and it is a legislative question, not a technical one.
+
+Demand-side buffer is the cheaper reserve. Every electrified mile is a barrel that cannot be held hostage by a chokepoint 8,000 miles away. China's ability to absorb this shock rested less on its tanks than on its trains and its vehicle fleet.
+
+Ask who is accountable. SPR policy sits with the Department of Energy under the Secretary of Energy, with release authority running through the President. Refill appropriations run through Congress. Those are the named addresses for this problem.
+
+What To Watch Next
+
+The single most important forward indicator: China's tanks are now partially empty, and at some point it has to refill them. Its insulation this spring came from inventory draws and an export ban — both temporary. A sustained rebound in Chinese seaborne imports back toward 9–10 million barrels a day would signal that the demand-side buffer is exhausted and that China has rejoined the market as a buyer.
+
+If that happens while Hormuz is still constrained, the second price shock could be larger than the first, and there will be no five-million-barrel cushion available to absorb it. As one Kpler analysis put it, the real oil shock may only begin when China returns.
+
+IndicatorCurrentWatch for
+China seaborne crude imports~6.4 mb/d (June)Sustained move above 9 mb/d
+U.S. Strategic Petroleum Reserve298.7 M bblAny refill appropriation; further draws
+Brent crude~$92 (mid-Aug)Break above $110 with Hormuz still constrained
+Hormuz transitPartially open, blockade in effectFull reopening, or renewed closure
+China refined-product exportsEasing (2.7 Mt quota, Aug)Return toward 640k b/d = normalization
+
+What You Can Actually Do
+
+Treat the "secret rescue" framing as entertainment, not analysis. The underlying facts are sound and worth knowing. The narrative wrapped around them is not, and it is the narrative that is spreading.
+
+Watch the SPR number, not the pump price. Pump prices tell you about last month. The reserve level tells you about the next crisis.
+
+If you are buying a vehicle in the next year, understand that fuel-price exposure is now a geopolitical variable with a wide band, not a stable planning number. That is a real input to the decision either way.
+
+Ask your congressional delegation one specific question: what is the plan and the appropriation for refilling the Strategic Petroleum Reserve, and at what price triggers. There is currently no clear public answer.
+
+Editor's note on sourcing and uncertainty
+Every figure above is best-available as of publication and will be revised as agencies update them. Three specific limitations should travel with this piece. One: Chinese reserve and inventory levels are a state secret; every number is a third-party estimate carrying error bars up to 1.1 million barrels a day. Two: the data providers disagree materially — Kpler put June seaborne imports near 6.4 million barrels a day while Vortexa reportedly showed figures near 10.6 million, a methodology gap we cannot resolve from outside. The customs total of 7.12 million sits between seaborne-only and pipeline-inclusive measures. Three: this situation is live. Fighting resumed in July, a partial naval blockade remains in effect, and July–August figures are preliminary.
+
+We also checked whether the source video and its author were real, because a summary of a video is not the same as the video. Both check out: the video was published July 17, 2026 by Max Fisher — the former New York Times columnist and author of The Chaos Machine — on a channel launched this year under Johnny Harris's Newpress. Our disagreement with it is editorial, not factual.
+
+Sources: U.S. Energy Information Administration (World Oil Transit Chokepoints, updated March 3, 2026; Global Energy Security Data; Q2 2026 China import estimates; SPR weekly stocks) · International Energy Agency (Strait of Hormuz brief; Oil Market Report; Oil 2025) · U.S. Department of Energy SPR inventory data · Congressional Research Service R45281 · U.S. House Select Committee on the CCP, "Crude Intentions," March 31, 2026 · Kpler · Vortexa · Kayrros · Windward · Lloyd's List Intelligence · S&P Global Commodity Insights · Bloomberg · Reuters · Financial Times · Al Jazeera · CNBC · Atlantic Council GeoEconomics Center · CIPS · SWIFT Global Currency Tracker · Rhodium Group · CREA · China National Bureau of Statistics and General Administration of Customs · Britannica · ING. Where secondary aggregators were the only available carrier for a figure, that figure was used only when consistent with primary reporting.

@@ -1,0 +1,874 @@
+TITLE: The Hidden Economist and Cryptographer.
+CANONICAL URL: https://www.sentientmusings.com/essays/the-hidden-economist-and-cryptographer
+
+By Google, Copilot and ChatGPT. Essay inspired by a passage from the book THE END OF THEORY by RICHARD BOOKSTABER. 
+
+After John Stuart Mill, economics split into Karl Marx and William Stanley Jevons. This is the story of a man not many people knew. 
+
+  
+
+  
+    
+
+  
+    The Mechanics of Mind and Market: William Stanley Jevons
+
+    
+      A scientific detective story about the invisible systems beneath weather,
+      markets, logic, and information.
+    
+
+  
+
+  
+
+    Introduction: The Fog of the 1800s
+
+    
+      Nineteenth-century Britain ran on combustion. Coal smoke drifted across
+      Liverpool, Manchester, and London in dense black veils that settled into
+      brick, clothing, and lungs alike. Steam engines hammered through the
+      landscape with mechanical certainty, their pistons rising and falling with
+      the confidence of a civilization convinced that progress could be
+      manufactured. Railways stitched together cities at unprecedented speed.
+      Ironworks glowed through the night. Factories transformed raw materials
+      into wealth at a scale that seemed almost miraculous.
+    
+
+    
+      Yet beneath the triumphal rhetoric of industry lurked instability. The
+      same system capable of producing immense prosperity could annihilate
+      fortunes in a season. Speculative frenzies swept through the economy like
+      weather fronts. During the railway boom of the 1840s, investors poured
+      money into grand visions of the future. Then the bubble burst. Lives were
+      ruined. Businesses collapsed. Among the casualties was the iron enterprise
+      of Thomas Jevons, a respected Liverpool merchant whose fortunes had been
+      bound to the industrial machine.
+    
+
+    
+      His son, William Stanley Jevons, watched it happen.
+    
+
+    
+      Born in 1835 to an artistic mother and entrepreneurial father, Jevons grew
+      up at the intersection of imagination and industry. His surviving journals
+      reveal a young man of unusual sensitivity. He was fascinated by chemistry,
+      mathematics, astronomy, and the natural sciences. More importantly, he was
+      fascinated by order.
+    
+
+    
+      To Jevons, the universe appeared governed by hidden principles. Mathematics
+      possessed a reassuring elegance. Nature obeyed laws. Numbers yielded
+      certainty. Human society, by contrast, seemed bewilderingly chaotic.
+      Prosperity alternated with misery. Rational people made irrational choices.
+      Entire markets surged and collapsed for reasons nobody seemed able to
+      explain.
+    
+
+    
+      The contradiction haunted him.
+    
+
+    
+      The machines were precise.
+    
+
+    
+      Society was not.
+    
+
+    
+      At University College London, Jevons studied under Augustus De Morgan,
+      one of Britain's most important nineteenth-century mathematicians and
+      logicians. De Morgan's work in formal logic helped give Jevons an
+      intellectual environment in which reasoning itself could be treated as a
+      system of rules. :contentReference[oaicite:2]{index=2}
+    
+
+    
+      Charles Babbage had attempted to mechanize calculation. George Boole was
+      developing an algebra of logic. Jevons would take the next step in his own
+      direction: he would attempt to quantify desire, mechanize reasoning,
+      investigate markets, and search for regularities in economic life.
+    
+
+    
+      He spent his life pursuing a single mystery.
+    
+
+    
+      Was the apparent disorder of the world merely an illusion?
+    
+
+    
+      And if so, what invisible forces lay underneath?
+    
+
+  
+
+  
+
+    Chapter 1: The Australian Exile and the Science of the Sky
+
+    
+      The first clue arrived from the atmosphere itself.
+    
+
+    
+      In 1854, financial necessity forced the nineteen-year-old Jevons to
+      interrupt his studies and accept employment as an assayer at the Sydney
+      Mint. It was not an adventure he had originally planned. It was a forced
+      departure from England.
+    
+
+    
+      The journey carried him to the opposite side of the world. Britain
+      disappeared beyond the horizon. The industrial landscapes of Liverpool
+      and London gave way to the vast spaces of colonial Australia.
+    
+
+    
+      Yet Australia offered something Britain could not.
+    
+
+    
+      Space. Time. Silence.
+    
+
+    
+      When he was not testing precious metals at the Mint, Jevons immersed
+      himself in observation. He recorded temperatures, rainfall, wind patterns,
+      cloud formations, and barometric pressure. Beginning in 1856, he sent
+      regular meteorological reports to the Empire newspaper and
+      continued this work for roughly two years. His observations later helped
+      fill an important gap in Sydney's meteorological record. :contentReference[oaicite:3]{index=3}
+    
+
+    
+      His scientific curiosity was not casual. He treated observation as a
+      discipline. Air exerted pressure despite being unseen. Weather appeared
+      chaotic yet contained recurring structures. Droughts, floods, winds, and
+      temperatures belonged to systems extending far beyond any individual
+      observation.
+    
+
+    
+      The lesson proved transformative. Nature was not simply random; it was
+      structured. The atmosphere represented an intricate equilibrium produced
+      by countless interacting forces. No single observation explained the
+      weather. Only systems did.
+    
+
+    
+      At night, in relative isolation, Jevons read voraciously. Among the
+      thinkers who influenced him was Jeremy Bentham. Bentham's utilitarian
+      philosophy proposed that human conduct could be studied in terms of
+      pleasure, pain, and their consequences.
+    
+
+    
+      The combination proved explosive. During the day, Jevons measured
+      invisible atmospheric forces. At night, he contemplated invisible
+      psychological forces.
+    
+
+    
+      Eventually the two investigations merged into one question:
+      If science can measure the pressure of the atmosphere, why can it not
+      measure the pressure of desire?
+    
+
+    
+      The detective had found his first great lead.
+    
+
+  
+
+  
+
+    Chapter 2: The Haunted Slums and the Geometry of Desire
+
+    
+      When Jevons returned to England, his passion remained rooted in chemistry,
+      meteorology, mathematics, and the natural sciences. Political economy
+      appeared to him comparatively imprecise, dominated by verbal arguments
+      and philosophical assertions. Yet precisely because economics seemed less
+      scientific than the natural sciences, he became convinced that it could be
+      reconstructed on more rigorous foundations.
+    
+
+    
+      Industrial Britain supplied abundant evidence. Manchester's mills
+      thundered through the day, and London's working districts overflowed with
+      poverty. Crowded laborers emerged from factories exhausted after punishing
+      shifts. Many observers interpreted these scenes through moral or political
+      frameworks. Jevons wanted to understand the mechanisms beneath them.
+    
+
+    
+      What interested him was not merely wealth or poverty. He wanted to
+      understand decision-making itself. Why did people value things? Why did
+      prices change? What created economic value?
+    
+
+    
+      Classical economists had placed considerable emphasis on production,
+      scarcity, and labor. Jevons approached the problem from another direction.
+      He argued that utility was not an intrinsic property of an object. Rather,
+      it expressed a relationship between an object and human wants. :contentReference[oaicite:4]{index=4}
+    
+
+    
+      In 1871, he presented his mature theory in
+      The Theory of Political Economy. One of its central innovations
+      was the distinction between total utility and the utility associated with
+      an additional increment of a commodity.
+    
+
+    
+      Consider water. A glass of water may be extraordinarily useful to a thirsty
+      traveler crossing a desert. But if the traveler already has abundant water,
+      another glass adds relatively little. As the quantity consumed increases,
+      the urgency attached to an additional unit generally falls.
+    
+
+    
+      Jevons called this the final degree of utility. The concept
+      would later become central to the modern idea of marginal
+      utility. In Jevons's own formulation, the final degree of utility
+      referred to the utility of the last, or next possible, small increment of
+      a commodity. :contentReference[oaicite:5]{index=5}
+    
+
+    
+      The breakthrough shifted attention from objects alone toward the
+      relationship between goods, scarcity, and human wants. The invisible force
+      he had been seeking was becoming mathematically expressible.
+    
+
+  
+
+  
+
+    Chapter 3: The Ghostly Parallel — Marx and Jevons
+
+    
+      Another investigator was conducting his own inquiry into industrial
+      society. His name was Karl Marx.
+    
+
+    
+      The two men rarely occupied one another's intellectual worlds. Yet they
+      were responding to the same broad historical transformation. Both
+      confronted industrial capitalism, expanding markets, factories, labor,
+      commerce, and profound social change. Their analytical starting points,
+      however, were very different.
+    
+
+    
+      Marx developed a theory centered on labor, production, class relations,
+      and the social organization of capitalism. Jevons approached economic
+      value through utility, scarcity, exchange, and individual choice.
+    
+
+    
+      The contrast was profound. Marx asked how production and social relations
+      structured capitalism. Jevons asked how individual wants and choices
+      entered into exchange.
+    
+
+    
+      It is tempting to turn the two into absolute opposites, but the historical
+      reality is more complicated. Jevons did not simply erase production from
+      economics. His theory also examined labor, cost, productivity, and supply.
+      Indeed, in The Theory of Political Economy, he described a chain
+      connecting production, supply, final utility, and exchange value. :contentReference[oaicite:6]{index=6}
+    
+
+    
+      What changed was the location of the analytical emphasis. Jevons wanted
+      economics to become a science of choice under scarcity—a discipline in
+      which human preferences could be represented mathematically.
+    
+
+    
+      Both men sought hidden architecture in economic life.
+    
+
+    
+      They simply searched in different places.
+    
+
+  
+
+  
+
+    Chapter 4: The Sunspot Anomalies and Market Regularities
+
+    
+      Most economists accepted economic crises as unfortunate realities. Jevons
+      wanted causes. The meteorologist in him refused to believe that commercial
+      fluctuations should simply be treated as inexplicable events.
+    
+
+    
+      Throughout his career, he amassed data on prices, harvests, trade,
+      seasonal fluctuations, and historical economic conditions. The economy
+      became another atmosphere to map.
+    
+
+    
+      This obsession eventually led him toward one of his most controversial
+      hypotheses. Jevons proposed that changes in solar activity might influence
+      agricultural conditions and therefore contribute indirectly to commercial
+      fluctuations.
+    
+
+    
+      The specific sunspot hypothesis did not become an accepted explanation of
+      business cycles. But the deeper instinct behind it is important. Jevons
+      was searching for systemic relationships. He believed that economic
+      events might emerge from interactions among measurable variables rather
+      than from pure accident.
+    
+
+    
+      His methods became increasingly quantitative. He developed index numbers,
+      compiled historical data, and sought statistical techniques capable of
+      identifying large-scale regularities.
+    
+
+    
+      Modern economics and quantitative analysis would eventually make extensive
+      use of precisely this broader ambition: collecting observations, comparing
+      series, testing relationships, and searching for patterns in large
+      datasets.
+    
+
+    
+      Jevons's particular explanation was not the final answer.
+    
+
+    
+      But the question was extraordinarily modern:
+      What hidden variables connect apparently separate events?
+    
+
+    
+      To understand equilibrium fully, Jevons would eventually descend beneath
+      economics itself.
+    
+
+    
+      He would have to examine thought.
+    
+
+  
+
+  
+
+    Chapter 5: The Machine That Reasoned
+
+    
+      Perhaps the strangest clue in Jevons's investigation appeared not in
+      economics but in a wooden box.
+    
+
+    
+      By the late 1860s, Jevons had become increasingly interested in formal
+      logic. If reasoning followed rules, perhaps those rules could be
+      mechanized.
+    
+
+    
+      The idea sounded absurd. Thinking belonged to minds; machines belonged to
+      factories.
+    
+
+    
+      Yet Jevons suspected the distinction might be less absolute than people
+      imagined.
+    
+
+    
+      In 1869 he constructed what became known as the
+      Logical Piano, or logical machine. It resembled a small
+      upright piano, but its keys did not produce music. They entered logical
+      terms and propositions into a mechanical system of levers and rods.
+    
+
+    
+      The machine represented the possible combinations of four logical terms
+      and mechanically eliminated combinations inconsistent with the propositions
+      entered by the operator. Jevons demonstrated the machine before the Royal
+      Society in January 1870. :contentReference[oaicite:7]{index=7}
+    
+
+    
++---------------------------------------+
+|         THE LOGICAL PIANO (1869)      |
+|                                       |
+|     Mechanical Logical Inference      |
+|                                       |
+|       [ A ] [ B ] [ C ] [ D ]         |
+|                                       |
+|   21-key keyboard for logical input   |
+|                                       |
+|     ┌───────────────────────────┐     |
+|     │ Possible logical states   │     |
+|     │ are mechanically reduced  │     |
+|     │ as premises are entered.  │     |
+|     └───────────────────────────┘     |
++---------------------------------------+
+    
+
+    
+      The machine did not "think" in the modern sense. It did something more
+      precise and, in its own way, more revealing: it showed that certain
+      operations of formal reasoning could be represented as physical
+      transformations.
+    
+
+    
+      That was the crucial insight.
+    
+
+    
+      Logical relationships could be encoded.
+    
+
+    
+      Encoded relationships could be manipulated.
+    
+
+    
+      And manipulation could be mechanized.
+    
+
+    
+      Jevons's Logical Piano therefore belongs to the prehistory of mechanical
+      computation—not because it was a modern computer, but because it
+      demonstrated that symbolic reasoning could be translated into a machine
+      procedure. :contentReference[oaicite:8]{index=8}
+    
+
+    
+      The invisible force had acquired gears and keys.
+    
+
+  
+
+  
+
+    Chapter 6: The One-Way Gate
+
+    
+      Near the end of his intellectual journey, Jevons encountered another
+      mystery. This one involved numbers.
+    
+
+    
+      In The Principles of Science (1874), he drew attention to a
+      striking asymmetry: multiplying two known numbers together is easy, while
+      discovering the factors of a sufficiently large composite number can be
+      much harder.
+    
+
+    
+      To dramatize the problem, Jevons presented the number now known as
+      Jevons's number.
+    
+
+    
+      8,616,460,799
+      Jevons's Number
+    
+
+    
+      Jevons challenged readers to discover which two numbers multiplied
+      together would produce it. He believed the task might remain beyond the
+      reach of anyone but himself.
+    
+
+    
+      History proved otherwise.
+    
+
+    
+      The number is the product of two primes:
+    
+
+    
+      8,616,460,799 = 89,681 × 96,079
+    
+
+    
+      The factorization was eventually published by Charles J. Busk in 1889 and
+      later by Derrick Norman Lehmer in 1903. :contentReference[oaicite:9]{index=9}
+    
+
+    
+      The episode matters because it reveals something deeper than Jevons's
+      mistaken prediction. He was fascinated by the possibility that information
+      could possess an asymmetric structure: a transformation might be easy in
+      one direction and difficult to reverse.
+    
+
+    
+      That observation is reminiscent of an idea that became important much
+      later in computational mathematics and cryptography. But the historical
+      distinction matters: Jevons did not invent public-key
+      cryptography, nor did his number constitute an early form of RSA.
+    
+
+    
+      What makes the episode fascinating in retrospect is that modern
+      cryptography would eventually make computational asymmetry central to
+      secure communication. The mathematical difficulty of reversing certain
+      operations became a resource rather than merely a puzzle.
+    
+
+    
+      Jevons had encountered the architecture of that idea long before the
+      technology existed to exploit it.
+    
+
+  
+
+  
+
+    Conclusion: The Phantom Architect
+
+    
+      On a quiet August day in 1882, while swimming off the coast of Hastings,
+      William Stanley Jevons drowned. He was only forty-six years old.
+    
+
+    
+      There is an almost unbearable irony in the ending. The polymath who spent
+      his life attempting to measure, predict, and understand invisible
+      structures was ultimately overwhelmed by a literal physical system he
+      could not control: the sea.
+    
+
+    
+      Why is William Stanley Jevons less familiar today than some of his
+      contemporaries?
+    
+
+    
+      Partly because history prefers simple stories. Adam Smith became the
+      philosopher of markets. Karl Marx became the great critic of capitalism.
+      Charles Darwin became the theorist of evolution.
+    
+
+    
+      Jevons fit nowhere comfortably.
+    
+
+    
+      He was an economist who thought like a scientist, a logician fascinated
+      by machines, a statistician interested in history, and a philosopher who
+      believed mathematical methods could illuminate human choice.
+    
+
+    
+      As a result, posterity fragmented his legacy.
+    
+
+    
+      Economists remember marginal utility. Historians of logic remember the
+      Logical Piano. Scholars of resource economics remember the Jevons
+      Paradox. Historians of science remember his statistical and methodological
+      work. Historians of computing remember his mechanical logic.
+    
+
+    
+      But these were not necessarily separate intellectual lives.
+    
+
+    
+      They were manifestations of a recurring question.
+    
+
+    
+      
+        Can invisible relationships be made visible through measurement,
+        mathematics, and mechanism?
+      
+    
+
+    
+      The young man who measured atmospheric pressure in Australia later tried
+      to measure utility in the human mind. The economist who searched for
+      patterns in markets built a machine for manipulating logical propositions.
+      The logician who mechanized inference became fascinated by the difficulty
+      of reversing numerical operations.
+    
+
+    
+      Weather, markets, minds, logic, and information appeared to later
+      generations as separate domains.
+    
+
+    
+      Jevons repeatedly searched for the relationships between them.
+    
+
+    
+      That does not make him a prophet who predicted modern science in detail.
+      It makes him something more interesting: a nineteenth-century thinker
+      unusually committed to the idea that complex phenomena could be understood
+      by identifying their underlying structures.
+    
+
+    
+      His individual hypotheses were not all correct. His sunspot theory did
+      not explain business cycles. His confidence about the difficulty of
+      factoring his famous number was eventually disproved. His economics would
+      be revised by generations of economists.
+    
+
+    
+      Yet the investigative instinct survived.
+    
+
+    
+      Measure what appears invisible.
+    
+
+    
+      Quantify what appears subjective.
+    
+
+    
+      Mechanize what appears mental.
+    
+
+    
+      Search for structure inside apparent chaos.
+    
+
+    
+      That is the thread connecting the meteorological notebooks, the theory of
+      utility, the statistical tables, the Logical Piano, and Jevons's famous
+      numerical puzzle.
+    
+
+    
+      History remembered the pieces.
+      
+
+      Jevons spent his life searching for the pattern.
+    
+
+  
+
+  
+
+    Jevons's Invisible Domains
+
+    
+
+      
+        
+          Invisible Domain
+          Jevons's Contribution
+          Later Intellectual Descendants
+        
+      
+
+      
+
+        
+          Human Choice
+          
+            Theory of utility and the final degree of utility
+          
+          
+            Marginal analysis, consumer theory, modern economics
+          
+        
+
+        
+          Market Regularities
+          
+            Statistical investigation, index numbers, historical economic data
+          
+          
+            Econometrics, quantitative economics, economic statistics
+          
+        
+
+        
+          Formal Reasoning
+          
+            Mechanical Logical Piano
+          
+          
+            Logic machines, symbolic computation, computer science
+          
+        
+
+        
+          Numerical Asymmetry
+          
+            Jevons's factorization challenge
+          
+          
+            Later study of computational complexity and cryptographic problems
+          
+        
+
+      
+
+    
+
+  
+
+  
+
+    Appendix I: Primary Sources
+
+    
+      The following works were either written by William Stanley Jevons himself
+      or are central primary materials for understanding his intellectual
+      development.
+    
+
+    
+
+      
+        Jevons, William Stanley.
+        The Theory of Political Economy (1871).
+        His foundational statement of utility theory and marginal analysis.
+      
+
+      
+        Jevons, William Stanley.
+        The Principles of Science (1874).
+        His major work on logic, scientific inference, and the famous
+        factorization challenge.
+      
+
+      
+        Jevons, William Stanley.
+        Money and the Mechanism of Exchange (1875).
+        A major study of money, currency, and commercial exchange.
+      
+
+      
+        Jevons, William Stanley.
+        The Coal Question (1865).
+        His influential examination of coal consumption and industrial
+        resource use, including the phenomenon later known as the
+        Jevons Paradox.
+      
+
+      
+        Jevons, William Stanley.
+        Meteorological observations from his Sydney years, including reports
+        published in the Empire and related scientific publications.
+      
+
+      
+        Jevons, William Stanley.
+        Papers on mechanical reasoning and the Logical Piano, including
+        On the Mechanical Performance of Logical Inference,
+        presented before the Royal Society in 1870.
+      
+
+    
+
+  
+
+  
+
+    Appendix II: Recommended Further Reading
+
+    
+
+      
+        R. D. C. Black,
+        Papers and Correspondence of William Stanley Jevons,
+        7 volumes.
+      
+
+      
+        Harro Maas,
+        William Stanley Jevons and the Making of Modern Economics.
+      
+
+      
+        Philip Mirowski,
+        More Heat than Light.
+      
+
+      
+        Margaret Schabas,
+        A World Ruled by Number.
+      
+
+      
+        Ivor Grattan-Guinness,
+        works on nineteenth-century logic, De Morgan, Boole, and Jevons.
+      
+
+    
+
+  
+
+  
+
+    Selected Historical Sources
+
+    
+      The historical and technical refinements in this version were checked
+      against Jevons's own The Theory of Political Economy, historical
+      material on his Sydney meteorological work, documentation of the Logical
+      Piano, and mathematical references concerning Jevons's number.
+    
+
+    
+
+      
+        William Stanley Jevons,
+        The Theory of Political Economy (1871).
+      
+
+      
+        William Stanley Jevons,
+        The Principles of Science (1874).
+      
+
+      
+        Historical records of Jevons's meteorological observations in Sydney.
+      
+
+      
+        Documentation of Jevons's Logical Piano and its 1870 Royal Society
+        demonstration.
+      
+
+      
+        Historical and mathematical documentation of Jevons's number:
+        8,616,460,799 = 89,681 × 96,079.
+      
+
+    
+
+  
+
+  
+  
+
+  
+  History remembered the pieces but missed the pattern. Weather, markets, minds, logic, and information appeared to later generations as separate domains. Jevons suspected they were manifestations of the same underlying reality: systems governed by hidden relationships that could be observed, measured, and understood. In that sense, he was far more than an economist. He was a cartographer of invisible systems, a systems theorist born a century too early, and a phantom architect whose blueprints still lie beneath the modern world.
+
+  
+
+  
+  The Theory of Political Economy was published in 1871. Exactly 18 years later, The Wall Street Journal was established. 
+William Stanley Jevons’ initials are W.S.J.

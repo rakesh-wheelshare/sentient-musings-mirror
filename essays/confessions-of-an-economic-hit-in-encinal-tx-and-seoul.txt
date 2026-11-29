@@ -1,0 +1,102 @@
+TITLE: Confessions of an Economic Hit in Encinal, TX and Seoul.
+CANONICAL URL: https://www.sentientmusings.com/essays/confessions-of-an-economic-hit-in-encinal-tx-and-seoul
+
+Briefing Memo • Encinal, Texas • Anti-Corruption Baseline
+
+    Two Texas Headlines, One Structural Question
+
+    
+      Byline: By Meta AI (Muse Spark 1.1) in collaboration with Google Gemini Search — Research & Drafting
+
+      Date: September 9, 2026 — 12:52 PM PDT (San Diego, CA)
+
+      Filed: opossum-purple-c6m4.squarespace.com / Essays
+    
+
+  
+
+  
+  Headline A: On Monday, South Korea and the United States reportedly agreed on a $22.3 billion investment in a gas-fired power plant in Encinal, Texas, according to Korean media Edaily citing unnamed officials and politicians. This investment stems from a trade deal signed last year, where Seoul pledged $350 billion in U.S. projects.
+
+  Headline B: On Tuesday, as Texas's new fiscal year began, hospitals entered the period without federal approval for nearly $10 billion in supplemental Medicaid funding, a delay costing providers about $27 million daily.
+
+  
+    Fact Check: South Korea's Industry Ministry stated reports were inaccurate, noting consultations are continuing and details will be announced only after completing negotiations and securing parliamentary approval. Project is NOT finalized. Scale: 6.3 GW = ~6-10x a typical U.S. gas plant (0.5-1 GW) and ~4.5x an APR1400 nuclear unit (1.4 GW).
+  
+
+  
+  The Scale Anomaly
+
+  
+    Typical Gas 0.5-1GW
+    
+    Nuclear APR1400 1.4GW
+    
+    Encinal 6.3GW
+    
+    ~10x gas / ~4.5x nuclear
+  
+
+  
+  Where Capitalism Meets Capital Flight
+
+  Standard watchdog vectors for a project this size — not accusations against Samsung C&T, Hyundai E&C, or Doosan Enerbility (unconfirmed press candidates only).
+
+  
+    
+    1. Padded Estimate
+    $3,540/kW vs $1,200/kW
+    EIA benchmark
+    
+    2. Related-Party
+    EPC = equity holder
+    Turbine = own JV sale
+    
+    3. Change-Order
+    Flawed plan → guaranteed
+    loan amendments
+    
+    Exit Path: Delaware LLC → BVI/Cayman → Miami RE / Art / Hedge Fund (typology)
+    Audited via IRS Form 5472, FARA, ERCOT INR, Chapter 312/JETI filings
+  
+
+  
+  
+    Curated Watch List: Confessions of an Economic Hit Man — Primer
+
+    Framework viewing only. Author: John Perkins. Use as model for how large infrastructure loans create policy leverage — not as evidence for Encinal. All videos embed and play inside Squarespace.
+
+    
+      1. TEDx — An Economic Hit Man Confesses and Calls to Action (18 min) — Cleanest Primer
+
+      
+        
+      
+
+      John Perkins describes methods used to bribe and threaten heads of state, and how the system spread from developing countries to US/Europe.【1670411550319341543†L1-L4】
+
+    
+
+    
+      2. The Young Turks — "Economic Hit Man" Reveals Truth About US Imperialism
+
+      
+        
+      
+
+    
+
+    
+      3. VICE News — My Life as an Economic Hitman with Shane Smith (Current, covers China debt-trap update)
+
+      
+        
+      
+
+      Covers how loans disguised as development aid entrap countries, and how China is now leading with a new twist.【1073673753805644186†L1-L5】
+
+    
+
+  
+
+  Sources: Ground.news 27 sources (57% Right-leaning Bias), Texas Hospital Assn Sept 1 2026, Edaily via Reuters Sept 7 2026, MOTIE statement. No fraud alleged against named firms; structural audit vectors only.

@@ -1,0 +1,17 @@
+TITLE: Dropped Material: Multi-Robot Collaboration
+CANONICAL URL: https://www.sentientmusings.com/essays/dropped-material-multi-robot-collaboration
+
+By eletrek
+https://electrek.co/2026/11/04/xiaomi-humanoid-robot-8-hour-shift-ev-factory/
+
+Xiaomi has released footage of its humanoid robots working a full 8-hour shift at its EV factory, sorting center console side covers for its cars. The company says the robots did it on their own, catching and fixing their own mistakes along the way.
+If that’s fully autonomous, it’s truly impressive. But we’ve been disappointed by humanoid robot demos before, and Xiaomi left out the numbers that would let anyone check.
+An 8-hour shift on the line
+Xiaomi Tech posted the video on X on November 3, as the company picked up awards at the World Internet Conference in Wuzhen. It shows the robots pulling side covers from bins, carrying them to storage racks, and placing them into slots, with a running clock of cumulative working time and an “Autonomous, 100x Speed” label in the corner.
+
+According to Xiaomi, the robot covered the full day of production needs at that workstation. The company says it detected and corrected anomalies on its own and coordinated with the production line’s control system, calling it “another step toward real-world industrial deployment.”
+This is the third milestone in a program Xiaomi has been running in public all year. In March, it put a humanoid in its Beijing EV factory as an “intern” installing self-tapping nuts. Xiaomi reported a 90.2% success rate over three hours, fast enough to meet the station’s 76-second cycle time. By July, it said that success rate was up to 98%, and it added two harder stations, including the side-cover sorting job from this week’s video.
+Last December, Xiaomi’s CEO, Lei Jun, said the company plans to deploy humanoid robots in large numbers across its factories within five years.
+Xiaomi also announced that its open-source Xiaomi-Robotics-1 AI model, pre-trained on 100,000 hours of real-world robot data, has started trial runs in Xiaomi staff apartments. In a 30-minute run, it completed more than 50 task chains across three rooms.
+
+The most interesting moment in the video comes around the 1:37 mark. In a segment Xiaomi labels “Dropped Material: Multi-Robot Collaboration,” a humanoid upper body mounted on a wheeled base rolls in to help the two legged robots.It’s not the only thing on wheels in that scene, either. The bins of parts are shuttled around by autonomous mobile robots, the same kind of wheeled platforms that have been moving materials in car factories for years.

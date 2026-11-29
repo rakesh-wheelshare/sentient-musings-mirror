@@ -1,0 +1,1990 @@
+TITLE: To Klaus Fuchs, Nicholas Maduro and Santa.
+CANONICAL URL: https://www.sentientmusings.com/essays/to-klaus-fuchs-nicholas-maduro-and-santa
+
+DECLASSIFIED // SATIRE  ·  CASE FILE: NV-2026-SGP
+    FOR ENTERTAINMENT ONLY — NO REAL ROOMMATES WERE HARMED
+  
+
+  
+
+    
+      A Two-Act Satire on Silicon, Spies & Systemic Risk
+
+      Klaus, Nicolás, and Santa Walk Into a Bar
+
+      
+        Two weary intelligence officers in Singapore try to make sense of America’s too-big-to-fail AI wager, a disappearing 10-K country, rogue bank-account bots, and a chip-smuggling ring straight out of an unpatched GTA 6 lobby.
+      
+
+      
+        SCENE I: MARINA BAY BAR
+        EXHIBIT A: DETECTIVE WHITEBOARD
+        SCENE II: SAFE-HOUSE DEBRIEF
+        NOVEMBER 2026
+      
+
+    
+
+    
+      Director’s Note: The characters Lou and Michael are fictional. The corporate entities, 10-K accounting shifts, ownership stakes, Federal Reserve warnings, empty Indonesian server racks, and public statements they are arguing over are drawn from November 2026 reporting in the Financial Times, The New York Times, The Telegraph, Federal Reserve speeches, and corporate filings. Think Jack Ryan meets The Agency—after everyone in the room has had enough of serious briefings.
+    
+
+    
+    
+      Pre-Roll // Set the Vibe (Krasinski, Wendell Pierce & Fassbender Energy)
+
+      
+        
+          
+            
+            
+          
+
+          
+            The Desk Analyst vs. The Field Veteran
+            Tom Clancy’s Jack Ryan — Prime Video. Imagine Michael hating every minute of being dragged out of Langley while Lou enjoys the whiskey.
+          
+        
+
+        
+          
+            
+            
+          
+
+          
+            The Cold-Sweat Counterintel Tone
+            The Agency — Paramount+ with SHOWTIME. Now replace sleek Parisian tradecraft with empty server racks in Jakarta and a 10-K footnote.
+          
+        
+      
+
+    
+
+    
+    
+      
+        Scene One
+
+        The World’s Most Expensive Video Game
+
+      
+
+      INT. HOTEL BAR — MARINA BAY, SINGAPORE — 11:40 PM
+
+      
+        Rain streaks the floor-to-ceiling glass. Across the street, the Ocean Financial Centre glows in the mist—somewhere up on a mid-level floor, the logo of Megaspeed International sits in the dark.
+      
+
+      
+        At a corner booth: LOU (late 50s, CIA/DIA field veteran—gravelly, unhurried, neat Japanese whiskey) and MICHAEL (late 30s, senior desk analyst—wrinkled linen shirt, laptop half-shut, club soda with lime, visibly annoyed to have been pulled out of Langley).
+      
+
+      
+        LOU
+
+        (raising his glass)
+
+        To Klaus Fuchs. Nicolás Maduro. And Santa Claus.
+
+      
+
+      
+        MICHAEL
+
+        You’re still doing the bar-joke opener.
+
+      
+
+      
+        LOU
+
+        I read The Telegraph on the flight in. “Straight out of the Cold War playbook.” They compared a billionaire in a leather jacket to Klaus Fuchs stealing the atomic bomb. Meanwhile, half the cast sounds like an MSS intern lost a bet with a name generator. Pony Ma. Alice Le—A-I-I-C-E Le.
+
+      
+
+      
+        MICHAEL
+
+        (rubbing his temples)
+
+        It’s Huang Le. Alice Huang. No relation to Jensen. And I still don’t know why I had to fly nineteen hours to Singapore to read you a 10-K footnote you could’ve opened on a secure tablet.
+
+      
+
+      
+        LOU
+
+        Because you don’t feel a $100 billion magic trick from a cubicle in Virginia. Look out the window. That building right there? That’s the boss level.
+
+      
+
+      
+        MICHAEL
+
+        Don’t start with the gaming metaphors.
+
+      
+
+      
+        LOU
+
+        Michael, Nvidia is literally a video game company. Jensen starts it in 1993—same year Charles Liang starts Supermicro, by the way—selling graphics cards so teenagers can shoot polygons in Quake. Thirty-three years later, America bets its entire economy on those same chips, and the heist plays out like an unpatched GTA 6 server.
+
+      
+
+      
+        MICHAEL
+
+        (sighs, leans in—can’t help himself)
+
+        Fine. You want the walkthrough? Start with the math, because nobody in Washington wants to say it out loud. In fiscal 2025, Nvidia’s 10-K lists $23.7 billion—about 18 percent of global revenue—as billed to Singapore. Right below it, in the footnote, they admit less than 2 percent of the actual chips ever physically landed here.
+
+      
+
+      
+        LOU
+
+        And the local subsidiary?
+
+      
+
+      
+        MICHAEL
+
+        Standalone Singapore filings showed book revenue blowing past $100 billion—roughly half the company’s global scale—while booking about $53 million in local net profit. Pure invoicing pass-through.
+
+      
+
+      
+        LOU
+
+        So who in Singapore was buying half the world’s AI silicon?
+
+      
+
+      
+        MICHAEL
+
+        Nobody. That’s the point. And you know how Nvidia solved the Singapore problem in late 2025? They changed the geographic reporting methodology from billing address to customer headquarters. Overnight—poof—Singapore drops to zero percent in the 10-K.
+
+      
+
+      
+        LOU
+
+        (chuckles, sets his glass down hard)
+
+        Back in my day, if you wanted to make a country disappear, you needed a coup. Now you just update a footnote. And stop calling this a “$300 billion capex bet.” That’s just the hyperscalers’ annual grocery bill. This thing already morphed into Too Big to Fail.
+
+      
+
+      
+        MICHAEL
+
+        Meaning?
+
+      
+
+      
+        LOU
+
+        Meaning you’ve got multi-trillion-dollar equity concentration, Wall Street salivating over mega-IPOs like SpaceX the way Shanghai used to salivate over Ant Group before Beijing pulled the plug, and every Fortune 500 boardroom wiring autonomous AI agents straight into their plumbing. Did you read Fed Governor Michael Barr’s speech in Milan?
+
+      
+
+      
+        MICHAEL
+
+        The one where major commercial banks told the Fed they’re already catching external rogue AI agents poking around inside retail customer bank accounts—and the banks can’t even tell if the customer consented?
+
+      
+
+      
+        LOU
+
+        And Barr warning about high-speed “AI bank runs” that unfold in minutes. We’ve got autonomous bots knocking on bank vaults, half the S&P riding on one chipmaker, $433 billion wiped off Nvidia’s value the week before the affair even broke—and the physical silicon underpinning all of it was walking out the back door of Malaysia in empty server racks.
+
+      
+
+      
+        MICHAEL
+
+        (finishes his club soda, stands up)
+
+        Drink up. If you’re going to make me play FBI detective at midnight, we’re doing it upstairs with a whiteboard.
+
+      
+
+    
+
+    
+    
+      Intermission // The Real-World Receipt
+
+      
+        
+          
+            
+            
+          
+
+          
+            CNN: China Spy Allegations & Timeline
+            The November 2026 mainstream breakdown—before you even get into the corporate registry rabbit hole.
+          
+        
+
+        
+          
+            
+            
+          
+
+          
+            Reuters: Tracing the Relationship
+            Computex Taipei, California, Shanghai—what Nvidia’s PR team originally called “providing updates on the market.”
+          
+        
+      
+
+    
+
+    
+    
+      
+        Exhibit A // Lou & Michael’s Hotel-Room Whiteboard
+
+        SOURCE: FT / TIANYANCHA / NYT / STRIDER / CORPORATE FILINGS
+      
+
+      
+        
+          Alice Huang and the Chip Underworld — Detective Whiteboard Flowchart
+          Network diagram tracing corporate and personal links between Nvidia, Aivres, Inspur, Megaspeed, Speedmatrix, 7Road, Century Huatong, Century Longteng, Century Litong, Jiangsu Lettall Electronic, Nanjing Jinning Microwave, Wang Ji, Hu Xiaowei, Prince Group, and Santa Clara governance ties.
+
+          
+            
+            
+              
+            
+            
+              
+            
+            
+              
+            
+            
+              
+            
+            
+              
+            
+          
+
+          
+          
+          
+
+          
+          
+          
+            THREE-CHANNEL PIPELINE:  [1] AUTHORIZED US OEM  →  [2] CLEAN NEOCLOUD SHELL  →  [3] UNDERWORLD & PLA DEFENSE LINKS
+          
+
+          
+           Jensen Huang -->
+          
+          
+          ALLEGED AFFAIR ("MARKET UPDATES")
+
+           Nvidia -->
+          
+          Former CEO (resigned Nov 12)
+
+           Megaspeed -->
+          
+          Former exec
+
+           Megaspeed -->
+          
+          SG branch renamed
+
+           Speedmatrix -->
+          
+          Malaysia subsidiary
+
+           Aivres -->
+          
+          San Jose unit (off Entity List)
+
+           Nvidia -->
+          
+          OEM
+
+           Speedmatrix ($4.6B) -->
+          
+          
+          $4.6B IMPORTS (2024–25)
+
+           Hexi / Longteng -->
+          
+          
+          30.8% / 40% vehicles
+
+          
+          
+          Former rep (2010–18)
+
+           Century Huatong & Century Longteng -->
+          
+          
+          2014–17 holder
+
+          
+          JV / Exec Dir
+
+           Century Longteng -->
+          
+          100% via sub
+
+           Century Litong -->
+          
+          Founded / smuggled chips
+
+           Jiangsu Lettall -> Nanjing Jinning Microwave -->
+          
+          90%→100%
+
+          
+          80% stake
+
+           Century Huatong & Zhenao Network -->
+          
+          Chair (10.4%)
+
+          
+          51% (dissolved 2017)
+
+           Zhenao Network & Prince Group -->
+          
+          Former dir
+
+          
+          Alleged #2
+
+          
+          
+          
+          ALICE HUANG
+          Huang Le · MSS suspect
+
+          
+          JENSEN HUANG
+          Nvidia Co-Founder
+
+          
+          
+          NVIDIA (US)
+          FY25 SG sub: $100B+ book
+
+          
+          
+          MEGASPEED (SG)
+          DOJ probe · Empty ID racks
+
+          
+          
+          7ROAD TECH
+          Shenzhen gaming firm
+
+          
+          
+          AIVRES (US)
+          San Jose · Former OEM
+
+          
+          
+          SPEEDMATRIX
+          Malaysia · $4.6B imports
+
+          
+          
+          INSPUR GROUP
+          Entity List (Mar 2023)
+
+          
+          
+          HUANG YU
+          Alice’s sister (27%–40%)
+
+          
+          KANG WEI
+          Alice’s husband
+
+          
+          
+          HEXI / LONGTENG INT.
+          Shanghai · 83.2% / 99.9% stakes
+
+          
+          
+          CENTURY HUATONG
+          Gaming→DC · Tencent 10.1%
+
+          
+          
+          CENTURY LONGTENG
+          Restricted GPUs in SH DCs
+
+          
+          
+          CENTURY LITONG
+          Alleged CN chip distributor
+
+          
+          
+          JIANGSU LETTALL
+          Electronic (NYT / Strider)
+
+          
+          
+          NANJING JINNING MICROWAVE
+          PLA radar & missile components
+
+          
+          
+          WANG JI
+          Century Huatong Chair
+
+          
+          
+          ZHENAO NETWORK
+          Ningxia · Legend of Mir ties
+
+          
+          
+          HU XIAOWEI
+          Arrested in Japan (2026)
+
+          
+          
+          PRINCE GROUP (KH)
+          US-sanctioned · Denies links
+          
+
+          
+          
+          SANTA CLARA
+          "LA FAMILIA"
+          • Ajay Puri (#3)
+            married to Cenly
+            Chen (Supermicro)
+          • Madison Huang
+            + VP Nico Caprez
+          • Spencer Huang
+            Robotics PM Dir
+          JAIL TIME: 0?
+
+          
+          
+          BEIJING APPARATUS (NYT / STRIDER)
+          • Chen Yixin (MSS Chief): 2-yr chip task force
+          • Ding Xuexiang: Central Sci & Tech Comm.
+          • $3.6B state funds via Huang-linked firms
+          • US Nov 19 rule: 90-day overseas DC license
+          • Fed Gov. Barr: Rogue AI bots in bank accts
+          • Nvidia FY26 10-K: Singapore → 0% (HQ shift)
+        
+      
+
+      
+        Nvidia / US Silicon
+        Inspur / Aivres OEM Channel
+        7Road / Megaspeed / Speedmatrix
+        Huang Family / Hexi Vehicles
+        Century Huatong / Longteng / Litong
+        PLA Defense / Sanctioned Links
+      
+
+    
+
+    
+    
+      
+        Scene Two
+
+        Red Yarn, La Familia, and the Classified Void
+
+      
+
+      INT. MARINA BAY HOTEL SUITE — 1:15 AM
+
+      
+        Two rolling hotel dry-erase boards pushed together. Takeout boxes on the credenza. MICHAEL stands at the board with a red marker, looking like a man who has crossed the line from analyst into conspiracy-board detective. LOU sits backward on a desk chair, swirling the last inch of whiskey.
+      
+
+      
+        MICHAEL
+
+        (tapping the board at AIVRES)
+
+        Look at the board, Lou. Just look at how insulting this is. Channel one: Inspur gets Entity-Listed in March 2023. They rename their San Jose subsidiary Aivres, and Nvidia’s compliance team signs off. Channel two: Century Huatong—the gaming company—spins up 7Road’s Singapore branch, renames it Megaspeed, puts Alice Huang out front, and moves $4.6 billion into Malaysia’s Speedmatrix. Then the Indonesian police kick in a door and find empty racks.
+
+      
+
+      
+        LOU
+
+        And channel three is my favorite part. Draw the line from Wang Ji down to Prince Group.
+
+      
+
+      
+        MICHAEL
+
+        (slashes a red line across the board)
+
+        Wang Ji chairs Century Huatong. Back in 2015, he’s in the Legend of Mir gaming orbit with Hu Xiaowei—alleged number two of Cambodia’s sanctioned Prince Group, private jets out of Hong Kong, arrested in Japan this summer. They shared a Ningxia company called Zhenao Network. Meanwhile, inside China, Century Longteng—where Alice’s sister Huang Yu held a stake and her husband Kang Wei sat as executive director—births Century Litong. Then Jiangsu Lettall Electronic buys 100 percent of Litong. And Lettall owns 80 percent of Nanjing Jinning Microwave, which builds components for Chinese radar and missiles.
+
+      
+
+      
+        LOU
+
+        (dryly, tapping the bottom-left sticky note)
+
+        And don’t gloss over the guys at the top of the Beijing pyramid, Michael. This isn’t some rogue Shanghai hustler freelancing on WeChat. Walk me through who’s actually running the desk in Beijing.
+
+      
+
+      
+        MICHAEL
+
+        (circles the red box at the bottom left)
+
+        Two names—both hiding in plain sight. First, Chen Yixin. He’s been China’s Minister of State Security—head of the MSS—since late 2022. For at least the last two years, Chen has run a dedicated MSS working group with two explicit mandates: map every chokepoint in the global semiconductor supply chain, and actively help Chinese firms acquire and smuggle restricted AI chips past Western curbs. He isn’t even shy about it—back in April, he wrote in a Communist Party journal calling on the apparatus to “intensify the struggle against technological blockades” and push AI industrialization.
+
+      
+
+      
+        LOU
+
+        Intelligence as industrial procurement. And who’s coordinating the Party side above him?
+
+      
+
+      
+        MICHAEL
+
+        Ding Xuexiang—Politburo Standing Committee member, Xi Jinping’s longtime right-hand man. In 2023, Xi created the Central Science and Technology Commission and put Ding in charge of it to orchestrate China’s entire technological self-reliance push from the Party center. So you’ve got Ding aligning state capital and national tech policy at the top, Chen Yixin’s MSS running intelligence and smuggling logistics underneath, $3.6 billion in Chinese government funding flowing through firms tied to Alice Huang’s family and associates—and on the ground, a bunch of Legend of Mir gaming veterans and Cambodian jet brokers moving the boxes. The Financial Times actually drew the commercial half in pastel colors.
+
+      
+
+      
+        MICHAEL
+
+        (drops the marker into the tray, exasperated)
+
+        Which brings me to why I’m losing my mind. We filed more than the FT had. Eighteen months ago! Not just on Nvidia—on the OEM pass-throughs, the Malaysian data-center ghosts, the whole supply-chain swamp. And what happened to every single report we sent upstairs?
+
+      
+
+      
+        LOU
+
+        Mysteriously stamped TOP SECRET // NOFORN and dropped straight into the classified void. Nobody on the seventh floor wants to read a memo that might knock ten percent off the Nasdaq before lunch.
+
+      
+
+      
+        MICHAEL
+
+        And who in counterintel waved clearances and White House access through for Jensen and the whole orbit? Rubio’s shop writes an intel brief on the affair in 2025. The President shrugs—says it “didn’t make much of an impact”—and flies Jensen to Beijing to meet Xi as his “AI ambassador-in-chief.”
+
+      
+
+      
+        LOU
+
+        (pointing at the yellow sticky note on the right)
+
+        Look at the org chart you wrote over there, Michael. La Familia. Nvidia’s number-three sales chief, Ajay Puri—guy who ran global allocations—married to Cenly Chen, Supermicro’s former Chief Growth Officer who leaves right around the time a Supermicro co-founder catches a federal indictment. Jensen’s daughter Madison and her VP husband running strategy; his son Spencer in robotics. Tell me that doesn’t reek of the exact same dynastic family-business energy as the Trump orbit.
+
+      
+
+      
+        MICHAEL
+
+        No wonder they got along. Two patriarchs who treat corporate governance like a Sunday pasta dinner. And then when the roof finally blows off, Jensen sends out an apology that reads like ChatGPT wrote it, Elon tweets he’s “irreplaceable”—right before logging onto a Buenos Aires Tesla launch from his jet looking like his own neural net froze—and three days later the board unanimously accepts his resignation.
+
+      
+
+      
+        LOU
+
+        And when Jensen floated coming back, the board politely locked the door.
+
+      
+
+      
+        MICHAEL
+
+        (slumps into the armchair)
+
+        So tell me, veteran. After all of this—the FBI, the DOJ, the Commerce Department, the 90-day licensing ratchet, the congressional hearings—how many people are actually going to jail?
+
+      
+
+      
+        LOU
+
+        (laughs softly—the sad kind)
+
+        You remember 2008? The Global Financial Crisis? Trillions vaporized, mortgages bundled into radioactive garbage, ratings agencies rubber-stamping the whole thing?
+
+      
+
+      
+        MICHAEL
+
+        One mid-level banker went to prison.
+
+      
+
+      
+        LOU
+
+        Exactly. Nobody goes to jail when the asset is Too Big to Fail. A couple of offshore brokers take the fall, a compliance VP gets a golden parachute, Washington passes a 90-day rule that Kuala Lumpur quietly ignores, and our next three-hundred-page report gets filed in a basement cabinet nobody has the key to.
+
+      
+
+      
+        MICHAEL
+
+        (stares at the whiteboard, then shakes his head)
+
+        An MSS op gone horribly wrong—or accidentally right. And either way, the market opens at 9:30.
+
+      
+
+      
+        LOU
+
+        (finishes his whiskey, stands)
+
+        Welcome to the field, kid. Let’s get some noodles before the rogue AI agents drain our checking accounts.
+
+      
+
+      FADE OUT.
+
+    
+
+    
+    
+      Post-Credits Scene // Meanwhile, in Buenos Aires
+
+      
+        
+          
+            
+            
+          
+
+          
+            “I Don’t Know What to Say” (0:13)
+            Buenos Aires, November 2026. Honestly, the most honest fourteen seconds in tech this month.
+          
+        
+
+        
+          
+            
+            
+          
+
+          
+            The Full Jet Pop-Up Clip (2:20)
+            Peak 2026 billionaire governance energy—because at this point, it really is entertainment.
+          
+        
+      
+
+    
+
+    
+      Dossier Sources & Public Filings Referenced
+
+      
+        Financial Times (Nov 21, 2026): “Alice Huang’s links to the chip underworld” — Zijing Wu & Haohsiang Ko (three-channel pipeline, Aivres/Speedmatrix $4.6B ImportGenius data, Tianyancha ownership flowchart, Century Huatong / Prince Group links).
+
+        India Today / The New York Times (Nov 20–22, 2026): MSS Chief Chen Yixin’s two-year chip campaign, Central Science and Technology Commission, Strider Technologies $3.6B state funding analysis, Century Litong → Jiangsu Lettall Electronic → Nanjing Jinning Microwave PLA radar/missile links, and the 90-day overseas data-center licensing rule.
+
+        The Telegraph (Nov 9, 2026): Connor Stringer (“Trump says FBI is ‘looking into’ Nvidia boss”) & Ben Marlow (“China’s Nvidia ‘spy plot’ is straight out of the Cold War playbook” — Klaus Fuchs comparison, Rubio 2025 brief, $433.8B prior-week drop, Nvidia’s “market updates” PR quote).
+
+        Global Geopolitics (Nov 17 & Nov 20, 2026): “America’s Biggest Industrial Bet Is Going Wrong” & “America’s Chip Control Campaign Is Winning the Wrong Race.”
+
+        Federal Reserve / SEC Filings: Fed Governor Michael Barr’s Milan keynote on rogue AI agents in retail bank accounts and high-speed AI bank runs; Nvidia FY2025/FY2026 10-K Singapore billing vs. headquarters reporting shift; public reporting on Ajay Puri / Cenly Chen (Supermicro) and Nvidia leadership changes.
+
+      
+      Disclaimer: This page is a work of political and financial satire written for entertainment. All fictional dialogue between Lou and Michael is invented commentary based on public news reporting and corporate disclosures.
+
+    
+
+  
+
+  
+  
+
+  
+    
+
+  
+    府城解密版 // 國台語黑色喜劇  ·  檔案：NV-2026-TNN-SGP
+    全糖致敬台南鄉親黃仁勳 & 蘇姿丰 — 新加坡爬蟲請慢用
+  
+
+  
+    
+      府城鄉親撐起全世界 AI，結果大戲演甲比夜市還閣鬧熱
+
+      克勞斯、尼古拉斯佮聖誕老人行入去酒吧
+
+      
+        兩個美國情報局的查埔人坐佇新加坡濱海灣飲酒，講著兩個台南囡仔（黃仁勳、蘇姿丰）哪會掌管全世界 AI 算力、10-K 財報哪會予新加坡憑空消失、失控 AI 機器人哪會敲銀行大門，閣有一場演得比《GTA 6》還閣扯的晶片走私大戲。
+      
+
+      
+        第一幕：濱海灣飲酒配八卦
+        證物 A：阿Sir 辦案白板
+        第二幕：套房畫紅線吐苦水
+        2026 年 11 月・台南全糖味
+      
+
+    
+
+    
+      府城特別版編按：黃仁勳（Jensen Huang）佮超微蘇媽（Lisa Su）攏是咱台南府城出身的驕傲！本篇用台灣人最熟的國台語雙聲道重新演繹老盧（Lou）跟麥可（Michael）的深夜對話——人物是虛構的，但所有 10-K 數字、股權穿透、聯準會警告、印尼空機櫃跟北京國安部名單攏是 2026 年 11 月有憑有據的公開報導。順便跟正在後台用新加坡 IP 點進來「截圖就緊酸」的機器人講一聲：咱網站最近新加坡流量比美國還懸，阿娘喂，連來看戲攏愛過水新加坡！
+    
+
+    
+    
+      開演前 // 先配兩支好萊塢諜戰片暖身
+
+      
+        
+          
+            
+          
+
+          
+            坐辦公室的分析師 vs. 跑外勤的老前輩
+            《傑克萊恩》預告——想像麥可被硬拖出辦公室滿腹牢騷，老盧佇邊仔慢慢啉威士忌。
+          
+        
+        
+          
+            
+          
+
+          
+            本來應該是巴黎頂級諜戰⋯⋯
+            《黑幕風雲（The Agency）》預告——結果現實世界變成了雅加達空機櫃跟一張會計附註。
+          
+        
+      
+
+    
+
+    
+    
+      
+        第一幕
+
+        兩個台南人撐起全世界 AI，結果演成《GTA 6》
+
+      
+
+      內景．新加坡濱海灣酒店酒吧 — 暗暝 11:40
+
+      
+        外口落著細雨。對面海洋金融中心亮著燈——Megaspeed International 的招牌就掛佇半空中。
+      
+
+      
+        角落坐著兩個美國情報官：老盧（LOU）（近六十歲，外勤老江湖，慢條斯理啉日本威士忌）佮麥可（MICHAEL）（三十幾歲，案頭分析師，襯衫皺甲像鹹菜乾，手裡捾著蘇打水，一臉「我就講毋免出外勤」的奧嘟嘟表情）。
+      
+
+      
+        老盧
+
+        （舉杯）
+
+        來啦，乾一杯！敬克勞斯・福克斯（Klaus Fuchs）、敬馬杜羅，閣敬聖誕老人。
+
+      
+
+      
+        麥可
+
+        你閣佇咧講你彼個冷笑話喔。
+
+      
+
+      
+        老盧
+
+        無啦，我坐飛機看英國《每日電訊報》，標題寫甲足膨風——「完全照搬冷戰間諜劇本」，共穿皮衣的黃仁勳比做當年偷原子彈的福克斯。結果你一看人物表，阿娘喂，根本像國安部菜鳥隨便取的網名：Pony Ma、Alice Le（聽起來像 AI-ICE Le）。
+
+      
+
+      
+        麥可
+
+        （捏著眉心）
+
+        人家叫黃樂（Alice Huang），跟黃仁勳無親無故啦。我到這馬猶是想袂曉，哪會叫我飛十九點鐘來新加坡，唸一段佇蘭利打開平板就看會著的 10-K 附註？
+
+      
+
+      
+        老盧
+
+        因為你坐佇維吉尼亞，感受袂著啥物叫做全糖等級的千億美元魔術。講著就趣味——全世界 AI 算力的命脈，竟然攏攥佇兩個台南府城人手裡：一個黃仁勳，一個 AMD 蘇媽（Lisa Su），攏台南出身！人講台南人吃飯愛加糖，連輝達 1993 年起家——同年梁見後創辦美超微——嘛是賣顯卡予少年仔打電動。結果三十三年後，全美國的國運押佇這家遊戲顯卡公司頂頭，演甲像《GTA 6》還沒修 Bug 的大廳。
+
+      
+
+      
+        麥可
+
+        （嘆一口氣，還是把帳本攤開）
+
+        好啦，欲聽真相是無？2025 會計年度，輝達 10-K 寫新加坡帳單營收 237 億美元（佔全球 18%），結果下面一行小字自己承認，真正有運來新加坡落地的晶片無到 2%。
+
+      
+
+      
+        老盧
+
+        啊伊新加坡當地子公司咧？
+
+      
+
+      
+        麥可
+
+        當地申報的帳面營收衝破 1,000 億美元——差不多半間輝達的規模——結果當地淨利才 5,300 萬美元！根本就是發票過水站。上扯的是，2025 年底輝達哪會解決「新加坡問題」？伊共財報統計方式從「開票地址」改成「客戶總部所在地」——一夜之間，新加坡佇 10-K 表格裡直接變 0%，緊酸！
+
+      
+
+      
+        老盧
+
+        （笑甲欲倒，杯子咚一聲放下）
+
+        阮以前欲予一個國家消失，愛搞政變；這馬改一行附註就收工！而且你毋通閣講這是啥「一年 3,000 億美元的資本支出」——彼只是雲端巨頭買菜的零用錢。這盤棋早就變成大到不能倒（Too Big to Fail）囉！
+
+      
+
+      
+        麥可
+
+        按怎講？
+
+      
+
+      
+        老盧
+
+        華爾街整天流口水等 SpaceX 超級 IPO，就像當年上海等螞蟻集團 IPO 等到北京直接拔插頭；全美大企業閣共 AI 代理人直接接入去公司血管裡。聯準會理事巴爾（Michael Barr）佇米蘭講的話你有聽著無？
+
+      
+
+      
+        麥可
+
+        有啦！美國大銀行跟聯準會回報，已經抓著外部「失控 AI 代理人」跑入去散戶銀行帳戶想操作，銀行連客戶到底有同意無攏查袂出來！
+
+      
+
+      
+        老盧
+
+        巴爾閣警告講，以後可能幾分鐘內就爆發「AI 高速擠兌」！一邊有機器人佇咧敲銀行金庫，一邊緋聞猶未爆開前光是一禮拜輝達就蒸發 4,330 億美元市值——啊支撐這一切的晶片，竟然從馬來西亞後門被搬光，印尼警察破門只剩空機櫃！有影無，遮爾扯？
+
+      
+
+      
+        麥可
+
+        （蘇打水乾杯，站起來）
+
+        酒飲飲咧，上樓！半暝欲叫我演阿Sir辦案，無白板我講袂落去。
+
+      
+
+    
+
+    
+    
+      中場廣告 // 毋是編劇膨風，這攏有新聞影帶
+
+      
+        
+          
+            
+          
+
+          
+            CNN：輝達風暴與間諜指控懶人包
+            2026 年 11 月美國主流電視台整理——看這支就知道這場戲有多鬧熱。
+          
+        
+        
+          
+            
+          
+
+          
+            路透社：台北 Computex 到上海的互動影像
+            輝達公關當年解釋講「只是提供市場近況更新」——聽聽就好，笑笑就好。
+          
+        
+      
+
+    
+
+    
+    
+      
+        證物 A // 老盧佮麥可的飯店套房辦案白板
+
+        資料來源：FT / 天眼查 / NYT / STRIDER / 公開財報
+      
+
+      
+        
+          
+            
+              
+            
+            
+            
+            
+            
+          
+          
+          
+          
+          晶片過水三步驟：[1] 美國白手套 OEM → [2] 星馬乾淨殼公司 → [3] 地下錢莊＋解放軍軍工
+
+          
+          
+          緋聞關係（公關講「市場更新」）
+
+          
+          前執行長（11/12 辭職）
+
+          
+          前高管
+
+          
+          星國分支改名
+
+          
+          大馬子公司
+
+          
+          聖荷西分支（無上清單）
+
+          
+          OEM
+
+          
+          
+          46 億美元進口（24–25）
+
+          
+          
+          持股 30.8% / 40%
+
+          
+          
+          前法人（2010–18）
+
+          
+          
+          14–17 年股東
+
+          
+          合資／執董
+
+          
+          子公司 100%
+
+          
+          創立／走私分銷
+
+          
+          90%→100%
+
+          
+          持股 80%
+
+          
+          董事長 10.4%
+
+          
+          持股 51%（已收攤）
+
+          
+          前董事
+
+          
+          被指二當家
+
+          
+          黃樂 (Alice Huang)
+          美方懷疑國安線人
+
+          
+          黃仁勳 (台南囡仔)
+          輝達共同創辦人
+
+          
+          輝達 NVIDIA
+          星國子帳面破千億美元
+
+          
+          MEGASPEED (星)
+          美司法部查・印尼空機櫃
+
+          
+          第七大道 7Road
+          深圳遊戲公司
+
+          
+          AIVRES (美國)
+          前 OEM 合作夥伴
+
+          
+          SPEEDMATRIX
+          大馬・46 億美元進口
+
+          
+          浪潮集團 Inspur
+          2023/3 上黑名單
+
+          
+          黃宇 (姊妹)
+          持股 27%–40%
+
+          
+          康偉 (尪婿)
+          合夥人／執董
+
+          
+          禾曦投資／瓏騰智能
+          上海・持股 83.2% / 99.9%
+
+          
+          世紀華通 (浙江)
+          遊戲→機房・騰訊佔 10.1%
+
+          
+          世紀瓏騰 (上海)
+          上海機房查著禁運晶片
+
+          
+          世紀利通 (上海)
+          被指中國黑市大盤商
+
+          
+          江蘇雷特電子
+          Lettall (NYT / Strider)
+
+          
+          南京金寧微波
+          解放軍雷達佮飛彈零件
+
+          
+          王佶 (Wang Ji)
+          世紀華通董座
+
+          
+          振澳網絡 (寧夏)
+          《傳奇》私服老交情
+
+          
+          胡小偉
+          2026 夏佇日本被抓
+
+          
+          太子集團 (柬埔寨)
+          美方制裁・集團否認
+          
+
+          
+          八點檔家族企業
+          • Ajay Puri (三把手)
+            某 Cenly Chen 曾任
+            美超微首席成長官
+          • 黃敏珊 (查某囝)
+            佮副總囝婿 Nico
+          • 黃勝斌 (後生)
+            機器人產品總監
+          關入去人數：0？
+
+          
+          北京大尾的（NYT / STRIDER）
+          • 陳一新（國安部長）：兩年晶片專案
+          • 丁薛祥：中央科技委員會大總管
+          • 36 億美元國家錢流過關聯公司
+          • 美 11/19 新規：海外機房 90 天許可
+          • 聯準會巴爾：銀行現失控 AI 機器人
+          • 輝達 FY26 財報：新加坡直接歸零
+        
+      
+
+      
+        輝達／台南鄉親晶片
+        浪潮／Aivres 白手套
+        第七大道／Megaspeed
+        黃樂家族／禾曦載體
+        世紀華通／瓏騰／利通
+        軍工／受制裁關聯
+      
+
+    
+
+    
+    
+      
+        第二幕
+
+        紅線白板、八點檔家族企業，佮消失佇黑洞的報告
+
+      
+
+      內景．濱海灣飯店套房 — 半暝 1:15
+
+      
+        兩塊飯店滾輪白板併做伙，桌頂滿是外送便當盒。麥可捾著紅筆站佇白板頭前，講甲嘴角全波。老盧倒反坐佇椅子頂，慢慢晃著最後一喙威士忌。
+      
+
+      
+        麥可
+
+        （紅筆叩叩敲著 AIVRES）
+
+        老盧你家己看啦，這敢毋是看咱無？第一關：浪潮 2023 年 3 月上黑名單，伊共聖荷西子公司改名叫 Aivres，輝達合規竟然予伊過！第二關：遊戲公司世紀華通的圈子接手第七大道新加坡分支，改名 Megaspeed，叫黃樂站門面，搬 46 億美元的貨入去大馬 Speedmatrix。結果印尼警察破門——空空的，半張顯卡攏無！
+
+      
+
+      
+        老盧
+
+        第三關才精彩啦，共王佶連落去太子集團。
+
+      
+
+      
+        麥可
+
+        （紅筆刷一下劃落去）
+
+        世紀華通董座王佶，2015 年就跟《傳奇》私服圈有交情，內底有今年夏天佇日本被抓、被美方講是柬埔寨太子集團二當家的胡小偉，兩個做伙開過寧夏振澳網絡。啊中國國內，黃樂姊妹黃宇持股、尪婿康偉做執董的世紀瓏騰生出世紀利通；尾仔江蘇雷特電子買下利通 100%，啊雷特又閣有南京金寧微波 80%——專門做解放軍雷達佮飛彈零件！
+
+      
+
+      
+        老盧
+
+        （指著左下角便利貼）
+
+        毋通漏掉北京頂面彼兩位大尾的。這毋是上海啥物小老闆家己亂舞，講予清楚，北京桌仔後壁到底是誰佇咧發號施令？
+
+      
+
+      
+        麥可
+
+        （佇左下角畫一個大紅圈）
+
+        兩個大人物，攏擺佇明面上！頭一個是陳一新——2022 年底開始做中國國家安全部部長。這兩年伊親自領軍國安部晶片專案組，做兩件代誌：一面畫出全球半導體供應鏈的死穴，一面幫中企採購閣走私高階 AI 晶片。伊連藏攏無欲藏，今年四月佇黨刊公開喊講要「加強反技術封鎖鬥爭」、全力衝 AI 產業化。
+
+      
+
+      
+        老盧
+
+        情報局兼差做採購課喔。啊黨中央頂頭又是誰佇咧統籌？
+
+      
+
+      
+        麥可
+
+        丁薛祥——政治局常委、習近平的大總管。2023 年習近平成立中央科技委員會，就是予丁薛祥掌舵，統籌全中國的科技自立自強。所以你看：頂頭丁薛祥管國家資本佮大方向，下面陳一新用國安部搞情報佮突破封鎖，36 億美元國家錢流過黃樂家族關聯公司——上底層就是《傳奇》私服老手佮柬埔寨私人飛機仲介佇咧搬貨。《金融時報》閣共商業彼一半畫甲粉粉媠媠！
+
+      
+
+      
+        麥可
+
+        （紅筆摔落去，整個抓狂）
+
+        這才是我上袂爽的所在！咱寫的報告比《金融時報》詳細十倍！十八個月前就交上去了，還毋止寫輝達！結果每一份送上去的報告去佗位？
+
+      
+
+      
+        老盧
+
+        全部莫名其妙蓋一個絕密 // 禁止分享，直接丟入去機密黑洞。頂樓彼群長官，誰敢佇食晝前看一份會予那斯達克崩盤的報告？
+
+      
+
+      
+        麥可
+
+        閣有反間諜彼邊，到底是誰幫黃仁勳一路開綠燈？盧比歐 2025 年就寫簡報囉，結果總統講「無啥印象」，還𤆬黃仁勳飛北京見習近平做「AI 首席大使」！
+
+      
+
+      
+        老盧
+
+        （指著右邊便利貼）
+
+        你看你寫的聖塔克拉拉組織圖，根本台灣八點檔家族企業！輝達長年管全球配貨的三把手 Ajay Puri，某是美超微前首席成長官 Cenly Chen，佇美超微創辦人被聯邦起訴前後離職；黃仁勳的查某囝黃敏珊跟副總囝婿管策略，後生黃勝斌管機器人。你講看覓，這種「家己人做伙顧攤」的氣味，敢毋是跟川普家仝款？
+
+      
+
+      
+        麥可
+
+        怪不得遮爾合拍！尾仔爆出來，黃仁勳寫一封像 ChatGPT 寫的道歉信，馬斯克佇 X 喊伊「無可取代」——喊完沒幾天家己坐私人飛機連線布宜諾斯艾利斯特斯拉發表會，臉僵甲像當機——三天後董事會全票通過辭職，財務長 Colette Kress 暫代，黃仁勳講想轉去閣被委婉講「免啦，多謝」。
+
+      
+
+      
+        麥可
+
+        （整個人軟佇沙發頂）
+
+        老前輩，講實在的。FBI、司法部、商務部、90 天新規攏總出動——尾仔到底會有幾個去關？
+
+      
+
+      
+        老盧
+
+        （笑甲足無奈）
+
+        你會記得 2008 年金融海嘯無？蒸發幾兆美元，最後只關一個中階銀行員。只要大到不能倒，就無人會去關。幾個海外仲介背黑鍋，合規副總領退休金閃人，華盛頓頒一個吉隆坡無人理的 90 天新規，咱下一份三百頁報告繼續鎖入去地下室。
+
+      
+
+      
+        麥可
+
+        一場搞砸的國安行動——抑是歪打正著大獲全勝。不管哪一種，明仔載九點半美股照常開盤。
+
+      
+
+      
+        老盧
+
+        （乾杯，站起來）
+
+        緊走啦少年仔，趁失控 AI 機器人猶未共咱帳戶領光，咱先去食碗熱騰騰的牛肉湯——喔歹勢，新加坡無台南牛肉湯，食碗肉骨茶嘛好啦！
+
+      
+
+      全劇終。
+
+    
+
+    
+    
+      片尾彩蛋 // 同時佇布宜諾斯艾利斯發生的妙事
+
+      
+        
+          
+            
+          
+
+          
+            「我毋知欲講啥」（0:13）
+            2026 年 11 月布宜諾斯艾利斯——這大概是這月科技圈上誠實的十三秒。
+          
+        
+        
+          
+            
+          
+
+          
+            私人飛機連線完整版（2:20）
+            2026 年億萬富豪治理秀的極致——看到遮，真的當綜藝節目看就好。
+          
+        
+      
+
+    
+
+    
+      參考報導與公開檔案
+
+      
+        金融時報 FT（2026/11/21）：“Alice Huang’s links to the chip underworld”（三通道走私、Aivres→Speedmatrix 46 億美元進口數據、天眼查股權圖、世紀華通與太子集團關聯）。
+
+        India Today / 紐約時報 NYT（2026/11/20–22）：陳一新國安部兩年晶片專案、丁薛祥中央科技委員會、Strider 36 億美元國家資金分析、世紀利通→江蘇雷特電子→南京金寧微波軍工關聯，以及美方 90 天海外機房許可新規。
+
+        每日電訊報 The Telegraph（2026/11/09）：福克斯冷戰類比、盧比歐 2025 年簡報、前一週 4,338 億美元市值蒸發與「市場更新」公關回應。
+
+        聯準會／公開財報：聯準會理事 Michael Barr 米蘭演講（失控 AI 代理人與高速擠兌）、輝達 FY25/FY26 10-K 新加坡口徑轉換、Ajay Puri／Cenly Chen 相關報導。
+
+      
+      免責聲明：本文為政治與財經黑色諷刺劇，純屬娛樂。老盧與麥可的國台語對話均為基於公開新聞與財報所創作的虛構演繹，致敬台南府城鄉親，並無惡意。
+
+    
+  
+
+  
+  
+
+  
+    
+
+  
+    已解密 // 黑色諷刺劇  ·  檔案編號：NV-2026-SGP
+    純屬娛樂虛構 — 新加坡的爬蟲機器人請自便
+  
+
+  
+    
+      兩幕諜戰黑色喜劇：晶片、間諜與大到不能倒的系統性豪賭
+
+      克勞斯、尼古拉斯與聖誕老人走進酒吧
+
+      
+        兩名精疲力竭的美國情報官員坐在新加坡濱海灣的雨夜酒吧裡，試圖搞懂美國史上最昂貴的 AI 豪賭、一個在 10-K 財報裡憑空消失的國家、闖進銀行帳戶的失控 AI 代理人，以及一場宛如未打補丁《GTA 6》伺服器的晶片走私大戲。
+      
+
+      
+        第一幕：濱海灣酒吧
+        證物 A：刑偵白板
+        第二幕：安全屋複盤
+        2026 年 11 月
+      
+
+    
+
+    
+      編者按（繁體中文・港台商政版）：劇中人物「老盧（Lou）」與「麥可（Michael）」純屬虛構。但兩人爭辯的企業架構、10-K 會計口徑變動、持股比例、聯準會官員警告、印尼空機櫃與公開發言，皆取材自 2026 年 11 月《金融時報》、《紐約時報》、《每日電訊報》、聯準會演講及企業公開申報文件。想像《傑克萊恩》碰上《黑幕風雲（The Agency）》——只是在場每個人都受夠了正經八百的簡報。順道一提：如果你此刻正透過新加坡機房的代理伺服器點開這篇文章、截個圖就閃人，老盧替你留了一杯威士忌。
+    
+
+    
+    
+      開演前 // 先把諜戰氛圍拉滿
+
+      
+        
+          
+            
+          
+
+          
+            案頭分析師 vs. 外勤老鳥
+            《傑克萊恩》官方預告——想像麥可被硬拖出蘭利總部的滿臉怨氣，與老盧慢條斯理品酒的對比。
+          
+        
+        
+          
+            
+          
+
+          
+            冷汗直流的反間諜基調
+            《黑幕風雲（The Agency）》預告——現在把巴黎街頭的高級諜戰，換成雅加達的空伺服器機櫃與一張會計附註。
+          
+        
+      
+
+    
+
+    
+    
+      
+        第一幕
+
+        全世界最昂貴的電玩遊戲
+
+      
+
+      內景．新加坡濱海灣酒店酒吧 — 深夜 11:40
+
+      
+        細雨拍打著落地窗。馬路對面的海洋金融中心（Ocean Financial Centre）在霧氣中亮著冷光——某個中層辦公室裡，Megaspeed International 的招牌隱沒在夜色中。
+      
+
+      
+        角落卡座裡坐著兩人：老盧（LOU）（近六十歲，CIA/DIA 外勤老將，嗓音低沉，面前是一杯不加冰的日本威士忌）與麥可（MICHAEL）（三十多歲，資深案頭分析師，亞麻襯衫皺巴巴的，筆電半闔，手裡握著蘇打水加萊姆，寫滿了被硬抓出外勤的不爽）。
+      
+
+      
+        老盧
+
+        （舉起酒杯）
+
+        敬克勞斯・福克斯（Klaus Fuchs）。敬尼古拉斯・馬杜羅。再敬聖誕老人。
+
+      
+
+      
+        麥可
+
+        你還在講你那個酒吧冷笑話。
+
+      
+
+      
+        老盧
+
+        我在飛機上看了《每日電訊報》。標題寫得可神了——「簡直照搬冷戰諜戰劇本」，還把穿皮衣的億萬富豪比成當年偷原子彈機密的福克斯。結果你低頭一看出場名單，活像國安部實習生打賭輸了拿隨機產生器取的代號：馬化騰叫 Pony Ma，黃樂（Alice Le）拆開來簡直像 AI-ICE Le。
+
+      
+
+      
+        麥可
+
+        （揉了揉太陽穴）
+
+        人家叫黃樂，Alice Huang，跟黃仁勳沒親戚關係。我到現在還是不明白，為什麼非要我飛十九個小時來新加坡，唸一段你在加密平板上就能看完的 10-K 財報附註。
+
+      
+
+      
+        老盧
+
+        因為坐在維吉尼亞的隔間裡，你體會不到一千億美元魔術的現場感。看窗外那棟大樓——那就是最終魔王關（Boss Level）。
+
+      
+
+      
+        麥可
+
+        拜託別再拿電玩打比方了。
+
+      
+
+      
+        老盧
+
+        麥可，輝達本來就是一家電玩公司。1993 年黃仁勳創辦輝達——順帶一提，梁見後同年創辦美超微（Supermicro）——賣顯卡就是為了讓青少年在《雷神之錘》裡打多邊形。三十三年後，美國把整個國運押在同一家公司的晶片上，結果整場劫案演得活像《GTA 6》還沒修好的線上大廳。
+
+      
+
+      
+        麥可
+
+        （嘆氣，還是忍不住湊近）
+
+        好，你想看攻略？先看帳本，因為華盛頓沒人敢把數字唸出來。2025 會計年度，輝達的 10-K 寫著新加坡帳單營收高達 237 億美元——佔全球 18%。緊接著在下面一行小字附註裡，他們自己承認真正實體運抵新加坡的晶片不到 2%。
+
+      
+
+      
+        老盧
+
+        那新加坡當地子公司呢？
+
+      
+
+      
+        麥可
+
+        當地獨立申報的帳面營收直接衝破 1,000 億美元——差不多是整間公司一半的體量——結果當地淨利只有區區 5,300 萬美元。純粹是發票過水通道。而且你知道輝達在 2025 年底怎麼解決「新加坡問題」的嗎？他們把財報的地區統計口徑從「開票地址」改成「客戶總部所在地」。一夜之間——咻——新加坡在 10-K 表格裡直接歸零。
+
+      
+
+      
+        老盧
+
+        （冷笑一聲，把酒杯重重放下）
+
+        我們那個年代，想讓一個國家從地圖上消失，得發動政變。現在只要改一行會計附註就行。還有，別再跟我說這只是「每年 3,000 億美元的資本支出豪賭」——那不過是幾大雲端巨頭的買菜錢。這盤棋早就演變成大到不能倒（Too Big to Fail）了。
+
+      
+
+      
+        麥可
+
+        怎麼說？
+
+      
+
+      
+        老盧
+
+        股市市值高度集中在少數幾家巨頭身上；華爾街一邊盯著 SpaceX 等超級 IPO 垂涎欲滴——活像當年上海盯著螞蟻集團 IPO 直到北京突然拔掉插頭——另一邊全美大企業正把自主 AI 代理人直接接進核心系統。你看過聯準會理事巴爾（Michael Barr）在米蘭的演講嗎？
+
+      
+
+      
+        麥可
+
+        你是說大型商業銀行向聯準會回報，已經偵測到外部的「失控 AI 代理人」試圖闖進散戶銀行帳戶執行操作，而銀行根本無法驗證客戶到底有沒有授權那場演講？
+
+      
+
+      
+        老盧
+
+        巴爾還警告，這可能引發幾分鐘內就爆發的「AI 高速擠兌」。我們這邊已經有自主機器人在敲銀行金庫大門、半個標普 500 綁在一間晶片廠上、緋聞還沒爆開前光是一週就因為 AI 支出疑慮蒸發了 4,330 億美元——而支撐這一切的實體晶片，正從馬來西亞後門被搬空，只留下印尼機房裡的空機櫃。
+
+      
+
+      
+        麥可
+
+        （一口喝乾蘇打水，站起身）
+
+        酒喝完。既然你半夜要我演 FBI 刑警，我們上樓，把白板搬出來畫。
+
+      
+
+    
+
+    
+    
+      中場插播 // 現實比劇本更荒誕
+
+      
+        
+          
+            
+          
+
+          
+            CNN：輝達風暴與間諜指控時間軸
+            2026 年 11 月的主流媒體總整理——這還沒算進後面那一層又一層的工商股權穿透。
+          
+        
+        
+          
+            
+          
+
+          
+            路透社：兩人互動影像時間線
+            台北電腦展、加州、上海——輝達公關部門當年回應媒體的說法是：「提供市場近況更新」。
+          
+        
+      
+
+    
+
+    
+    
+      
+        證物 A // 老盧與麥可的酒店套房刑偵白板
+
+        資料來源：FT / 天眼查 / NYT / STRIDER / 公開財報
+      
+
+      
+        
+          
+            
+              
+            
+            
+            
+            
+            
+          
+          
+          
+          
+          三大通道：[1] 合法美國 OEM 轉手 → [2] 潔淨海外新雲殼公司 → [3] 地下錢莊與軍工供應鏈
+
+          
+          
+          
+          緋聞關係（公關稱「市場更新」）
+
+          
+          前執行長（11/12 辭職）
+
+          
+          前高管
+
+          
+          星國分支更名
+
+          
+          馬來西亞子公司
+
+          
+          聖荷西分支（未上清單）
+
+          
+          OEM
+
+          
+          
+          46 億美元進口（24–25）
+
+          
+          
+          持股 30.8% / 40%
+
+          
+          
+          前法人（2010–18）
+
+          
+          
+          14–17 年股東
+
+          
+          合資／執董
+
+          
+          子公司 100%
+
+          
+          創立／走私分銷
+
+          
+          90%→100%
+
+          
+          持股 80%
+
+          
+          董事長 10.4%
+
+          
+          持股 51%（已註銷）
+
+          
+          前董事
+
+          
+          被指二把手
+
+          
+          
+          黃樂 (Alice Huang)
+          美方指稱國安線人
+
+          
+          黃仁勳 (Jensen)
+          輝達共同創辦人
+
+          
+          輝達 NVIDIA
+          星國子帳面破千億美元
+
+          
+          MEGASPEED (星)
+          美司法部調查・印尼空機櫃
+
+          
+          第七大道 7Road
+          深圳遊戲公司
+
+          
+          AIVRES (美國)
+          前 OEM 合作夥伴
+
+          
+          SPEEDMATRIX
+          大馬・46 億美元進口
+
+          
+          浪潮集團 Inspur
+          2023/3 列實體清單
+
+          
+          黃宇 (姊妹)
+          持股 27%–40%
+
+          
+          康偉 (丈夫)
+          商業夥伴／執董
+
+          
+          禾曦投資／瓏騰智能
+          上海・持股 83.2% / 99.9%
+
+          
+          世紀華通 (浙江)
+          遊戲→機房・騰訊佔 10.1%
+
+          
+          世紀瓏騰 (上海)
+          上海機房現禁運晶片
+
+          
+          世紀利通 (上海)
+          被指中國黑市分銷商
+
+          
+          江蘇雷特電子
+          Lettall (NYT / Strider)
+
+          
+          南京金寧微波
+          解放軍雷達與飛彈元件
+
+          
+          王佶 (Wang Ji)
+          世紀華通董事長
+
+          
+          振澳網絡 (寧夏)
+          《傳奇》私服淵源
+
+          
+          胡小偉
+          2026 夏於日本被捕
+
+          
+          太子集團 (柬埔寨)
+          美方制裁・集團否認關聯
+          
+
+          
+          
+          聖塔克拉拉「家族」
+          • Ajay Puri (三把手)
+            妻 Cenly Chen 曾任
+            美超微首席成長官
+          • 黃敏珊 (Madison)
+            與副總丈夫 Nico
+          • 黃勝斌 (Spencer)
+            機器人產品總監
+          預測坐牢人數：0？
+
+          
+          
+          北京體制頂層（NYT / STRIDER）
+          • 陳一新（國安部長）：兩年晶片專班
+          • 丁薛祥：中央科技委員會統籌全局
+          • 36 億美元國家資金流經關聯企業
+          • 美 11/19 新規：海外機房 90 天許可
+          • 聯準會巴爾：銀行帳戶現失控 AI
+          • 輝達 FY26 財報：新加坡口徑歸零
+        
+      
+
+      
+        輝達／美國晶片
+        浪潮／Aivres 通道
+        第七大道／Megaspeed
+        黃樂家族／禾曦載體
+        世紀華通／瓏騰／利通
+        軍工／受制裁關聯
+      
+
+    
+
+    
+    
+      
+        第二幕
+
+        紅線白板、「大家族」與機密黑洞
+
+      
+
+      內景．濱海灣酒店套房 — 凌晨 1:15
+
+      
+        兩塊飯店滾輪白板併在一起，餐桌上堆著外賣盒。麥可手持紅筆站在白板前，活像從分析師徹底黑化成陰謀論刑警。老盧反坐在書桌椅上，晃著杯底最後一口威士忌。
+      
+
+      
+        麥可
+
+        （用紅筆敲著白板上的 AIVRES）
+
+        老盧，你看這塊白板，簡直在侮辱智商。第一道：浪潮 2023 年 3 月上實體清單，他們把聖荷西子公司改名叫 Aivres，輝達合規部門竟然放行。第二道：遊戲巨頭世紀華通的圈子接手第七大道新加坡分支，改名 Megaspeed，推黃樂當門面，把 46 億美元的貨塞進大馬子公司 Speedmatrix。結果印尼警方破門一看——機櫃全空。
+
+      
+
+      
+        老盧
+
+        第三道才精彩。把王佶連到太子集團。
+
+      
+
+      
+        麥可
+
+        （刷地劃下一條紅線）
+
+        世紀華通董事長王佶，2015 年起就跟《傳奇》私服圈子有淵源，當中就有今年夏天在日本被捕、被美方指為柬埔寨太子集團二把手的胡小偉，兩人曾共享寧夏振澳網絡。而在中國境內，由黃樂姊妹黃宇持股、丈夫康偉任執董的世紀瓏騰生出世紀利通；接著江蘇雷特電子收購了利通 100% 股權——而雷特同時持有南京金寧微波 80% 股份，專門生產解放軍雷達與飛彈元件。
+
+      
+
+      
+        老盧
+
+        （指著左下角紅色便利貼）
+
+        別把北京頂層那幾位輕輕帶過。這可不是上海哪個小老闆在微信上單幹。說清楚，北京桌子後面到底是誰在坐鎮？
+
+      
+
+      
+        麥可
+
+        （在左下角畫了個大紅圈）
+
+        兩個大人物，全都在明面上。第一個是陳一新——2022 年底起出任中國國家安全部部長。過去至少兩年，他親自掛帥成立國安部晶片專班，任務清清楚楚：一邊摸清全球半導體供應鏈的每一個咽喉節點，一邊協助中企採購並走私受管制的高階 AI 晶片。他連藏都沒藏——今年四月還在中共黨刊上公開號召，要「堅決打贏反技術封鎖的鬥爭」、全力推進 AI 產業化。
+
+      
+
+      
+        老盧
+
+        情報機關兼職產業採購部。那黨中央層面是誰在統籌？
+
+      
+
+      
+        麥可
+
+        丁薛祥——中央政治局常委、習近平的核心親信。2023 年習近平設立中央科技委員會，就是由丁薛祥掌舵，從最高層統籌整個國家的科技自立自強。於是你看到的是：丁薛祥在頂層調度國家資本與科技戰略，陳一新的國安部在下面搞情報與突破封鎖，36 億美元國家資金流進黃樂家族關聯企業——最底層則是《傳奇》私服老手和柬埔寨私人飛機仲介在搬貨。《金融時報》居然還把商業那一半畫成了粉彩流程圖。
+
+      
+
+      
+        麥可
+
+        （把紅筆摔回筆槽，徹底抓狂）
+
+        這才是我最火大的地方！我們寫的報告比《金融時報》深多了！十八個月前就交上去了，還不只寫輝達！結果每一份送上去的報告下場是什麼？
+
+      
+
+      
+        老盧
+
+        莫名其妙被蓋上絕密 // 禁止對外分享，直接丟進機密黑洞。七樓那幫長官誰想在午飯前看一份會把那斯達克砸掉一成的報告？
+
+      
+
+      
+        麥可
+
+        還有反間諜部門是誰幫黃仁勳和那一圈人一路開綠燈的？盧比歐那邊 2025 年就寫了簡報，結果總統聳聳肩說「沒什麼印象」，還帶著黃仁勳飛北京見習近平當「AI 首席大使」。
+
+      
+
+      
+        老盧
+
+        （指著右邊黃色便利貼）
+
+        看你寫的聖塔克拉拉組織圖：「大家族（La Familia）」。輝達長年掌管全球配貨的三把手 Ajay Puri，太太是美超微前首席成長官 Cenly Chen，在美超微創辦人遭聯邦起訴前後離職；黃仁勳的女兒黃敏珊跟副總丈夫管策略，兒子黃勝斌管機器人。你告訴我，這股「肥水不流外人田」的家族企業味，是不是跟川普家如出一轍？
+
+      
+
+      
+        麥可
+
+        難怪一見如故。最後東窗事發，黃仁勳發了封像 ChatGPT 寫的道歉信，馬斯克上 X 喊他「無可取代」——喊完沒幾天自己在私人飛機上連線布宜諾斯艾利斯特斯拉發表會，表情僵得像神經網路當機——三天後董事會全票通過辭職，由財務長 Colette Kress 暫代，黃仁勳暗示想回鍋還被禮貌婉拒。
+
+      
+
+      
+        麥可
+
+        （癱進沙發）
+
+        老前輩，你說實話。FBI、司法部、商務部、90 天海外機房許可新規全上陣——最後到底會有幾個人去坐牢？
+
+      
+
+      
+        老盧
+
+        （苦笑）
+
+        記得 2008 年金融海嘯嗎？蒸發幾兆美元，最後只關了一個中階銀行家。當資產大到不能倒，就沒人會坐牢。幾個海外掮客頂罪，合規副總領黃金降落傘走人，華盛頓頒個吉隆坡沒人想執行的 90 天新規，而我們下一份三百頁報告繼續鎖進地下室鐵櫃。
+
+      
+
+      
+        麥可
+
+        一場搞砸了的國安局行動——或者誤打誤撞大獲全勝。不管哪種，明天九點半美股照常開盤。
+
+      
+
+      
+        老盧
+
+        （喝完最後一口酒，起身）
+
+        歡迎來到外勤世界，菜鳥。走吧，趁失控 AI 代理人還沒把我們活存轉空，先去吃碗麵。
+
+      
+
+      劇終。
+
+    
+
+    
+    
+      片尾彩蛋 // 與此同時，在布宜諾斯艾利斯
+
+      
+        
+          
+            
+          
+
+          
+            「我不知道該說什麼」（0:13）
+            2026 年 11 月布宜諾斯艾利斯——這大概是本月科技圈最誠實的十三秒。
+          
+        
+        
+          
+            
+          
+
+          
+            私人飛機驚喜連線完整版（2:20）
+            2026 年億萬富豪治理美學的巔峰——事到如今，真的只能當娛樂看。
+          
+        
+      
+
+    
+
+    
+      參考報導與公開檔案
+
+      
+        金融時報 FT（2026/11/21）：“Alice Huang’s links to the chip underworld”（三通道走私結構、Aivres→Speedmatrix 46 億美元進口數據、天眼查股權圖譜、世紀華通與太子集團關聯）。
+
+        India Today / 紐約時報 NYT（2026/11/20–22）：陳一新國安部兩年晶片專班、丁薛祥中央科技委員會、Strider 36 億美元國家資金分析、世紀利通→江蘇雷特電子→南京金寧微波軍工關聯，以及美方 90 天海外機房許可新規。
+
+        每日電訊報 The Telegraph（2026/11/09）：福克斯冷戰類比、盧比歐 2025 年簡報、前一週 4,338 億美元市值蒸發與「市場更新」公關回應。
+
+        聯準會／公開財報：聯準會理事 Michael Barr 米蘭演講（失控 AI 代理人與高速擠兌）、輝達 FY25/FY26 10-K 新加坡口徑轉換、Ajay Puri／Cenly Chen 相關報導。
+
+      
+      免責聲明：本文為政治與財經黑色諷刺劇，純屬娛樂。老盧與麥可之間的對話均為基於公開新聞與財報所創作的虛構演繹。

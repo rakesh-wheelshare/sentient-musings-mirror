@@ -1,0 +1,120 @@
+TITLE: That Epstein Ranch In New Mexico.
+CANONICAL URL: https://www.sentientmusings.com/essays/that-epstein-ranch-in-new-mexico
+
+Conversation with Google
+
+map all the the connection between crypto and Epstein?
+Newly released Department of Justice (DOJ) documents and investigative reports reveal that Jeffrey Epstein cultivated quiet ties and made early financial investments in the cryptocurrency industry following his 2008 conviction. [1, 2]
+Key Cryptocurrency Investments & Deal Mappings
+Coinbase: Epstein made an early investment in Coinbase, contributing $3 million to a 2014/2015 Series C round (facilitated by crypto entrepreneur Brock Pierce and Blockchain Capital). A trust associated with Epstein later sold a portion ($15 million in equity) of this stake to Blockchain Capital in 2018. [1, 2]
+
+Blockstream: Epstein invested as a limited partner in Joi Ito’s fund, which included exposure to Blockstream in 2014. Correspondence from the era also featured discussions with Blockstream CEO Austin Hill regarding early Bitcoin dynamics and competing networks like Ripple and Stellar. [1, 2]
+
+Interest in Bitcoin Developers & Protocols: Files showed Epstein tried to reach out to or study prominent crypto figures and developers (such as Gavin Andresen, Amir Taaki, Vitalik Buterin, and Michael Saylor), seeking regulatory/tax clarity or trying to understand how decentralized assets bypass traditional banking oversight. [1, 2, 3]
+
+Policy & Tax Inquiries: In 2018, Epstein communicated with figures like Steve Bannon regarding potential crypto tax frameworks and Treasury voluntary disclosure forms. [1]
+
+Key Intermediaries and Network Connections
+Brock Pierce: Served as a primary bridge, introducing Epstein to figures in the Bitcoin and crypto ecosystem while managing disclosures and reputational sensitivity around Epstein's involvement. [1, 2]
+
+Joi Ito & MIT/Tech Figures: Through academic and tech circles (including connections tied to MIT media/research networks and early tech investments), Epstein gained visibility into early digital asset experiments. [1, 2]
+
+Debunked Claims: There is no evidence that Jeffrey Epstein invented Bitcoin or influenced open-source protocol development. Released records indicate his interest was financial and structural (evading traditional banking intermediaries) rather than technical or operational. [1, 2, 3]
+
+Explore detailed network graphs and transaction breakdowns via the Epstein Crypto Forensic Mapping tool, or read more coverage on Yahoo Finance: The Most Surprising Bitcoin and Crypto Stories in the Epstein Filesand the Miami Herald. [1, 2, 3]
++5
+Yahoo Finance·Preferred
+The Most Surprising Bitcoin and Crypto Stories in the Epstein Files
+February 7, 2026 — Epstein Files: Coinbase investment ($3 million in 2014 via Brock Pierce/Blockchain Capital; co-founder Fred Ehrsam aware; sold hal...
+
+Miami Herald
+Epstein's secret crypto ties from MIT to the Kremlin
+Nov 12, 2026 — Jeffrey Epstein secretly cultivated ties across the cryptocurrency world, from MIT researchers to foreign governments, even as he ...
+
+Fortune
+Epstein’s crypto ties: Documents reveal early Coinbase investment, links to early Bitcoiners | Fortune
+February 6, 2026 — Newly released DOJ documents reveal Jeffrey Epstein cultivated ties to the emerging cryptocurrency industry prior to his 2019 deat...
+
+Show all
+Okay what I meant was when did Epstein accept Bitcoin or other crypto and for what?
+There is no verified evidence that Jeffrey Epstein accepted Bitcoin or other cryptocurrencies as payment for services, advisory work, or illicit operations. Released Department of Justice (DOJ) records and investigative reporting show his relationship with crypto was almost entirely as an early financial investor and institutional backer using traditional dollars, rather than transacting directly in digital tokens. [1, 2, 3, 4]
+What the Records Show About Epstein & Crypto Transactions
+No Confirmed Crypto Receipts: Forensic reviews of the 2026 DOJ document releases indicate Epstein did not accept Bitcoin or altcoins for his financial advisory services or illegal activities. All major documented payments to Epstein—such as the $170 million from Leon Black or funds from Leslie Wexner—were executed via traditional wire transfers and opaque fiat structures. [1, 2, 3]
+
+Inquiries Into Sending and Receiving Coins (2018): In 2018 emails with Steve Bannon, Epstein asked detailed questions about the tax, regulatory, and disclosure rules surrounding receiving coins, paying with coins, and distributing coins. He used hypothetical examples (such as buying furniture with Bitcoin on Overstock) and expressed concern over U.S. tax and campaign finance compliance, but the emails do not confirm he actually accepted crypto payments. [1, 2]
+
+How He Actually Used Money in Crypto (2014–2018): Instead of accepting crypto, Epstein deployed U.S. dollars into early crypto infrastructure:
+Coinbase (2014): Invested $3 million in cash during Coinbase’s Series C round, later selling half of that equity stake in 2018 for $15 million.
+
+Blockstream (2014): Invested roughly $500,000 through a fund co-owned with MIT Media Lab director Joi Ito.
+
+MIT Digital Currency Initiative (2015): Funneled over $800,000 in donations to MIT, which helped pay core Bitcoin developers during a funding shortfall. [1, 2, 3, 4]
+
+Note on Unverified Social Media Claims
+Following the February 2026 release of DOJ files under the Epstein Files Transparency Act, viral social media posts circulated fabricated tables claiming Epstein operated specific multi-thousand-BTC wallet clusters (such as "MIT-DCI-001" or "G&T-Shadow-Alpha") or paid victims in Bitcoin. Major news outlets and academic reviews of the primary DOJ records have found no evidence supporting those wallet attributions or linking cryptocurrency transactions to his trafficking network. [1, 2, 3]
+For verified reporting on the primary documents, see the Washington Post's coverage of Epstein's Silicon Valley crypto investments, Yahoo Finance's breakdown of Epstein's 2018 crypto tax emails, and The Guardian's report on Epstein's early crypto backing. [1, 2, 3]
+Try without personalization
++6
+The Guardian·Preferred
+Files cast light on Jeffrey Epstein's ties to cryptocurrency
+February 9, 2026 — Epstein bankrolled the “principal home and funding source” for bitcoin, the world's largest cryptocurrency,
+
+SSRN eLibrary
+The Digital Offshore: What Jeffrey Epstein Likely Saw in Bitcoin by David Krause :: SSRN
+March 5, 2026 — While there is no evidence linking cryptocurrency to his criminal activity, newly released records and reporting reveal that Epste...
+
+Miami Herald
+Epstein's secret crypto ties from MIT to the Kremlin
+November 12, 2026 — Newly released Justice Department records reveal his investments alongside a Trump ally and his pitches to Russia, Saudi Arabia an...
+
+Show all
+Social Media is suggesting that Epstein accepted 1 Bitcoin for some things at the ranch in New Mexico
+Social media posts claiming Jeffrey Epstein accepted 1 Bitcoin for activities at his New Mexico property (Zorro Ranch) are a distortion of an unverified 2019 email released in the 2026 Department of Justice (DOJ) files. Epstein did not accept 1 Bitcoin; rather, an anonymous tipster demanded 1 Bitcoin from a radio host in exchange for alleged evidence about the ranch. [1, 2]
+What Actually Happened in the 2019 Email
+The Sender and Recipient: In late 2019, an anonymous person claiming to be a former Zorro Ranch employee emailed Albuquerque talk radio host Eddy Aragon. [1, 2]
+
+The 1 Bitcoin Demand: The sender claimed to possess seven videos of Epstein sexually abusing minors and alleged that two foreign girls had been strangled and buried in the hills outside the ranch. The tipster demanded 1 Bitcoin (worth roughly $8,000 at the time) in exchange for turning over the videos and revealing the burial locations. [1, 2]
+
+The Outcome: Aragon never paid the 1 Bitcoin and never received any videos. Instead, he forwarded the email to the FBI. [1, 2]
+
+Why It Resurfaced on Social Media
+2026 DOJ Document Release: When the DOJ unsealed records under the Epstein Files Transparency Act in February 2026, Aragon's forwarded email appeared in the public archive. Social media users misread the document, falsely claiming Epstein himself received 1 Bitcoin for ranch transactions. [1, 2]
+
+Reopened New Mexico Investigation: The unsealed email prompted New Mexico Attorney General Raúl Torrez and state lawmakers to reopen criminal investigations and search the former Zorro Ranch property in March 2026, though authorities noted the 2019 anonymous email tip remains uncorroborated. [1, 2, 3]
+
+You can read full details on the origin of the 1 Bitcoin email on KOAT Action 7 News, MSNBC, and NBC News.
+If you'd like to explore this further, I can look into:
+The findings from the March 2026 New Mexico search of Zorro RanchOther unverified tips vs. confirmed financial records in the 2026 DOJ release
+Let me know which direction you'd like to take!
+AI responses may include mistakes. For legal advice, consult a professional. Learn more
+Try without personalization
++3
+Wikipedia
+Zorro Ranch
+Concerns were prompted by an anonymous email sent to radio host Eddy Aragon in 2019, who forwarded it to the FBI shortly after rec...
+
+KOAT
+Allegations of bodies buried at Epstein's New Mexico ranch ...
+February 11, 2026 — Fast forward six years, the Department of Justice released Aragon's email as part of the Epstein files in 2026.
+
+New Mexico Department of Justice (.gov)
+Statement from the New Mexico Department of Justice ...
+Feb 19, 2026 — Attorney General Raúl Torrez has ordered that the criminal investigation into allegations of illegal activity at Jeffrey Epstein's...
+
+Show all
+So Epstein wasn't accepting crypto payments for murders on the ranch? Because apart from cryptology, the word crypto also refers to crypts.
+No, Jeffrey Epstein did not accept cryptocurrency payments for murders on Zorro Ranch, nor is there any link to underground crypts or burial vaults in the documents. The wordplay between "crypto" (cryptocurrency) and "crypts" (burial chambers) is an internet rumor that conflates two completely separate details from the 2026 Department of Justice (DOJ) file release.
+How the "Crypto / Crypts" Rumor Started
+The "Crypto" Part: In late 2019 (months after Epstein's death), an anonymous tipster claiming to be a former Zorro Ranch employee emailed Albuquerque radio host Eddy Aragon. The sender demanded 1 Bitcoin (cryptocurrency) in exchange for allegedly stolen flash drives containing videos of Epstein abusing minors. Aragon never paid and forwarded the email to the FBI. [1, 2]
+
+The "Burial" Part: That same unverified 2019 email claimed that two foreign girls had died by strangulation during rough sex and were buried in the hills outside the ranch. [1, 2]
+
+The Wordplay Distortion: When the DOJ unsealed the email in early 2026, social media posts blended the tipster's Bitcoin demand with the burial allegation. Online commentators then added wordplay around "crypto" and "crypts," falsely turning the tipster's extortion attempt into a claim that Epstein accepted payments for murders or built underground burial crypts. [1, 2]
+
+What Investigators Actually Found
+No Underground Crypts or Murder-for-Hire: Neither the unsealed DOJ files nor survivor testimonies mention underground crypts or murder-for-hire schemes at Zorro Ranch. While multiple survivors (including Virginia Giuffre and Annie Farmer) have testified to being sexually abused and trafficked at the 10,000-acre New Mexico estate, the burial claim comes solely from that single, uncorroborated 2019 email. [1, 2, 3]
+
+2026 State Search and Probe: Following the document release, New Mexico Attorney General Raúl Torrez reopened the state's investigation and conducted a law enforcement search of the property in March 2026 alongside a state legislature "Truth Commission". Authorities have not confirmed the anonymous email's claims or announced the discovery of any remains on the property. [1, 2, 3, 4, 5]
+
+For further details on the actual contents of the files and the state probe, see reporting from CNN on the New Mexico Zorro Ranch investigations, NPR on the two New Mexico probes, and The New York Times on the March 2026 search.
+Try without personalization

@@ -1,0 +1,132 @@
+TITLE: A Slime Mold’s Hunger Equations.
+CANONICAL URL: https://www.sentientmusings.com/essays/a-slime-molds-hunger-equations
+
+Sorry for the…. black car…. I mean glitch. Below is a somewhat redacted version of what was originally created. If you want to see the original please visit this unclassified and secure Google Site.
+https://sites.google.com/d/18elzmh3ANVbOum7R5mikSV0ptSE1FkUp/p/1ghJgnA97WdRsG6skZIztNjUB0tCCKBu6/edit?pli=1
+
+  
+
+  
+    
+
+  
+
+  
+  
+    CASE: DARPA-BTO-2026 // HAGEN-POISEUILLE
+
+    SECURITY LEVEL: RESTRICTED // UNCLASSIFIED SUMMARY
+
+  
+
+  
+  
+    SUDAN // IPC 5 FAMINE (DARFUR/KORDOFAN)
+
+    PALESTINE // GAZA CALORIC INTERDICTION
+
+    DRC // 25.4M DISPLACED ACUTE STRESS
+
+    YEMEN // CRITICAL PORT BLOCKADE COLLAPSE
+
+    ZAMBIA & ZIMBABWE // EL NIÑO BASIN DROUGHT
+
+    HAITI // PORT-AU-PRINCE LOGISTIC SECLUSION
+
+    SOMALIA // CONSECUTIVE FAILED GU HARVESTS
+
+  
+
+  
+  
+    
+      ITEM 01: SBIR CONCEPT SUBMISSION [SOLICITATION BAA-26-09]
+
+      SUBMITTED BY: DR. ARIS THORNE, NEW SUMP RESEARCH COLLECTIVE
+
+      SUBJECT: PROJECT HAGEN-POISEUILLE: SUBSTRATE-LEVEL AUTONOMOUS DENIAL
+    
+
+    Phase I Proposal: Macro-Scale Syncytial Interdiction
+
+    Modern siege operations against dense civil settlements inevitably precipitate debilitating geopolitical exposure: excessive kinetic munition expenditures, persistent satellite surveillance of aid convoys, and protracted litigation before international tribunals. We propose the total substitution of kinetic checkpoint cordons with an engineered monoculture of Physarum polycephalum (Acellular Yellow Slime Mold).
+
+    
+      Throughput Q = (π · r&sup4; · ΔP) / (8 · μ · L)
+    
+
+    Operating strictly via Hagen-Poiseuille laminar dynamics, the syncytium requires no central command authority. When deployed across municipal arterial choke points, the plasmodium dilates perimeter supply arteries while subjecting internal civilian conduits to sheer-stress disuse atrophy (r → 0). Within 72 hours, interior caloric throughput collapses to absolute zero through purely passive viscous mechanics.
+
+    Strategic Plausible Deniability: When summoned before the United Nations Security Council, the Department may truthfully certify that regional mass starvation is merely an emergent physical property of ambient laminar resistance, disclaiming all administrative liability.
+
+  
+
+  
+  
+    
+      ITEM 02: DARPA DEFENSE SCIENCES REVIEW DISPOSITION
+
+      DISPOSITION: REJECTED // DO NOT FUND
+
+      REVIEWER: COL. G. VANCE, DIRECTORATE OF AUTONOMOUS INTERDICTION
+    
+
+    Disqualification Memorandum
+
+    Dr. Thorne’s submission has been reviewed and categorically rejected on the following operational grounds:
+
+    
+      Defective Industrial Sustainment Architecture: The proposal lists an operational unit cost of $1.89 (two bushels of rolled oats and tap water). This is an intolerable acquisition model. A biological platform cultivated in a janitorial bucket provides zero subcontracting revenue across key congressional districts and fails to support a 20-year prime contractor maintenance agreement.
+
+      Inherent Risk of Civic Transit Optimization: Archival trials (Tokyo Rail Benchmark, 2010) confirm that when Physarum is deployed near dense metropolitan hubs, it routinely abandons siege encirclement and inadvertently engineers resilient, fault-tolerant municipal passenger rail networks. The Agency will not underwrite an organism that risks improving civilian public transportation.
+
+      Sub-Optimal Psychological Retribution: Siege warfare requires the psychological projection of dominance to compel surrender. Physarum possesses neither malice nor retributive intent; it is merely an indifferent mass of actomyosin conduits obeying Navier-Stokes equations. Cruelty without visible agency produces no deterrent value.
+
+    
+  
+
+  
+  
+    
+      ITEM 03: FORMAL MOTION FOR RECONSIDERATION
+
+      APPELLANT: DR. ARIS THORNE, DIRECTOR OF APPLIED MYCOLOGY
+
+      TARGET: DARPA DSO / BTO APPELLATE BOARD
+    
+
+    Appellate Defense: Syncytial Tomography & Physics Realism
+
+    The Reviewing Officer's cost objection demonstrates a total failure of programmatic vision. While the raw plasmodium costs $1.89, the Syncytial Tomography Enclosure (STE) required to monitor its microscopic cytoplasmic shear will command a $3.2 billion prime contract from Lockheed or General Dynamics. EUV interferometry arrays and cryogenic Doppler velocimeters will be distributed across four distinct industrial states to measure the oatmeal consumption.
+
+    Furthermore, why does the Directorate pour hundreds of millions into esoteric novelties—synthesizing room-temperature altermagnets, wrestling non-equilibrium quantum shear plasmas, and chasing fractional Fermi seas—when an acellular amoeba solves NP-hard supply denial using the immutable, free laws of fluid mechanics? Kantorovich and Koopmans won the 1975 Nobel Prize in Economic Sciences for the optimal allocation of resources; Physarum deserves the Nobel for the exact opposite: the optimal mathematics of administrative starvation.
+
+  
+
+  
+  
+    Historical Reflections & The Imperial Precedent
+
+    
+      The satirical horror of treating human starvation as a mathematical byproduct of fluid resistance is not an invention of speculative biological warfare; it is the fundamental administrative blueprint of the late Victorian British Empire. During the Great Famine of 1876–1878, while millions perished across the Madras and Bombay Presidencies, Viceroy Lord Lytton insisted with interstellar moral detachment that market mechanisms must remain sacrosanct. Under strict instructions that state relief must never distort commodity prices, over 320,000 tons of Indian wheat were exported directly to British domestic markets while starving agricultural laborers were subjected to the "Temple Wage"—caloric intake lower than the rations later allotted to inmates at Buchenwald. Famine was not an interruption of imperial economic architecture; it was its proof of work.
+    
+
+    The Modern Epistemic Trap: Notes from a Cambridge Common Room
+
+    
+      Viewed through the contemporary lens of post-colonial political economy, the persistence of acute hunger in 2026 remains an unforced administrative crime. The global grain architecture produces approximately 2,800 kilocalories per human being per diem. Caloric interdiction persists not because the biosphere has failed to yield grain, but because international financial capital has tethered basic sustenance to sovereign debt servicing, agricultural structural adjustment programs, and speculative commodity derivatives traded in Chicago and London. 
+    
+
+    
+      The acute famine sweeping from Darfur to the Zambezi basin is treated by Western institutional observers as a tragic, stochastic shock of nature—an unpredictable El Niño oscillation. In reality, the Pacific Southern Oscillation merely exerts hydraulic friction upon a global South deliberately stripped of strategic food reserves, public grain boards, and agrarian capital subsidies by fifty years of multilateral loan conditionalities. The global core reads the World Food Programme's dossiers precisely as the slime mold navigates agar: optimizing capital margins at the center, while permitting the peripheral conduits to desiccate into silence.
+    
+
+    
+    
+      PRIMARY SURVEILLANCE & TELEMETRY SOURCES:
+
+      • World Food Programme (WFP): Global Report on Food Crises (GRFC 2024/2026) — 281.6 Million people across 59 countries facing IPC Phase 3+ Acute Food Insecurity.
+
+      • Semafor & WFP Climate Analysis: The El Niño-Southern Oscillation (ENSO) Inducted Delta — Projecting an acute surge of 55–65 million additional souls into critical caloric deprivation across Southern Africa, the Dry Corridor, and the Horn.
+
+      • IPC Acute Malnutrition Classification: Gaza Strip (Catastrophic Famine Thresholds / 100% population interdicted) & Sudan (Rapid Support Forces siege mechanics across El Fasher and Greater Darfur).

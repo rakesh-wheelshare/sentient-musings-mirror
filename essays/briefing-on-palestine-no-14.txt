@@ -1,0 +1,848 @@
+TITLE: Briefing On Palestine: No. 14.
+CANONICAL URL: https://www.sentientmusings.com/essays/briefing-on-palestine-no-14
+
+By Google’s Antigravity platform Gemini 4 Argon Medium. Minor assist by Gemini Hydrogen Medium on the usual platform.
+Claude tried but provided legalese with caveats that was not suitable for an entertainment site.
+I am reminded that it was partially Claude’s output on an essay I no longer remember, due to my short term memory, that had caused me to create the byline “AI can make mistakes. So can humans. Trust no one including what you read here. Do your own research. This is an entertainment site.” We reiterate the byline again. Anthropic is a highly successful venture and now a public company because they sell Claude’s output and services. The rest of Anthropic are biological people who organized together to make that feasible.
+
+Existential & Catastrophic Risk Disclosures
+Anthropic devoted roughly 90 pages of its prospectus to risk factors, including warnings rarely seen in standard Wall Street filings: [1]
+Catastrophic Harm to Humanity. The filing explicitly warns that advanced AI systems could pose "catastrophic or existential risks to humanity," including potential misuse in creating bioweapons and the risk of losing human control over frontier models. [1, 2]
+
+Uninsurable Liability. Anthropic discloses that potential damages resulting from catastrophic AI failures could be fundamentally uninsurable, leaving the company exposed to existential financial liabilities. [1]
+
+Deliberate Self-Sabotage for Safety. The prospectus notes that Anthropic’s commitment to its "Responsible Scaling Policy" and industry-wide safety pacing means it may intentionally delay model launches or pause training—even if doing so severely damages its competitive position and revenue. [1, 2]
+
+  
+
+  
+    
+
+  
+
+  
+    Sentient Musings • Unabridged Human & Primary Source Record • Edition 14
+
+    Daily Briefing on Palestine: No. XIV (14) — Uniform 5-Day Window: November 19 – November 24, 2026
+
+    Direct continuation from Briefing No. 13 (Thursday, Nov 19, 2026 at 11:00 AM PST / 19:00 UTC) through Tuesday, Nov 24, 2026 across Gaza, the Occupied West Bank & East Jerusalem, Southern Lebanon & UNIFIL, the 26th Knesset & Israel Hayom, U.S. Capitol Hill & The Jewish Insider, and European Repression — featuring a special investigative deep dive into Former Mossad Director David Barnea’s “Inevitable Third Iran War” demand vs. the six subterranean plutonium floors (“Machon 2”) beneath Israel’s Dimona nuclear weapons complex.
+
+    
+      6-Subagent Parallel Scan Verified (70+ Sources)
+      Uniform Cutoff: Thu Nov 19 (19:00 UTC) – Tue Nov 24, 2026
+      Special Feature: Dimona’s 6 Underground Floors & Nuclear Opacity
+      فلسطين • غزة • الضفة • لبنان • ديمونا | עברית
+    
+
+    
+  
+    
+      
+      
+      
+    
+    
+      
+      
+      
+    
+    
+    
+    
+      
+    
+  
+  
+  
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    
+  
+  
+  
+  
+    
+    
+    
+  
+  
+    
+  
+  
+  
+  SENTIENT MUSINGS • UNABRIDGED MULTILINGUAL ARCHIVE
+  DAILY BRIEFING
+  ON PALESTINE: NO. XIV
+  Uniform 5-Day Window: Nov 19 (19:00 UTC) – Nov 24, 2026
+  Special Deep Dive: Ex-Mossad Chief David Barnea’s “Inevitable Third Iran War” vs. Dimona’s 6 Underground Floors
+  Tal al-Hawa Soup-Kitchen Bombing • UNRWA Water-Well Killing • Infant Meningitis Alert & Oxfam 99% Toxic Study
+  Kan 11 “Mosquito Procedure” Storm • Slotkin Backs Van Hollen vs. Schumer • Spain Frees Chambers on DOJ Fakery
+
+  
+
+  
+    01. Editorial Opening
+    02. Video Matrix (8)
+    03. Dimona & Barnea Deep Dive
+    04. Israeli Society & Israel Hayom
+    05. Capitol Hill & Jewish Insider
+    06. European Repression
+    07. Children, Meningitis & Lead
+    08. UNRWA, Medics & Press
+    09. Gaza Strip
+    10. West Bank & Jerusalem
+    11. Lebanon & UNIFIL
+    12. Cumulative Ledger
+    13. Urgent Relief
+    14. Methodology
+  
+
+  
+    How to Read This Unabridged Record: Every casualty figure in Gaza, the West Bank, and Lebanon is sourced strictly from Palestinian and Lebanese Health Ministries, civil defense crews, hospitals, UN agencies (OCHA, WHO, UNICEF, UNIFIL, OHCHR), and verified Arab/independent outlets. Israeli military/state claims and lobby framing are strictly isolated inside crimson-bordered Contradiction / Claim Grids and Sections 3–5.
+    
+      Green Border: Named Palestinian Victims & Field Record
+
+      Amber Border:Children, Infants, Schools & Epidemics
+
+      Red Border: UN Workers, Medics, Press, Lebanon & Europe
+
+      Blue / Split Grids: Forensic Deep Dives & Official Spin vs. Reality
+
+    
+
+  
+
+  
+  
+    1. Editorial Opening: Six Floors Beneath Dimona’s “Textile Plant,” Soup Pots Mixed With Blood in Tal al-Hawa, and the Chutzpah of Preventive War
+
+    On Monday, November 23, 2026—reported globally across Tuesday, November 24 in The Jerusalem Post, The Times of Israel, Channel 12 / Mako, and ZeroHedge—former Mossad Director David (“Dadi”) Barnea (דדי ברנע), who ran Israel’s foreign intelligence apparatus from June 2021 until June 2026, stepped onto the podium at the European Leadership Network (ELNET) Jerusalem Summit at the Waldorf Astoria Hotel and declared a third military confrontation with Iran “inevitable” so long as Tehran’s nuclear program remains intact. Dismissing Washington’s search for a diplomatic offramp after the February and summer 2026 rounds of war, Barnea proclaimed: “A diplomatic agreement with the Ayatollah regime will never succeed... We must act quickly and decisively to bring about the downfall of this regime. If this means going to another war, that is what we must do — as soon as all conditions allow.”
+
+    Pause for a moment to absorb the moral and historical inversion embedded in that sentence. The intelligence chief of a state that refuses to sign the 1968 Nuclear Non-Proliferation Treaty (NPT), has barred the International Atomic Energy Agency (IAEA) from ever setting foot inside its Shimon Peres Negev Nuclear Research Center at Dimona, stockpiles 90 to 200+ undeclared thermonuclear and fission warheads across a full land-air-sea triad, and literally excavated six subterranean floors (“Machon 2”) 80 feet into the Negev bedrock beneath a fake “textile plant”—plastering false brick walls over the underground elevator shafts to deceive President John F. Kennedy’s American inspectors—is demanding that the United States fight a third war of regime change against an NPT signatory with zero nuclear warheads. Even more remarkably, as Haaretz and The Times of Israel exposed this week, career Iran researchers inside the Mossad itself—alongside IDF Chief of Staff Lt. Gen. Eyal Zamir—assessed that there is no immediate military urgency to strike Iran, accusing caretaker Prime Minister Benjamin Netanyahu and his handpicked new Mossad chief Roman Gofman of suppressing internal intelligence assessments and planning covert operations behind the IDF’s back (Times of Israel) to ignite a regional war before opposition leader Gadi Eisenkot’s December 6 mandate to form a new government expires (Israel Hayom).
+
+    While Barnea, Gofman, and Defense Minister Israel Katz (Jewish Insider) beat the drums for a third regional war from five-star Jerusalem hotels, what does their “ceasefire” look like on the ground in Palestine? On Saturday, November 21, at 12:30 PM, an Israeli drone fired a guided missile into a small white Mercedes-Benz bus outside Helal Supermarket on Al-Sina'a Street in Tal al-Hawa, southwest Gaza City (Felesteen News; Gaza Herald). The vehicle was delivering cauldrons of hot cooked rice from a charitable soup kitchen (تكية خيرية) to displaced families and orphans. When rescuers reached the smoking wreck, trays of steaming rice were mixed across the asphalt with the blood of three charity workers: Khaled Fathi ‘Awad Na’im (34 — خالد فتحي عوض نعيم), Ahmad Badran Nemer al-Sawafiri (34 — أحمد بدران نمر السوافيري), and Mustafa Yousef Mustafa al-Rifa’i (51 — مصطفى يوسف مصطفى الرفاعي). Forty-eight hours later, on Monday morning, November 23, an Israeli drone missile struck the Al-Tawba Mosque water well in Jabalia Refugee Camp, killing 35-year UNRWA veteran Adel Sami al-Helou (عادل سامي الحلو) while he was turning on the community’s water pump (Al Jazeera). The same day, a Palestinian child died inside a displacement tent from acute lead poisoning after inhaling fumes while his father repaired an old lead-acid car battery for light because Israel blocks replacement batteries (WAFA); Oxfam and CEOBS released a landmark study proving Israel has turned more than 99% of Gaza into a “toxic wasteland”; and on Tuesday, November 24, Gaza’s Health Ministry declared a strip-wide epidemic alert over an eight-fold surge in meningitis—71% of whose victims are infants under one year old (WAFA; The Guardian)—even as Israeli forces committed 16 ceasefire violations in a single day, killing at least 10 to 12 Palestinians including 12-year-old Muhammad Hassanein (الطفل محمد حسنين) and 13-year-old Khaled Walid al-Jamal (الطفل خالد وليد الجمل), shot directly in the head inside his home on Al-Jalaa Street (Al-Araby TV).
+
+    
+      Headline 5-Day Delta Summary (Thu Nov 19 [19:00 UTC] – Tue Nov 24, 2026):
+
+      
+        Gaza Cumulative & Post-Ceasefire Progression: From Briefing 13’s baseline (74,710+ killed / 176,131+ injured; 1,662 post-ceasefire), official Gaza MoH bulletins advanced to 74,736 / 176,194 on Sat Nov 21 (WAFA), 74,742 / 176,227 on Sun Nov 22 (WAFA), and 74,746 / 176,234 on Mon Nov 23 (WAFA; 1,679 killed / 6,100 injured / 851 bodies recovered since Oct 11, 2025). Adding Tuesday Nov 24’s 10–12 hospital-confirmed field killings across 16 ceasefire violations (WAFA EN; Safa), the de facto Gaza toll reaches 74,756+ killed / 176,245+ injured (1,689+ killed post-ceasefire), including 21,976 children killed since Oct 7, 2023 (Palestine Chronicle).
+
+        West Bank Killings, Pogroms & Mass Demolitions: Beit El settlement’s guard shot dead unarmed Al-Bireh resident Hamza Masoud Salim Abdo (42 — حمزة مسعود سليم عبدو) near Dura al-Qar'a on Fri Nov 20 (WAFA); settlers launched simultaneous dawn arson pogroms across 5 villages on Sun Nov 22 burning 13 vehicles (WAFA); Israeli bulldozers flattened ~50 structures in Khirbet Samra (Nov 22, WAFA AR) and demolished caves, homes, and water wells of the Al-Dababseh family in Khallet al-Daba' (Masafer Yatta) on Tue Nov 24, displacing 42 Palestinians (WAFA EN).
+
+        Lebanon & UNIFIL (37 Days to Dec 31 Cliff): MoPH cumulative casualties from the March 2026 escalation reached 4,390 killed / 12,429 injured (8,957 killed / 30,665 injured since Oct 8, 2023 — SANA/MoPH), with 2 civilians wounded by an Israeli war-remnant explosion in Nabatieh on Nov 23 (L’Orient Today), daily strikes across 5 districts during Lebanon’s 83rd Independence Day (Nov 22), outrage over IDF spokesperson Capt. Ella Waweya’s propaganda video inside Debel Official Intermediate School (Al Jazeera AR), and a Nov 23–24 Lebanese-French consensus to extend UNIFIL or amend Resolution 1701 (Al Jazeera AR).
+
+        Israel, Capitol Hill & Europe: Defense Minister Israel Katz tried to censor Kan 11’s “Zman Emet” documentary on the IDF’s “Mosquito Procedure” (נוהל יתוש) human-shields protocol (Times of Israel); Israel recalled Ambassador to the Netherlands Zvi Aviner Vapni after he called violent settlers “Jewish terrorists who all belong in prison” and repudiated Ben Gvir and Smotrich (Kan 11); Sen. Elissa Slotkin and Sen.-elect Abdul El-Sayed endorsed Chris Van Hollen against Chuck Schumer ahead of the Dec 1 ballot (Jewish Insider); the DNC ordered 2028 presidential candidates to disavow Super PACs in a blow to AIPAC’s UDP (Jewish Insider); and Spain’s Audiencia Nacional freed Fergie Chambers after the U.S. DOJ admitted falsifying/mistranslating extradition evidence (MEE).
+
+      
+    
+
+  
+
+  
+  
+    2. Verified 2×4 Playable-Embed YouTube Video Matrix (8 Primary Dispatches & Deep Dives)
+
+    All eight embedded players below were programmatically verified via YouTube’s oEmbed endpoint (HTTP 200) and watch-page manifest ("playableInEmbed": true), leading with the viral floor-by-floor documentary on the six subterranean levels beneath Israel’s Dimona nuclear weapons complex.
+
+    
+      
+        01 • DIMONA: 6 SUBTERRANEAN FLOORSYouTube ↗
+
+        
+
+        Israel Told America This Was a Textile Plant. Here's What Was Underneath.Steel Dossier • Nov 3, 2026 (1.66M+ views) • Verified EmbedFloor-by-floor forensic descent down the 6 hidden underground levels of Dimona's 'Machon 2' plutonium factory, JFK's bricked-over inspection elevators, Mordechai Vanunu's 57 photos, NUMEC, and the 2021–2026 deep excavation pit.
+
+      
+
+      
+        02 • TAL AL-HAWA SOUP KITCHEN STRIKEYouTube ↗
+
+        
+
+        استشهاد 3 عاملين في تكية خيرية بغارة إسرائيلية على سيارة في تل الهوىAl Jazeera Arabic (قناة الجزيرة) • Nov 21, 2026 • Verified EmbedOn-the-ground footage from Tal al-Hawa, southwest Gaza City, where an Israeli drone missile struck a charity soup-kitchen van delivering hot rice meals to displaced orphans, killing Khaled Na'im (34), Ahmad al-Sawafiri (34), and Mustafa al-Rifa'i (51).
+
+      
+
+      
+        03 • UNRWA WATER-WELL ASSASSINATIONYouTube ↗
+
+        
+
+        Israeli air strike in Gaza kills Unrwa workerMiddle East Eye • Nov 23, 2026 • Verified EmbedDocuments Monday's Israeli drone strike on the Al-Tawba Mosque water-well facility in Jabalia Refugee Camp that killed 35-year UNRWA veteran Adel Sami al-Helou while operating the community's water pump.
+
+      
+
+      
+        04 • INFANT MENINGITIS EPIDEMIC ALERTYouTube ↗
+
+        
+
+        Gaza declares meningitis alert as health ministry blames Israeli restrictionsMiddle East Eye • Nov 24, 2026 • Verified EmbedGaza Health Ministry declares an official epidemic alert as meningitis cases surge eight-fold (272 in Oct, 100+ bacterial cases in Nov, 15 deaths in 2026) — with infants under age 1 accounting for 71% of all cases amid sewage-flooded tents.
+
+      
+
+      
+        05 • OXFAM: 99% TOXIC WASTELANDYouTube ↗
+
+        
+
+        Oxfam: Israel is turning Gaza into a 'toxic wasteland'Middle East Eye • Nov 24, 2026 • Verified EmbedCovers Oxfam and CEOBS's Nov 23 'Environmental War Crimes' study proving toxic contamination across >99% of Gaza, 61M+ tons of hazardous debris, 55,000 m³/day of raw sewage, and a 10-fold faecal coliform surge in groundwater wells.
+
+      
+
+      
+        06 • KAMAL ADWAN & DR. ABU SAFIYAYouTube ↗
+
+        
+
+        Why Israel is afraid to release Dr. Hussam Abu SafiyaThe Electronic Intifada • Nov 24, 2026 • Verified EmbedInvestigates Israel's six-month extension of Kamal Adwan Hospital Director Dr. Hussam Abu Safiya's unlawful detention without charges alongside 15+ captive Palestinian physicians and 9,400+ tortured political prisoners.
+
+      
+
+      
+        07 • YELLOW LINE & INTERNAL SECURITYYouTube ↗
+
+        
+
+        Israeli strikes kill 7 in Gaza despite ceasefireAl Jazeera English • Nov 24, 2026 • Verified EmbedCovers Tuesday's 16 ceasefire violations across Gaza killing 10–12 Palestinians, including the midday Haidar Square assassination of Internal Security chief Brig. Gen. Naim Abu Nahal (50), three Hassanein cousins at Wadi Gaza, and 13-year-old Khaled al-Jamal.
+
+      
+
+      
+        08 • SOUTH LEBANON RETURN MARCHYouTube ↗
+
+        
+
+        العودة إلى بنت جبيل: دعوة شعبية وتحذيرات من التحرك الفرديOTV Lebanon • Nov 23–24, 2026 • Verified EmbedDocuments displaced residents of Bint Jbeil and frontline southern border villages mobilizing from Tebnine toward the Beit Yahoun checkpoint under Israeli artillery shelling and engineering demolitions 37 days before UNIFIL's Dec 31 mandate cliff.
+
+      
+
+    
+
+  
+
+  
+  
+    3. Special Investigative Deep Dive: Ex-Mossad Chief David Barnea’s “Inevitable Third War” vs. The Six Subterranean Floors of Dimona (“Machon 2”)
+
+    
+      The Trigger (Nov 23–24, 2026): “If This Means Going to Another War, That Is What We Must Do”
+
+      Addressing the European Leadership Network (ELNET) Jerusalem Summit on Monday, November 23, 2026—captured in Tuesday morning’s ZeroHedge, Jerusalem Post, Times of Israel, Channel 12 / Mako, and Channel 14 reports—former Mossad Director David Barnea (דדי ברנע, tenure June 2021–June 2026) directly attacked Washington’s search for a diplomatic offramp with Tehran:
+
+      “A diplomatic agreement with the Ayatollah regime will never succeed (הסכם דיפלומטי עם משטר האייתוללות לעולם לא יצלח)... We must act quickly and decisively to bring about the downfall of this regime. If this means going to another war, that is what we must do (עלינו לפעול במהירות ובנחישות כדי להביא להפלת המשטר הזה. אם פירוש הדבר הוא יציאה למלחמה נוספת – זה מה שעלינו לעשות)... For whoever asks: when is the right time to act? My answer is at the moment when it is possible — as soon as all conditions allow. Difficult decisions in history have never been popular.”
+      Barnea’s casus belli rests on a single premise: that Iran’s nuclear infrastructure poses an intolerable existential proliferation threat that can never be resolved by treaties or inspections. Yet when placed beside the declassified forensic record—and the viral November 3, 2026 documentary “Israel Told America This Was a Textile Plant. Here’s What Was Underneath” (Video 01 above, now over 1.66 million views)—every accusation Israel levels against Iran is a confession of how Israel secretly built, concealed, and maintains the Middle East’s only nuclear weapons arsenal.
+
+    
+
+    A. “A Negev Textile Plant”: The 1957 Sèvres Secret Accords & The Nine “Machons” of Dimona
+
+    Following the 1956 Suez Crisis, Israeli Defense Ministry Director-General Shimon Peres, Foreign Minister Golda Meir, and Israel Atomic Energy Commission (IAEC) founder Ernst David Bergmann concluded two top-secret agreements in Paris on October 3, 1957 (backdated to October 1 on the day Maurice Bourgès-Maunoury’s French government fell). Under the first agreement, France’s Commissariat à l’Énergie Atomique (CEA) agreed to supply a heavy-water, natural-uranium reactor (designated EL-102) outwardly styled as a 24-megawatt research unit, but secretly engineered with oversized cooling circuits capable of operating at 70 to 150 MWt. Under the second, even more closely guarded contract—never disclosed to the United States—the French industrial contractor Saint-Gobain Techniques Nouvelles / Saint-Gobain Nucléaire (SGN), which had built France’s Marcoule UP-1 plutonium plant, agreed to excavate an underground PUREX (Plutonium Uranium Reduction Extraction) chemical reprocessing factory beneath the Negev desert 36 kilometers southeast of Beersheba near the town of Dimona.
+
+    When U.S. U-2 reconnaissance flights spotted the deep desert excavations in 1958–1960 and U.S. Ambassador Ogden R. Reid pressed Tel Aviv for answers, Israeli officials brazenly told the Eisenhower administration that the facility was a “Negev textile plant,” an “agricultural pumping station,” or a “metallurgical research installation.” Even after The New York Times exposed the silver reactor dome on December 16, 1960, Prime Minister David Ben-Gurion stood in the Knesset on December 21, 1960 and falsely pledged that Dimona was strictly for “peaceful purposes in industry, agriculture, health, and science.” In reality, the complex—formally the Negev Nuclear Research Center (קמ"ג / KAMAG), renamed the Shimon Peres Negev Nuclear Research Center in 2018—was organized into nine clandestine facilities known as Machons (מכון, “Institute”; curiously, no Machon 7 exists):
+
+    
+      
+        
+          
+            Facility
+            Above-Ground Appearance
+            Actual Clandestine Nuclear Weapons Function
+          
+        
+        
+          
+            Machon 1
+            60-ft silver hemispherical dome
+            IRR-2 Heavy-Water Reactor (EL-102): Declared at 24 MWt; secretly upgraded to 40 → 70 → 150 MWt. Irradiates 140 aluminum-clad natural uranium fuel rods at low burnup (~400 MW-days/t) in 3-month cycles to yield super-grade 98% pure Plutonium-239 (~40 kg/year). Linked to Machon 2 via a buried rail tunnel so spent fuel never surfaces to satellite view.
+          
+          
+            Machon 2
+            Windowless 2-story concrete rectangle (200 × 80 ft) painted like a warehouse / textile shop
+            THE SUBTERRANEAN HEART: Floors +1 and +2 above grade hold only a cafeteria, offices, HEPA scrubbers, and dummy control rooms. Beneath the concrete slab, hidden elevators drop 80+ feet (24+ meters) down 6 subterranean floors (Levels -1 to -6) housing the PUREX plutonium separation columns, tritium units, and bomb-pit metallurgy glove boxes.
+          
+          
+            Machon 3
+            Industrial chemical hall
+            Converts natural uranium yellowcake into reactor fuel rods and manufactures Lithium-6 Deuteride (6LiD) thermonuclear fusion fuel for two-stage hydrogen and boosted weapons.
+          
+          
+            Machon 4 & 5
+            Auxiliary chemical & workshop sheds
+            Machon 4 treats high-level radioactive liquid waste from Machon 2 and recycles unburned uranium; Machon 5 sheathes natural uranium fuel slugs in aluminum cladding.
+          
+          
+            Machon 8, 9 & 10
+            High-security lab & metallurgy blocks
+            Machon 8 (Unit 840) operates high-speed gas centrifuges for weapons-grade uranium enrichment; Machon 9 houses AVLIS laser isotope enrichment; Machon 10 machines depleted-uranium (DU) armor-piercing munitions.
+          
+        
+      
+    
+
+    B. Descent Down the Six Underground Floors of “Machon 2” & The JFK Brick-Wall Deception
+
+    Why did seven U.S. Atomic Energy Commission inspection teams—dispatched between 1961 and 1969 after President John F. Kennedy’s fierce May–July 1963 “Battle of the Letters” warning Ben-Gurion and Levi Eshkol that U.S. commitment to Israel “could be seriously jeopardized” without credible inspections—never see Israel’s plutonium factory? Because before each pre-scheduled one-day Saturday visit by U.S. inspectors (led by AEC physicist Ulysses M. Staebler and Oak Ridge reprocessing director Floyd L. Culler Jr.), Dimona director Col. Emmanuel “Manes” Pratt ordered masons to build false brick walls, plaster, and fresh paint directly over the elevator doors and stairwells leading underground inside Machon 2. The service elevator buttons were replaced with a dummy panel that stopped at “Floor 1” (ground level), and inspectors were guided into a simulated above-ground control room with fake dials reading 24 MWt—while two stories beneath their shoes, the real 82-foot master control room hummed across six subterranean levels:
+
+    
+      Architectural Cross-Section of “Machon 2” (Levels -1 Through -6 Below the Negev Desert):
+
+      
+        Above Grade (Floors +1 & +2 — The Decoy Shell): Worker canteen, changing rooms, administrative offices, decoy control room for U.S. inspectors, and banks of charcoal/silver-zeolite HEPA scrubbers engineered to trap radioactive Krypton-85 and Iodine-131 gas before venting so U.S. air-sampling planes could not detect active plutonium reprocessing.
+
+        Subterranean Level -1 (Spent-Fuel Tunnel, Decladding & Acid Dissolution): Irradiated fuel rods arrive underground directly from the Machon 1 reactor core, are stripped of their aluminum sheathing by remote manipulators inside thick lead-glass hot cells, and are dissolved in boiling nitric acid.
+
+        Subterranean Level -2 (The Real 82-Foot Master Control Room & Units 92/93 Tritium Extraction): Houses the wall-to-wall automated mimic-panel control room overlooking “The Tunnel” (a four-story subterranean vertical shaft), alongside Unit 92 and Unit 93 (installed in 1984 to extract tritium [3H] from irradiated lithium-6 targets—the smoking gun of boosted-fission, neutron, and thermonuclear hydrogen warheads).
+
+        Subterranean Levels -3 & -4 (The SGN PUREX Plutonium Extraction Columns): Inside the multi-story shielded canyon of “The Tunnel,” pulsed mixer-settler columns using tributyl phosphate (TBP) in kerosene strip pure plutonium nitrate away from uranium and fission products during an annual 34-week continuous campaign, converting it into plutonium dioxide and reducing it into metallic Plutonium-239 buttons inside argon-atmosphere glove boxes.
+
+        Subterranean Level -5 (Bomb-Pit Fabrication & “Golda’s Balcony”): The nuclear weapon workshop. Inside negative-pressure metallurgical glove boxes, technicians cast and machine the actual spherical implosion pits from Plutonium-239, Beryllium neutron reflectors, and Lithium-6 Deuteride fusion shells. Overlooking the Level -5 bomb floor sits an elevated viewing platform nicknamed “Golda’s Balcony” by the workforce—commemorating Prime Minister Golda Meir’s secret tour where she stood above the glove boxes watching Israel’s nuclear cores being cast before unmarked convoys drove them north to Rafael’s Yodfat/David Institute near Haifa for final warhead assembly.
+
+        Subterranean Level -6 (~80 Feet / 24+ Meters Underground — High-Level Waste Vaults): The bottom floor anchored into the Negev bedrock, housing stainless-steel holding tanks for high-level radioactive raffinate, criticality-safe drainage sumps, and plutonium recovery traps.
+
+      
+    
+
+    C. Mordechai Vanunu’s 57 Photographs (1985–1986), NUMEC, The Symington/Glenn Trap & The 2021–2026 Excavation Pit
+
+    The bricked-over secret of Machon 2 held for twenty-five years until Mordechai Vanunu—a Moroccan-born Israeli technician who worked nine years (1976–1985) as an “Operator Grade B” on the night shift inside Machon 2—smuggled a 35mm Pentax camera into the subterranean levels in August and September 1985. Walking through Levels -1 to -5, Vanunu shot 57 color photographs of the Level -2 master control room, the PUREX extraction columns, Unit 93 tritium equipment, and full-scale machined spherical bomb components below “Golda’s Balcony” on Level -5. Cross-examined in London in September 1986 by former Los Alamos weapon designer Dr. Theodore Taylor and British Aldermaston nuclear physicist Dr. Frank Barnaby for The Sunday Times’s October 5, 1986 investigation, Vanunu’s blueprints proved Israel had already produced 100 to 200 advanced fission, boosted, and thermonuclear weapons. Five days before publication, on September 30, 1986, Prime Minister Shimon Peres ordered Mossad to lure Vanunu from London to Rome via American-born Mossad honey-trap operative Cheryl Bentov (“Cindy”) on BA Flight 504, drug him, chain him in a crate, and lock him in Ashkelon Prison for 18 years—11 of them in total solitary confinement. Released in 2004, Vanunu remains under annually renewed British Mandate-era emergency gag and travel bans inside Israel in 2026 (Middle East Eye).
+
+    
+      U.S. Law Violated by Lawmakers
+      Lawmakers Are Violating Their Own Laws: Under the 1976 Symington and 1977 Glenn Amendments (22 U.S.C. §§ 2799aa / 2799aa-1), U.S. law bars economic and military aid to any non-NPT state engaged in unsafeguarded enrichment or plutonium reprocessing outside IAEA safeguards unless the President makes an explicit public proliferation waiver. Instead of enforcing the statutes Congress itself enacted, U.S. lawmakers and successive administrations maintain nuclear ambiguity and keep funding Israel’s military while an estimated 90–200+ undeclared nuclear warheads sit outside safeguards.
+
+    
+
+    
+      
+        David Barnea & Washington’s “Non-Proliferation” Pretext (Nov 2026)
+        “Iran’s Nuclear Program Makes a Third War Inevitable”: Ex-Mossad chief David Barnea (Nov 23, 2026), current Mossad chief Roman Gofman, and Defense Minister Israel Katz demand U.S. military intervention to overthrow the Iranian government in the name of preventing nuclear proliferation—while every U.S. President from Clinton to Trump signs a secret side-letter pledging never to mention Israel’s nuclear arsenal, and U.S. Department of Energy directive WPN-136 threatens to fire any U.S. federal scientist (such as Los Alamos analyst James Doyle) who states in writing that Israel has nuclear weapons.
+
+      
+
+      
+        The Forensic & Statutory Reality: Why Washington Wears a Gag
+        Stolen U.S. Uranium, Symington/Glenn Illegality & Dimona’s New Pit: Israel built its arsenal with 200–300+ kg of U.S. weapons-grade 93–97.7% HEU diverted from NUMEC in Apollo, Pennsylvania (1965–1968, confirmed by CIA Deputy Director Carl Duckett after Rafi Eitan’s LAKAM visit), 200 tons of hijacked Plumbat yellowcake (1968), 600 tons of Apartheid South African uranium + the Sept 22, 1979 Vela 6911 double-flash test, and 810 smuggled U.S. krytron triggers. Under the 1976 Symington & 1977 Glenn Amendments (22 U.S.C. §§ 2799aa / 2799aa-1), all U.S. military aid to a non-NPT state operating unsafeguarded reprocessing is illegal unless the President issues a public proliferation waiver. Today, Israel field-deploys 90–200+ warheads (Jericho III ICBMs at Sdot Micha, nuclear-armed German Dolphin submarines, F-15I/F-35I jets)—and 2021–2026 Planet Labs satellite imagery (Steel Dossier / AP) reveals a massive new 150m × 60m multi-story deep excavation pit right next to Machon 2.
+
+      
+
+    
+
+  
+
+  
+  
+    4. Israeli Society, the 26th Knesset & Israel Hayom Monitor (Nov 19–24, 2026)
+
+    
+      Kan 11 “Zman Emet” Broadcast Storm — Defense Minister Israel Katz Tries to Censor the IDF’s “Mosquito Procedure” (נוהל יתוש) Human-Shields Documentary (Nov 22–24):
+
+      A fierce political storm erupted across Israeli Hebrew media after public broadcaster Kan 11 scheduled a major investigative documentary on its flagship program “Zman Emet” (זמן אמת, “Real Time”) exposing the IDF’s systematic use of the “Mosquito Procedure” (נוהל יתוש, Nohal Yatosh)—dressing bound Palestinian civilians and detainees in IDF uniforms, strapping cameras to their chests, and forcing them into booby-trapped tunnels and houses ahead of Israeli troops in Gaza, the West Bank, and southern Lebanon (Kikar HaShabbat; Israel Hayom HE; Times of Israel). With the Military Police Criminal Investigation Division (MPCID / Metzach) forced to probe at least 16 documented cases (10 in Gaza, 6 in the West Bank, plus testimonies from Lebanon), Defense Minister Israel Katz (ישראל כ"ץ) appealed to the Chief Military Censor demanding the broadcast be banned lest it trigger ICC arrest warrants against IDF officers abroad. Finance Minister Bezalel Smotrich smeared the public broadcaster’s investigation as an “engineered blood libel” (עלילת דם מהונדסת), while Itamar Ben Gvir and Channel 14 demanded Kan 11’s immediate closure.
+
+    
+
+    
+      Mossad Analysts & IDF Chief Revolt Against Netanyahu and Roman Gofman’s Iran War Push (Nov 20–24): Even as caretaker PM Benjamin Netanyahu dispatched his handpicked Mossad Director Roman Gofman (רומן גופמן) to meet CIA Director John Ratcliffe and White House envoy Steve Witkoff to lobby for joint U.S.–Israeli strikes on Iran, Haaretz and The Times of Israel revealed that career Iran researchers inside the Mossad’s intelligence directorate—aligning with IDF Chief of Staff Lt. Gen. Eyal Zamir (רב-אלוף אייל זמיר)—concluded there is no immediate operational urgency to strike Iran, and that Gofman withheld his own analysts’ assessments from the security cabinet. In a bombshell follow-up (Times of Israel; Kan 11), Netanyahu reportedly ordered Gofman to plan a major covert operation inside Iran without informing IDF Chief of Staff Zamir. Following a tense security briefing (Mako / N12; Globes), PM-designate Gadi Eisenkot warned that a caretaker government lacking public confidence must be prevented from launching reckless war adventures, prompting Netanyahu to accuse his rivals of “minimizing severe security threats for political reasons” (Times of Israel).
+
+      Israel Hayom Monitor — Trump Freezes All-Out Iran War After Treasury Report as Anti-Netanyahu Bloc Suspects Dec 6 Coalition Sabotage (Nov 20–24): Sheldon and Miriam Adelson’s flagship daily Israel Hayom (ישראל היום) published five major dispatches:
+        
+          “Instead of all-out war, Trump moves to strangle Iran’s economy” (Nov 21 EN; HE) and “US Treasury report puts Iran war on hold as Trump weighs targeting regime leaders” (Nov 24): Revealing that President Trump put an immediate full-scale military offensive on hold after reviewing a U.S. Treasury Department assessment under Secretary Scott Bessent showing the U.S. naval blockade and sanctions rapidly collapsing Iran’s oil revenue, even as Pentagon and administration officials debate targeted assassinations of senior Iranian leaders.
+
+          “Senior official warns Netanyahu will stop at nothing: ‘For him, anything goes’” by military analyst Yoav Limor (Nov 20) and “Anti-Netanyahu bloc suspects Iran war push aims to block new government” (Nov 21): Reporting that senior Israeli security officials suspect Netanyahu is manufacturing an Iran war crisis before Gadi Eisenkot’s December 6 coalition deadline to freeze government-formation talks or force Eisenkot under Netanyahu’s sole premiership.
+
+          “Hamas fears new Israeli ground offensive as tensions rise near Gaza’s Yellow Line” (Nov 23): Detailing how IDF tank incursions west of the painted concrete “Yellow Line” (הקו הצהוב)—which leaves ~53–58% of Gaza under direct IDF occupation—into central Gaza’s Nuseirat, Bureij, and Maghazi camps signal preparations for resumed full-scale ground maneuvers.
+
+          “Israel’s allies struggle in Congress as Democrats turn up pressure” (Nov 24) and “‘Jewish terrorism’: West Bank settler violence sparks political storm” (Nov 24 EN; HE).
+
+        
+      
+
+      Israeli Ambassador to the Netherlands Recalled for Calling Violent Settlers “Jewish Terrorists Who All Belong in Prison” (Nov 23–24): Following Sunday’s coordinated settler arson pogroms across five West Bank villages—which Gadi Eisenkot and former PM Naftali Bennett branded “Jewish terrorism” (טרור יהודי) and President Isaac Herzog called “an assault on God himself” (Times of Israel)—Israel’s Ambassador to the Netherlands, Zvi Aviner Vapni (צבי אבינר ופני), told the Dutch daily Algemeen Dagblad that Ministers Itamar Ben Gvir and Bezalel Smotrich’s statements are “terrible and unacceptable... I feel no need whatsoever to protect them,” adding that violent West Bank settlers are “hooligans and Jewish terrorists who all belong in prison.” The Israeli Foreign Ministry immediately summoned Ambassador Vapni back to Jerusalem for disciplinary proceedings (Times of Israel; Kan 11; Jerusalem Post).
+
+      26th Knesset Coalition Deadlock Ahead of Dec 6 Deadline: After Yashar! MK Matan Kahana (מתן כהנא) defeated Likud’s Ofir Katz 66–52 to become Knesset Speaker—declaring from the dais that “the Knesset of Israel is the home of all citizens of Israel, and it will obey without question the rulings of the High Court of Justice” (כנסת ישראל היא ביתם של כלל אזרחי ישראל, והיא תציית ללא עוררין לפסקי הדין של בית המשפט, Ynet)—coalition talks hit a three-way impasse: (1) Yair Golan’s The Democrats (הדמוקרטים) formally suspended coalition negotiations with Eisenkot’s Yashar! over Eisenkot’s parallel unity talks with Likud (Times of Israel); (2) Netanyahu met with Ben Gvir and Smotrich (Ynet) and demanded that Netanyahu serve as sole Prime Minister for all four years, include Ben Gvir’s Otzma Yehudit, commit to war on Iran, and block a State Commission of Inquiry into Oct 7 (Times of Israel); and (3) Eisenkot prepared a fallback to declare a surprise minority government and hold a snap Knesset confidence vote within 24–48 hours via Speaker Kahana (Jerusalem Post; Makor Rishon).
+
+    
+  
+
+  
+  
+    5. U.S. Capitol Hill, The Jewish Insider & The Backdoor NDAA Arms Pipeline (Nov 19–24, 2026)
+
+    
+      Sen. Elissa Slotkin & Sen.-Elect Abdul El-Sayed Back Chris Van Hollen Against Chuck Schumer Ahead of Dec 1 Secret Ballot (Nov 19–24): On Thursday evening, November 19, Michigan Sen. Elissa Slotkin (D-MI)—a former CIA analyst who had already broken with Schumer during the Michigan Senate primary—released a video formally endorsing Sen. Chris Van Hollen (D-MD) to unseat longtime Senate Democratic Leader Chuck Schumer (D-NY) in the incoming 56-seat Democratic Senate majority’s secret-ballot leadership election on December 1, 2026: “I don’t think Schumer is best positioned to be our next leader... I will be supporting Chris Van Hollen” (Jewish Insider). Incoming Michigan Sen.-elect Abdul El-Sayed (D-MI) immediately reposted Slotkin’s endorsement with a raised fist: “Michigan for @ChrisVanHollen.” As Responsible Statecraft (Nov 20), Arab American Institute President James Zogby in Zeteo (Nov 24), and Stephen Zunes in Truthout (Nov 24) documented, while 74% of midterm voters cited the Iran war as a major factor in their vote, Schumer responded to Van Hollen’s challenge by attacking diplomacy with Iran from the Senate floor as “the art of surrender.”
+
+      Lame-Duck Senate Blocks Iran War Powers Resolution 51–48 as GOP Balks at Trump’s $350 Billion War Supplemental (Nov 19): In the first Senate vote since Republicans lost both chambers in the November 2026 midterms, the lame-duck Senate voted 51–48 on November 19 to defeat a War Powers Resolution ordering an end to U.S. military hostilities in Iran (which began Feb 28, 2026). Three Republicans—Sens. Susan Collins (R-ME), Lisa Murkowski (R-AK), and Rand Paul (R-KY)—voted with nearly every Democrat to end the war, while Sen. John Fetterman (D-PA) (now facing a primary challenge launched Nov 9 by Gaza-born Palestinian American writer Ahmed Moor, Truthout) was the sole Democrat to vote for continuing the war (Jewish Insider). Hours later, after a closed briefing with Deputy Defense Secretary Steve Feinberg, Senate Majority Leader John Thune (R-SD) admitted Senate Republicans lack the votes to pass Trump’s $350 billion partisan war reconciliation package during the lame-duck session (Jewish Insider).
+
+      DNC Orders 2028 Presidential Candidates to Disavow Super PACs — Targeting AIPAC’s UDP Playbook (Nov 23): On Monday, November 23, The Jewish Insider reported that the Democratic National Committee (DNC) unveiled new rules for its 12 sanctioned 2028 presidential primary debates (starting June 2027): every candidate must sign a formal pledge disavowing spending by Super PACs and dark-money groups or be barred from the debate stage—a direct response to anger over AIPAC’s United Democracy Project (UDP) spending tens of millions in 2026 Democratic primaries. In response, Jewish Insider ran a two-day investigation on Nov 23 targeting 36-year-old California donor Allen Yuen-Chyun Liu for contributing $1.25 million ($655,000 to Justice Democrats PAC and $598,000 to candidates critical of military aid to Israel, Jewish Insider), alongside a Nov 20 exposé chastising Jewish nonprofits for holding kosher charity galas at Manhattan’s Qatar-owned Plaza Hotel (Jewish Insider).
+
+      NYC Mayor Zohran Mamdani, Sen.-Elect Abdul El-Sayed & Incoming House Speaker Hakeem Jeffries Clash Over Settler Sanctions vs. Ending Genocide Funding (Nov 19–23):
+        
+          On Sunday, Nov 22, Sen.-elect Abdul El-Sayed appeared on NBC’s Meet the Press, declaring his opposition to “ethnostates” and pointing to Gadi Eisenkot’s refusal to include Arab parties in Israeli coalition talks: “We’ve been told for a very long time that Israel is a Jewish democratic state. And I think folks are having to choose. Is it a Jewish state or a democratic state? And I would argue based on our principles that we should always be putting democracy over everything else” (Jewish Insider).
+
+          After incoming House Speaker Hakeem Jeffries (D-NY) (critiqued in Electronic Intifada for his career AIPAC backing) pledged on Nov 21 to advance the West Bank Violence Prevention Act—and incoming House Oversight Chair Rep. Robert Garcia (D-CA) teamed with Rep. Joaquin Castro to champion the broader Stop the Settlements Act sanctioning Israeli banks and construction firms (Jewish Insider)—NYC Mayor Zohran Mamdani stated on Monday, Nov 23 that while settler sanctions are a welcome first step, “we have to go beyond that to also address the fact that our nation has been funding the Israeli genocide of Palestinians to the tune of billions of dollars under a number of different administrations, and now is the time to chart a different course” (Jewish Insider). Meanwhile, NYC Council Speaker Julie Menin and the AJC clashed with Mamdani over the CURB Act restricting NYPD protest units (Jewish Insider), and former UJA-Federation CEO Eric Goldstein became vice chair of the pro-Israel New York Solidarity Network (NYSN) (Jewish Insider).
+
+        
+      
+
+      Jared Kushner’s “Global-Pariah” Warning vs. Israeli Amb. Yechiel Leiter & The Neocon Assault on J.D. Vance (Nov 19–24): On Nov 22–23, Jewish Insider highlighted warnings by Jared Kushner (Jewish Insider) and U.S. Board of Peace advisor Josh Gruenbaum (Jewish Insider) that Israel risks trending toward “global-pariah status” by stonewalling Gaza reconstruction after Netanyahu rebuffed Kushner’s August 2026 Jerusalem appeal. Conversely, Israeli Ambassador to the U.S. Yechiel Leiter sparked outrage on Newsmax by telling Americans asking when U.S. troops would come home from the Iran war: “You get American soldiers back to their families when Iran is defeated” (Antiwar.com / Trita Parsi), while the Vandenberg Coalition and Combat Antisemitism Movement rolled out polls attacking Vice President JD Vance’s critique of the Iran war (Jewish Insider; Responsible Statecraft).
+
+      FY2027 NDAA Sections 219 & 1217 and IAA Section 622 Exposed as Backdoor Replacement for $4B FMF Aid (Nov 23): In a critical Mondoweiss analysis on Nov 23 alongside the Friends Committee on National Legislation (FCNL), defense analyst William D. Hartung warned that although Trump announced on Nov 3 that the U.S. would end its $3.8–$4B State Department FMF grant to Israel in 2027, lame-duck lawmakers finalizing the FY2027 NDAA are embedding Section 219 (House) and Section 1217 (Senate) (U.S.–Israel Defense Technology Cooperation Initiative) and Section 622 of the FY2027 Intelligence Authorization Act (mandating intelligence sharing even after the Pentagon raised its counterintelligence threat level on Israel to its highest tier in June 2026)—shifting Israeli military subsidies directly inside opaque Pentagon R&D and co-production accounts insulated from congressional oversight. Separately, Truthout documented on Nov 23 how the Trump DOJ is deploying NSPM-7 and federal conspiracy indictments against University of Michigan student divestment activists merely for editing a public CryptPad statement or listening to a police scanner.
+
+    
+  
+
+  
+  
+    6. European Repression of Palestine Solidarity & Legal/Spyware Complicity (Nov 19–24, 2026)
+
+    
+      1. Spain — Audiencia Nacional Frees Activist James “Fergie” Chambers After U.S. DOJ Admits Falsifying Extradition Evidence (Friday, Nov 20, 2026):
+
+      Following up directly on our report in Briefing No. 13, the Criminal Chamber of Spain’s National Court (Audiencia Nacional) ordered the immediate release on conditional bail of U.S. pro-Palestine activist James “Fergie” Chambers from Aranjuez Prison near Madrid after nearly five months in custody, while suspending the Trump administration’s extradition request (Middle East Eye; The Guardian; El País). The Spanish judges found that the U.S. Department of Justice had admitted to “substantial” alterations in the Spanish translation of an FBI special agent’s affidavit: U.S. authorities systematically mistranslated “direct action” (protests against an Israeli-linked arms firm) as “direct violence” (violencia directa) and inserted fabricated references to arson/fires that did not exist in the original English record.
+
+    
+
+    
+      2. Italy — Criminal Complaint Filed in Potenza Over Secret Prison Recording of Palestinian Detainee Anan Yaeesh’s Attorney Calls (Tuesday, Nov 24, 2026):
+
+      One week after Mondoweiss exposed how Italian authorities handed data from imprisoned Tulkarem native Anan Yaeesh’s (عنان يعيش) seized mobile phones directly to Israeli intelligence, defense attorneys Flavio Rossi Albertini and Pamela Donnarumma filed an urgent criminal complaint (denuncia-querela) with the Public Prosecutor in Potenza on Tuesday, November 24 (Il Dubbio; Osservatorio Repressione; Ristretti Orizzonti). Inside the high-security AS2 wing of Melfi Prison, detainees discovered a covert screen-and-audio recording application installed on prison-issued smartphones that had secretly recorded and saved privileged remote legal consultations between Anan Yaeesh and lawyer Flavio Rossi Albertini. Before prison guards confiscated the device, a co-detainee managed to transmit the video file to his wife as forensic proof, prompting counsel to demand the immediate judicial seizure of all five prison consultation smartphones.
+
+    
+
+    
+      United Kingdom — £25M Cellebrite Spyware Harvests Deleted Signal Chats of Activists & Nationwide Chubb/Elbit Protests (Nov 19–24): Expanding on Statewatch’s landmark November 19 investigation, prosecutors’ “Extraction Reports” revealed that Greater Manchester Police (GMP) signed an undisclosed £3.4 million contract with Israeli digital forensics firm Cellebrite (alongside the London Met’s £2.4M extension on top of £7.9M, bringing UK police contracts to £25 million across 2023–2026) and used Cellebrite’s Inseyets/UFED software to recover deleted Signal “disappearing messages” from an uncharged activist’s phone ("Lena") to prosecute another young Manchester activist ("Nara") for conspiracy ahead of a late-2027 trial, while more than 4,000 people have been arrested protesting the UK’s July 2025 terror proscription of Palestine Action. On Tuesday, November 24, pro-Palestine campaigners staged coordinated pickets outside Chubb insurance offices in London, Manchester, and Glasgow after discovering Chubb renewed coverage in Sept 2026 for UAV Engines, the UK drone-engine subsidiary of Israel’s Elbit Systems (Insurance Times).
+
+      Netherlands & Germany — TU Delft Fires Conscientious Objector to Israel’s Technion; ELSC Fights Bundestag 5-Year Prison Bill for “From the River to the Sea” (Nov 19–20): On Friday, Nov 20, the European Legal Support Center (ELSC) published the case of Jasper Groen, a PhD researcher at TU Delft in the Netherlands who invoked conscientious objection over an EU Horizon project led by Israel’s military-linked Technion; while pretending to hold an ethics review, TU Delft secretly hired Groen’s replacement behind his back and terminated his contract (ELSC). Simultaneously, ELSC mobilized against a draft German Bundestag law expanding Criminal Code Section 130 (Volksverhetzung) to punish chanting “From the river to the sea, Palestine will be free” or challenging Israel’s state ideology with up to five years in prison (ELSC).
+
+      France / ELNET Summit — Ex-PM Manuel Valls Attacks Recognition of Palestine (Nov 23): Addressing the same ELNET Jerusalem Summit as David Barnea, former French Prime Minister Manuel Valls attacked President Emmanuel Macron’s 2025 recognition of a Palestinian state as a “grave error” and demanded harsher European criminal crackdowns on anti-Zionist mobilization (Jewish Insider).
+
+    
+  
+
+  
+  
+    7. Special Box A: Children’s Deaths, the Infant Meningitis Epidemic, Acute Lead Poisoning & Attacks on Schools (Nov 19–24, 2026)
+
+    
+      World Children’s Day Toll (Nov 20) & Two Named Gaza Boys Killed on Tuesday, Nov 24:
+
+      
+        21,976 Palestinian Children Killed in Gaza & 350 Imprisoned in the West Bank (Nov 20): Marking World Children’s Day on Friday, Nov 20, Gaza Health Ministry Director-General Dr. Munir al-Bursh announced that 21,976 Palestinian children have been killed in Gaza since Oct 7, 2023, while 350 Palestinian children remain locked inside Israeli military prisons and detention centers (Palestine Chronicle).
+
+        Khaled Walid al-Jamal (13 years old — الطفل خالد وليد الجمل), Al-Jalaa Street, Gaza City (Killed Tue Nov 24): On Tuesday evening, November 24, Israeli occupation forces fired live ammunition directly into civilian homes on Al-Jalaa Street (شارع الجلاء) in central/northern Gaza City, shooting 13-year-old Khaled Walid al-Jamal directly in the head while he stood inside his own home, less than three hours after the assassination of Brig. Gen. Naim Abu Nahal (Al-Araby TV; Shms News).
+
+        Muhammad Hassanein (12 years old — الطفل محمد حسنين), Netzarim / Wadi Gaza (Killed Tue Nov 24): Killed on Tuesday morning, Nov 24 (~11:24 AM) alongside his two young cousins Zaher Hassanein (20 — زاهر حسنين) and Karam Hassanein (21 — كرم حسنين)—all displaced from Al-Shuja'iyya to Al-Zawaida—when an Israeli warplane bombed them near the Martyrs’ (Netzarim) Intersection / Wadi Gaza north of Al-Bureij Camp. PRCS paramedics braved active fire to evacuate their bodies to Al-Aqsa Martyrs Hospital (Felesteen News; WAFA).
+
+        Children Shot & Maimed Across Gaza & West Bank (Nov 19–22): On Thu Nov 19, Israeli troops fired live rounds into Siham School next to Nasser Medical Complex in Khan Younis, shooting and wounding a child (WAFA); on Fri Nov 20, an Israeli raid on Wad al-Sheikh in Beit Ummar (Hebron) wounded a Palestinian girl with bullet shrapnel in her hand (Anadolu AR); on Sat Nov 21, Israeli armored vehicles raked displacement tents in Al-Kanis and Al-Shakoush (Mawasi Khan Younis), shooting and wounding a woman and a child (WAFA); and on Sun Nov 22, Israeli soldiers opened fire into the Al-Sikka neighborhood of central Khan Younis, shooting a 12-year-old Palestinian boy in the back (Palestine Chronicle; WAFA).
+
+      
+    
+
+    
+      Public Health Catastrophe Among Gaza’s Infants: Meningitis Epidemic Alert, Acute Lead Poisoning Death & Congenital Anomalies Doubling (Nov 23–24):
+
+      
+        Child Dies of Acute Lead Poisoning Inside Tent Due to Israeli Battery Blockade (Mon Nov 23): The Gaza Ministry of Health confirmed on Monday, Nov 23 that a Palestinian child died of acute lead poisoning after inhaling toxic lead fumes while the child’s father attempted to smelt and repair a damaged lead-acid battery inside their poorly ventilated displacement tent—forced to do so by Israel’s “dual-use” blockade on new replacement batteries, solar panels, and Point-of-Care Blood Lead Level (BLL) testing kits (WAFA; IMEMC).
+
+        Strip-Wide Meningitis “Epidemic Alert” — 71% of Victims Are Infants Under Age 1 (Tue Nov 24): Gaza MoH official Dr. Nidal Ghoneim declared an official epidemic alert (حالة إنذار وبائي) on Tuesday, Nov 24 after meningitis cases jumped eight-fold to 272 cases in October (including 108 lethal bacterial cases) and 100+ additional bacterial cases in November, with 15 meningitis deaths in 2026 and 533+ total cases (WAFA; The Guardian). WHO/MoH breakdowns show infants under age 1 comprise 71% of all cases (newborns 13%; shelter residents 73%), driven by enterovirus spread in raw sewage flooding displacement tents while Israel blocks chlorine, laboratory genotyping reagents, and third-generation antibiotics.
+
+        Newborn Congenital Anomalies Double & 200 Learning Sites Flooded: Gaza MoH reported 260 congenital anomaly cases among newborns in the first 9 months of 2026—doubling from 32 per 10,000 live births (2022) to 70 per 10,000 live births (2026) amid toxic weapons residue and maternal starvation (Anadolu). Meanwhile, UN Deputy Spokesperson Farhan Haq confirmed that November flash floods damaged ~200 temporary learning sites (nearly one-third of Gaza’s remaining educational spaces, WAFA).
+
+        School Closures Under Military Siege in Tammun & Qalqilya + Debel School Incursion in South Lebanon (Nov 22–24): In the occupied West Bank, 15-hour Israeli military invasions forced the suspension and delay of all schools in Tammun (Tubas) and Qalqilya on Nov 23–24 (WAFA; Wattan), while in Al-Am'ari Camp troops converted the Al-Am'ari Youth & Child Center into a military interrogation camp (WAFA). In southern Lebanon, Education Minister Rima Karami and the Municipality of Debel condemned IDF Arabic spokesperson Capt. Ella Waweya after she aired a propaganda video on Independence Day (Nov 22) showing her uniformed intrusion into a classroom of young students at Debel Official Intermediate School in Bint Jbeil District (Al Jazeera AR).
+
+      
+    
+
+  
+
+  
+  
+    8. Special Box B: UNRWA Personnel, Charity Aid Workers, Detained Physicians & Journalists Under Fire (Nov 19–24, 2026)
+
+    
+      
+        Assassination of 35-Year UNRWA Water-Well Technician Adel Sami al-Helou in Jabalia (Monday, Nov 23): On Monday morning, November 23, an Israeli drone fired a guided missile directly at the water well facility next to Al-Tawba Mosque in Jabalia Refugee Camp, northern Gaza, killing UNRWA staff member Adel Sami al-Helou (عادل سامي الحلو) and wounding three coworkers (one critically). His brother Nizar al-Helou and UNRWA officials confirmed that Adel had served UNRWA for 35 years and was wearing his identification while carrying out his daily humanitarian duty operating the camp’s water well (Al Jazeera; Al-Araby Al-Jadeed; Antiwar.com).
+
+        Three Charity Soup-Kitchen Workers Slaughtered Delivering Hot Rice to Orphans in Tal al-Hawa (Saturday, Nov 21): At 12:30 PM on Saturday, Nov 21, an Israeli drone bombed a white Mercedes-Benz delivery van outside Helal Supermarket near the Jordanian Hospital intersection on Al-Sina'a Street in Tal al-Hawa, southwest Gaza City, killing three soup-kitchen workers—Khaled Fathi ‘Awad Na’im (34 — خالد فتحي عوض نعيم) (confirmed by World Central Kitchen as a former WCK driver), Ahmad Badran Nemer al-Sawafiri (34 — أحمد بدران السوافيري), and Mustafa Yousef Mustafa al-Rifa’i (51 — مصطفى يوسف الرفاعي)—as they stopped to hand out hot rice meals to displaced children (Gaza Herald; Palestine Chronicle; WAFA).
+
+        Detained Gaza Hospital Director Dr. Hussam Abu Safiya & 9,400+ Tortured Palestinian Prisoners (Nov 24): On Tuesday, Nov 24, the Palestinian Prisoners’ Club (نادي الأسير الفلسطيني) issued an urgent report documenting systematic starvation, medical denial, cancelled surgeries, and degrading strip-searches of female detainees in Damon Prison across more than 9,400 Palestinian prisoners held in Israeli jails (Anadolu AR), while The Electronic Intifada (Nov 24 video) highlighted Israel’s six-month extension of Kamal Adwan Hospital Director Dr. Hussam Abu Safiya’s (د. حسام أبو صفية) detention without trial under the “Unlawful Combatants Law” alongside 15+ captive Palestinian physicians.
+
+        Journalists & Human Rights Defenders Targeted (Nov 19–24): During the Nov 19 olive-grove bulldozing raid in Kharras (northwest of Hebron), Israeli troops detained journalists Raed al-Sharif and Jamil Salhab at gunpoint alongside Mayor Ahmad Atwan for several hours (WAFA), while UN OHCHR released a formal statement warning that Israel is systematically targeting Palestinian human rights defenders and journalists to “silence witnesses amid ethnic cleansing” (UN OHCHR).
+
+      
+    
+
+  
+
+  
+  
+    9. Gaza Strip: Unabridged Chronological Record, “Yellow Line” Tank Incursions & Oxfam’s 99% Toxic Wasteland Report (Nov 19–24, 2026)
+
+    
+      Gaza Ministry of Health (وزارة الصحة في غزة) Daily Statistical Progression (Nov 19–24, 2026):
+
+      
+        
+          
+            
+              Bulletin Date
+              Window Hospital Arrivals
+              Post-Ceasefire Toll (Since Oct 11, 2025)
+              Bodies Recovered
+              Cumulative Total (Since Oct 7, 2023)
+            
+          
+          
+            
+              Thu, Nov 19 (Briefing 13 Cutoff)
+              Baseline entering window
+              1,662 killed / 6,007 injured
+              850 bodies
+              74,710+ killed / 176,131+ injured
+            
+            
+              Sat, Nov 21 (48h MoH Bulletin)
+              9 killed & 55 injured (+12 accredited by Judicial Committee)
+              1,671 killed / 6,062 injured (WAFA)
+              851 bodies
+              74,736 killed / 176,194 injured (Al-Rasheed)
+            
+            
+              Sun, Nov 22 (24h MoH Bulletin)
+              6 killed (4 new + 2 recovered from rubble) & 33 injured
+              1,675 killed / 6,095 injured (WAFA)
+              851 bodies
+              74,742 killed / 176,227 injured (Arab48)
+            
+            
+              Mon, Nov 23 (24h MoH Bulletin)
+              4 killed (3 new + 1 succumbed to wounds) & 7 injured
+              1,679 killed / 6,100 injured (WAFA)
+              851 bodies
+              74,746 killed / 176,234 injured (Anadolu AR)
+            
+            
+              Tue, Nov 24 (Hospital Field Toll through 22:35 EET)
+              10–12 killed across 16 ceasefire violations since dawn (+11+ injured)
+              1,689+ killed / 6,111+ injured (Safa; WAFA)
+              851+ bodies (>8,500 under rubble)
+              74,756+ killed / 176,245+ injured
+            
+          
+        
+      
+
+    
+
+    A. Day-by-Day Unabridged Human Narrative of Attacks & Named Victims (Nov 19–24, 2026)
+
+    
+      1. Late Thursday, November 19, 2026 — Gaza City Tent & Artillery Strikes & Khan Younis School Shooting:
+
+      
+        ‘Abdullah Sobhi Mohammed al-Dayah (41 — عبد الله صبحي محمد الداية), Al-Yarmouk Street, Gaza City: Killed at ~17:00 EET when an Israeli warplane fired a missile into a displacement tent pitched behind the Abu Khadrah Headquarters on Al-Yarmouk Street in central Gaza City, wounding 4 others (1 critically, PCHR).
+
+        Salah As’ad Wajeeh al-Khor (38 — صلاح أسعد وجيه الخور), Al-Zaytoun Neighborhood, Gaza City: Killed when Israeli artillery stationed in eastern Gaza City shelled Keshko Street in Al-Zaytoun; his body was brought to Al-Ahli Arab Baptist Hospital. A separate drone strike on the Bahloul displacement station in Al-Zaytoun wounded 1 civilian, while a late-night strike on a house on Al-Maamel Street in Al-Daraj wounded 5 Palestinians, and Israeli gunfire into Siham School adjacent to Nasser Medical Complex in Khan Younis wounded 2 civilians including a child (WAFA 177132; WAFA 177139).
+
+      
+    
+
+    
+      2. Friday, November 20, 2026 — Four Friends Killed Together in Al-Bureij Block 9, Nuseirat Drone Killings & “Yellow Line” Tank Push into Al-Maghazi:
+
+      
+        Diab ‘Issa Radi (60 — المسن دياب عيسى راضي), New Camp, Al-Nuseirat: At 02:55 AM before dawn on Friday, an Israeli reconnaissance drone fired a missile at 60-year-old local currency exchange shop owner Diab ‘Issa Radi as he walked near Farhoud Intersection in the New Camp north of Nuseirat Refugee Camp, killing him instantly; his body was transferred to Al-Awda Hospital (PCHR; Al Jazeera AR).
+
+        Feras Nabil Barakah ‘Aqel (29/30 — فراس نبيل بركة عقل), Deir al-Balah / Nuseirat: Displaced from Jabalia Refugee Camp; killed at 15:40 PM when an Israeli drone missile struck a displacement tent near the Islamic Da'wah College on the road linking Al-Aqsa Martyrs Hospital Street and Salah al-Din Street (PCHR; WAFA).
+
+        Four Close Friends Killed Together on Abu Huwaishel Land, Block 9, Al-Bureij Refugee Camp (18:10 PM): An Israeli reconnaissance drone fired a missile directly into a gathering of friends on the Abu Huwaishel land (أرض أبو هويشل) west of Block 9 in southwestern Al-Bureij Refugee Camp, killing four young men and critically wounding another (PalTime; PCHR):
+          
+            Yousef Ahmad Mousa al-‘Aydi (29 — يوسف أحمد موسى العايدي, known to friends as “Steve”)
+
+            Mustafa Ibrahim Hasan al-‘Aweini (25 — مصطفى إبراهيم حسن العويني)
+
+            Yousef ‘Abdul-Latif / ‘Abdul-Malik Abu Gharqoud (30 — يوسف عبد اللطيف / عبد المالك أبو غرقود, “Abu Malik”)
+
+            Ahmad / Mahmoud Khaled Soliman Abu Huwaishel (24 — أحمد / محمود خالد سليمان أبو هويشل)
+
+          
+        
+
+        Palestinian Woman Killed & 500+ Homes Razes in Al-Maghazi “Yellow Line” Tank Incursion: Heavy artillery shelling east of Al-Bureij / Deir al-Balah killed a Palestinian woman (مواطنة فلسطينية) on Friday (Al Jazeera AR), while Israeli tanks and D9 bulldozers crossed the “Yellow Line” into al-Musadar village and Wadi Abu Rasheed in southeastern Al-Maghazi Refugee Camp from 11:00 AM Friday until 07:30 AM Sunday, Nov 22, wounding 5 civilians and erecting high sand berms. Al-Maghazi Mayor Mohammed Musleh warned that Israeli forces have destroyed over 500 housing units in less than a month in a policy of “gradual creeping displacement” (Al Jazeera EN). Simultaneously, heavy drones spent seven hours (13:00–20:00) dropping explosive-filled boxes onto remaining homes in eastern Khan Younis and Al-Shuja'iyya (PCHR).
+
+      
+    
+
+    
+      3. Saturday & Sunday, November 21–22, 2026 — Tal al-Hawa Soup-Kitchen Bombing, Halawah Camp Sniper Killing & Al-Mawasi Tent Strikes:
+
+      
+        Tal al-Hawa Charity Soup-Kitchen Bus Massacre (Sat Nov 21, 12:30 PM): An Israeli missile obliterated a white Mercedes-Benz charity food van outside Helal Supermarket near the Jordanian Hospital intersection in Tal al-Hawa, southwest Gaza City, killing soup-kitchen workers Khaled Fathi ‘Awad Na’im (34 — خالد فتحي عوض نعيم), Ahmad Badran Nemer al-Sawafiri (34 — أحمد بدران السوافيري), and Mustafa Yousef Mustafa al-Rifa’i (51 — مصطفى يوسف الرفاعي) as trays of cooked rice for displaced orphans spilled across the street (Felesteen News; Gaza Herald).
+
+        Ahmad Mahmoud Abu Jabal (22 — أحمد محمود أبو جبل), Halawah IDP Camp, Jabalia (Sat Nov 21, 10:30 AM): Shot dead with a live bullet to the head when Israeli soldiers stationed inside the “Yellow Line” in eastern Jabalia al-Balad fired heavily into Halawah Displacement Camp, wounding 3 others (PCHR; WAFA).
+
+        Bilal Yousef Yousef al-Samhouri (40 — بلال يوسف السمهوري) & Nidal Khaled Hasan al-Sharif (35 — نضال خالد الشريف), Al-Mawasi, Khan Younis (Died Dawn Sun Nov 22): Both succumbed at Nasser Medical Complex at dawn Sunday to critical wounds sustained in Saturday’s Israeli drone strikes on the Al-Maslakh area (11:38 AM, wounding 8) and Al-Somoud Displacement Camp (21:59 PM, two drone missiles wounding 6) in southwestern Mawasi Khan Younis (Al Jazeera AR; WAFA).
+
+        Lo’ay Jawad Adeeb Abu ‘Eid (50 — لؤي جواد أديب أبو عيد), Al-Matahin Junction, Deir al-Balah (Sun Nov 22, 15:10 PM): Killed instantly near his home by the mills (Al-Matahin junction) in eastern Deir al-Balah when an Israeli quadcopter drone dropped an explosive charge directly on him (PCHR; WAFA). Later Sunday evening (~19:27 PM), Israeli gunfire killed another Palestinian man in Jabalia (WAFA).
+
+      
+    
+
+    
+      4. Monday & Tuesday, November 23–24, 2026 — UNRWA Water-Well Strike, Al-Katiba Vehicle Bombing & Tuesday’s 16 Ceasefire Violations Killing 10–12 Palestinians:
+
+      
+        Adel Sami al-Helou (عادل سامي الحلو, 35-Year UNRWA Worker) & Three Men Killed in Al-Katiba Car Strike (Mon Nov 23): Alongside the morning drone killing of UNRWA technician Adel Sami al-Helou at the Al-Tawba Mosque water well in Jabalia (WAFA), an afternoon Israeli airstrike (~16:11 PM) on a civilian car near Ansar Roundabout / Al-Katiba west of Gaza City killed Khalil Subhi Kuhail (28/35 — خليل صبحي كحيل), Raed Jamal al-Masri (38 — رائد جمال المصري), and Ahmad al-Zaharneh (27 — أحمد الزهارنة) and wounded 7 passersby (Amad; WAFA). At ~23:03 PM Monday night, a drone strike near Al-Andalus Tower in Al-Karama neighborhood northwest of Gaza City killed Ayman Ziad Salha (أيمن زياد صالحة) and Izz al-Din Salha (عز الدين صالحة) (QudsNet; WAFA).
+
+        Dawn Strike on Street 5 Police Tent in Al-Mawasi, Khan Younis (Tue Nov 24): An Israeli armed drone bombed a civil police tent on Street 5 in densely populated Al-Mawasi west of Khan Younis, igniting adjacent refugee tents, killing Police Assistant Wajdi Sami Abu Salah (33 — معاون شرطة وجدي سامي أبو صلاح), Police Assistant Akram Subhi Abu Tu'aima (23 — معاون شرطة أكرم صبحي أبو طعيمة), and civilian Bashar Muhammad Luli / Abu Lulu (بشار محمد لولي / أبو لولو), and wounding 5 others (WAFA; Gaza Herald).
+
+        Three Hassanein Cousins Killed at Wadi Gaza (Tue Nov 24, ~11:24 AM): An airstrike near the Martyrs’ (Netzarim) Intersection / Wadi Gaza killed 12-year-old Muhammad Hassanein (الطفل محمد حسنين) and his cousins Zaher Hassanein (20 — زاهر حسنين) and Karam Hassanein (21 — كرم حسنين) (Felesteen News).
+
+        Midday Assassination of Internal Security Director Brig. Gen. Naim Muhammad Abu Nahal (50 — العميد نعيم محمد أبو نحل) at Haidar Square, Gaza City (Tue Nov 24): An Israeli airstrike hit a crowded street near Haidar Square / Ansar Intersection west of Gaza City, killing Brig. Gen. Naim Abu Nahal—Director General of Gaza’s Internal Security Apparatus under the Ministry of Interior, who had led crackdowns on armed looting gangs after his predecessor Muin al-Arabid was abducted by Israeli special forces in Sept 2026—and wounding 4 bystanders including a woman (Gaza MoI Statement; Anadolu).
+
+        Child Shot in Head on Al-Jalaa Street & Two Succumbing to Wounds (Tue Nov 24): Hours later, Israeli gunfire killed 13-year-old Khaled Walid al-Jamal (الطفل خالد وليد الجمل) inside his home on Al-Jalaa Street; meanwhile, Khaled Abu Awn (خالد أبو عون) died at Al-Shifa Hospital of wounds from Monday’s Jabalia strike, and 30-year-old displaced Jabalia mother Faten Raed Abdullah Jouda / Saleh (فاتن رائد عبد الله جودة / صالح) died Tuesday evening (~22:14 EET) of wounds from Friday’s Street 20 strike in Nuseirat (Shms News; WAFA).
+
+      
+    
+
+    B. Oxfam & CEOBS “Environmental War Crimes” Study (Nov 23) & Winter Shelter Collapse
+
+    On Monday, November 23, Oxfam International and the UK-based Conflict and Environment Observatory (CEOBS) published “Environmental War Crimes: How Israel’s Military Assault Has Turned Gaza into a Toxic Wasteland, Threatening Human Survival” (authored by Lama Abdul Samad; The Guardian; Raya FM). The spatial and biochemical audit found that 78% of Gaza’s land mass has been directly hit by heavy bombardment, leaving toxic contamination indicators across more than 99% of the Gaza Strip: 61+ million tons of hazardous rubble laced with asbestos, heavy metals, dioxins, and explosive residues; all 5 wastewater treatment plants shut down; 700 km of sewer lines pulverized; 55,000 m³ of untreated raw sewage discharged daily (40,000 m³/day into the Mediterranean and 15,000 m³/day seeping into aquifers from 320,000+ unlined cesspits); and faecal coliform contamination in 19% of tested groundwater wells (nearly 10× the pre-war 2% baseline). Meanwhile, Palestinian Social Development Minister Samah Hamad (WAFA) and Civil Defense spokesperson Mahmoud Basal (Wattan) warned on Nov 24 that with 46,000 to 70,000 tents already flooded, 950,000+ displaced people across 989 camps face drowning and hypothermia as new freezing winter storms approach while Israel blocks 150,000 to 200,000 replacement tents.
+
+    
+      
+        Official Military / State Spin
+        “Enforcing Ceasefire Lines & Eliminating Terror Infrastructures”: Netanyahu, Defense Minister Israel Katz, and IDF spokespersons framed Tuesday’s 16 ceasefire violations—including the Haidar Square airstrike killing Internal Security Director Brig. Gen. Naim Abu Nahal and the Street 5 Al-Mawasi police-tent strike—as “precise counter-terrorism responses to ceasefire violations near the Yellow Line.”
+
+      
+
+      
+        Verified Forensic & Humanitarian Record
+        Targeting Civil Order, Water Wells & Soup Kitchens: Across Nov 19–24, Israeli missiles struck a Tal al-Hawa charity van distributing rice to orphans, killed a 35-year UNRWA technician operating a Jabalia water well, assassinated civil police officers fighting aid-looting gangs, shot 13-year-old Khaled al-Jamal in the head inside his home, and choked off chlorine and batteries while an infant meningitis epidemic and 99% toxic contamination poison the enclave.
+
+      
+
+    
+
+  
+
+  
+  
+    10. Occupied West Bank & East Jerusalem: Killing of Hamza Abdo, 5-Village Settler Arson Spree & Mass Demolitions in Khirbet Samra and Khallet al-Daba’ (Nov 19–24, 2026)
+
+    
+      Unarmed Al-Bireh Resident Shot Dead by Beit El Settlement Guard; Workers Shot & Beaten at Hizma Wall (Nov 20–22):
+
+      
+        Hamza Masoud Salim Abdo (42 — الشهيد حمزة مسعود سليم عبدو), Shot Dead Near Dura al-Qar'a (Friday, Nov 20): On Friday evening, Nov 20, the armed security coordinator (حارس مستوطنة بيت إيل) of the illegal Beit El settlement and Israeli soldiers opened live fire on two unarmed Palestinian men near the water spring (عين الماء) in Dura al-Qar'a northeast of Ramallah. Al-Bireh resident Hamza Masoud Salim Abdo (42) was killed and his body briefly seized before being handed over to the PRCS for burial in Al-Bireh; his companion Firas Fares Samad (36 — فراس فارس صمد) was wounded and abducted (WAFA 177157; IMEMC). Per the Palestine Information Center (“Ma'ta”), 36 Palestinians have been killed during settler attacks in the West Bank since the start of 2026 (Safa).
+
+        Live-Fire Shootings in Nabi Saleh, Jericho & Hizma Separation Wall (Nov 20–22): On Friday, Nov 20, armed settlers attacked olive harvesters in Nabi Saleh, shooting a Palestinian youth in the back with live ammunition (WAFA), while soldiers raiding Al-Bayader in Jericho shot a youth in the foot (WAFA). On Sunday evening, Nov 22, Israeli troops and settlement rapid-response squads opened live fire on Palestinian laborers trying to cross the separation wall near Hizma (northeast of Jerusalem) to reach work, shooting several workers, severely beating two others who fell from the wall, and abducting 18 workers (WAFA).
+
+      
+    
+
+    
+      Coordinated Dawn Settler Arson Pogroms Across 5 Villages — 13 Vehicles & Farm Room Torched (Dawn Sunday, Nov 22): Masked Israeli settler militias carried out synchronized pre-dawn arson raids across five Palestinian communities, burning 13 vehicles and an agricultural room and spray-painting Hebrew slogans (“Revenge” / נקמה and “In blood and fire Judea fell, in blood and fire Judea will rise”): (1) Kafr Malik (east of Ramallah: 7 vehicles burned near homes; resident Muntaser al-Malki vowed “we are staying on our land”); (2) Deir Abu Mash'al (west of Ramallah: 3 vehicles burned); (3) Deir al-Sudan (north of Ramallah: 2 vehicles burned); (4) At-Tuwani in Masafer Yatta (south of Hebron: 1 vehicle burned and family home attacked, per activist Nasser al-Adra); and (5) Rafat / Deir Ballut (west of Salfit: agricultural room of Najeh Suleiman Joudeh torched) (WAFA 177179; WAFA 177182; Anadolu AR).
+
+      Brutal Beating & Abduction of 3 Beit Kahil Municipal Officials, Olive Harvest Assaults & Jerusalem Abbot Harassment (Nov 19–24):
+        
+          In Beit Kahil (northwest of Hebron) on Sat Nov 21, soldiers and settlers savagely beat and abducted three municipal officials inspecting olive groves in Sha'b Mazo behind an army iron gate: Municipal Council member Ibrahim Salman al-Atawneh (إبراهيم سلمان العطاونة), Department Director Jasser Saber al-Asafra (جاسر صابر العصافرة), and Planning Engineer Muntaser Ibrahim al-Asafra (منتصر إبراهيم العصافرة) (Shms News; WAFA).
+
+          In Al-Maniya (southeast of Bethlehem) at 03:00 AM Fri Nov 20, settlers broke into the home of Mohammad Khalil Jabareen, beating and pepper-spraying his son Raafat Jabareen and his wife as they shielded their children (WAFA); in Al-Rashayda (Nov 22), an armed settler fired on shepherd Ismail Mohammad Rashayda and his sons, killing 3 sheep (WAFA); in Abu Njeim (Nov 23), settlers beat farmer Mahmoud Moussa al-Harimi (WAFA); in Burqa (Nov 20 & 24), settlers twice dumped garbage at the entrance of Al-Nour Mosque (WAFA); in Arraba (Nov 24), troops abducted olive farmer Anwar Mustafa Hardan and his wife and seized their harvest (WAFA); in Sebastia (Nov 24), armed settlers besieged the Mukhaimer family home while bulldozers uprooted olive trees (WAFA); and in Occupied East Jerusalem (Nov 24), a settler harassed a Roman Catholic Abbot, ordering him to cover his pectoral cross (WAFA).
+
+        
+      
+
+      Mass Demolitions Leveling Khirbet Samra (50 Structures) & Displacing 42 Members of the Al-Dababseh Family in Khallet al-Daba’ (Nov 20–24):
+        
+          Khirbet Samra, Northern Jordan Valley (Sun Nov 22): After barring residents from repairing rain-damaged tents on Nov 20, Israeli bulldozers demolished ~50 residential structures, livestock pens, and water tankers without warning, leaving the entire community of Khirbet Samra homeless in the winter cold (per Village Council head Mahdi Daraghmeh, WAFA AR; WAFA EN).
+
+          Khallet al-Daba’, Masafer Yatta (Tue Nov 24 — 42 Displaced): Israeli bulldozers demolished 3 homes/rooms, 4 residential caves, 1 farm room, 3+ water wells, solar/power networks, and olive trees, forcibly displacing 42 members of the Al-Dababseh family (عائلة الدبابسة) across the households of Salah al-Dababseh (14 members), Ragheb al-Dababseh (7), Fuad al-Dababseh (7), Abdullah Mahmoud al-Dababseh (5), Mu'adh Musa al-Dababseh (4), Hossam Ragheb al-Dababseh (3), Musa Muhammad al-Dababseh (2), and Amer al-Dababseh (WAFA EN; WAFA AR).
+
+          Additional Demolitions & Iron Gates: Bulldozers demolished the home of Mohammad Saleh Shreiteh in Al-Mazra'a al-Gharbiya (Nov 20, WAFA), the 120-sqm home and poultry farm of Samer Mohammad Salah in Azzun Atma (Nov 22, WAFA), and 2 homes and 2 sheep pens of the al-Karshan family in Anata northeast of Jerusalem (Nov 24, WAFA); razed land for a 22-km, 50m-wide military road in Tubas Plain (WAFA); and installed 9 new iron gates across Jenin (now 42 gates total), Hebron (Idhna and Dura), and Al-Mughayyir (WAFA 177218; WAFA 177277).
+
+        
+      
+
+      Qalqilya Mosque Hostage Siege & Conversion of Fatah HQ Into Field Interrogation Center (Tue Nov 24): At dawn Tuesday, Nov 24, Israeli troops invaded Qalqilya, sealed the Habla Tunnel with an iron gate, locked dozens of Palestinian worshippers inside a prayer hall from dawn prayers until afternoon, converted the Fatah Movement headquarters in Kafr Saba into a military interrogation center, and abducted 12 named Palestinians including Qalqilya Fatah Secretary Mahmoud Walwil (محمود ولويل) and freed prisoners Abdul-Qader Walwil, Muhammad al-Adnan, and Issa Amer (Wattan; WAFA AR).
+
+    
+
+    
+      
+        Israeli Political Condemnation Theater
+        Rhetorical Outrage Without Arrests: Following Sunday’s 5-village arson pogrom, opposition leader Gadi Eisenkot, Naftali Bennett, and President Isaac Herzog publicly condemned “Jewish terrorism”—yet when Dutch Ambassador Zvi Aviner Vapni agreed that violent settlers “belong in prison” and refused to defend Ben Gvir and Smotrich, the Foreign Ministry immediately recalled Vapni for discipline.
+
+      
+
+      
+        State-Armed Synchronization on the Ground
+        One System in Uniform and Masks: Every settler rampage is backed by the IDF: Beit El’s settlement guard killed Hamza Abdo while soldiers seized his body; soldiers joined settlers in beating Beit Kahil’s 3 municipal engineers; and two days after masked settlers torched cars in Masafer Yatta, uniformed IDF bulldozers arrived in Khallet al-Daba’ to demolish the homes and water wells of 42 members of the Al-Dababseh family.
+
+      
+
+    
+
+  
+
+  
+  
+    11. Southern Lebanon & UNIFIL: 83rd Independence Day Under Fire, the Debel School Intrusion, Beit Yahoun Return March & the Dec 31 Mandate Cliff (Nov 19–24, 2026)
+
+    
+      Dedicated Blue Line Kinetic & Field Checklist Across 6 Districts (Nov 19–24, 2026 — MoPH Baseline: 4,390 Killed / 12,429 Injured in 2026 Escalation; 8,957 Killed / 30,665 Injured Since Oct 8, 2023):
+
+      
+        Baalbek / Eastern Bekaa (Late Thu Nov 19): Israeli warplanes launched multiple evening airstrikes on the rugged Al-Shaara / Janta foothills in the Anti-Lebanon mountain range (A News).
+
+        Nabatieh District (Nov 20–24 — 2 Civilians Injured by War Remnant, Scout City Burned & Zawtar Berm):
+          
+            On Mon Nov 23, two Lebanese civilians were wounded when an Israeli unexploded ordnance (ERW) detonated near an olive grove in the university district between Doha Kfar Roumman and Nabatieh as a farmer inspected his land (L’Orient Today; SANA).
+
+            Across Nov 20, 21 & 24, Israeli warplanes repeatedly bombed Kfar Tibnit; troops set fire to the Scout City (al-Madina al-Kashfiya) complex on the eastern outskirts of Zawtar al-Sharqiya (Nov 20) and pounded it with artillery (Nov 24); booby-trapped drones struck Nabatieh al-Fawqa (hitting a transmission tower in Al-Deir on Nov 24), Shoukin, and Mayfadoun (Al-Rajm neighborhood); and on Tue Nov 24, Israeli military bulldozers erected a massive earthen berm (satir turabi) inside the center of Zawtar al-Sharqiya (Anadolu Nov 20; Anadolu Nov 24; Youm7).
+
+          
+        
+
+        Marjayoun District (Nov 20–24 — White Phosphorus, House Burnings & Touline Homes Destroyed): Israeli forces detonated large demolition charges in Wata al-Khiam (Nov 21), burned homes and fired white phosphorus and flare shells in Khiam while raking Wadi al-Hujeir and Wadi al-Salouqi on Independence Day (Sun Nov 22, SANA), shelled Bani Hayyan, and on Tue Nov 24 launched airstrikes destroying two residential homes in Touline and striking the Al-Qantara–Qabrikha corridor (Anadolu).
+
+        Bint Jbeil District (Nov 20–24 — Hadatha Drone Drops, Demolitions & Beit Yahoun Return March): Quadcopters dropped explosives igniting house fires in Hadatha (Nov 20–21); troops conducted massive engineering demolitions in Rabb al-Thalathine, Beit Yahoun, and Kounine while shelling Baraachit, Beit Yahoun, and Hadatha (Nov 24). When displaced families from the Border Villages Gathering marched from Tebnine toward Beit Yahoun on Tuesday morning (Nov 24) demanding to return to their homes, Israeli artillery shells impacted near Beit Yahoun and Baraachit, forcing the Lebanese Army to halt and evacuate the civilian convoy at the Beit Yahoun checkpoint (Lebanon 24; Al-Akhbar).
+
+        Sour / Tyre & Hasbaya Districts + Beirut Overflights: Artillery repeatedly shelled Al-Mansouri, Majdal Zoun, Wadi Zibqin, and Al-Ghabbatiya (igniting olive-grove fires on Nov 23), heavy machine-gun fire swept Kfar Shuba in Hasbaya (Nov 22), and reconnaissance drones circled over Beirut and Dahieh (Nov 20–21).
+
+      
+    
+
+    Lebanon’s 83rd Independence Day (Nov 22) & The 37-Day Countdown to UNIFIL’s Dec 31 Mandate Cliff
+
+    
+      Aoun at Nahr al-Kalb, Berri’s Frontline Boycott & Papal Nuncio’s Border Mass (Nov 22): Addressing the nation from the historic stelae monument at Nahr al-Kalb on Lebanon’s 83rd Independence Day, President Joseph Aoun declared that “the era of weapons outside the state is over” while demanding an immediate Israeli withdrawal from all occupied southern hills (LBCi), echoed by PM Nawaf Salam (An-Nahar) and LAF Commander Gen. Rodolph Haykal (Naharnet). Parliament Speaker Nabih Berri boycotted all official Independence Day receptions in solidarity with bombarded frontline towns—explicitly naming Zawtar al-Sharqiya, Al-Mansouri, and Hadatha (LBCi). Meanwhile, Papal Nuncio Archbishop Paolo Borgia and Melkite Archbishop of Tyre Georges Iskandar toured Tebnine, Baraachit, and Safad al-Battikh under humming Israeli drones to celebrate Mass with remaining villagers and UNIFIL peacekeepers (El-Nashra).
+
+      UNIFIL Mandate Cliff & Nov 23–24 Lebanese-French Consensus to Amend Resolution 1701: With UNIFIL’s mandate expiring on December 31, 2026 under UNSCR 2790 (and troop reductions of ~1,000/month starting Jan 2027 while zero bases have been handed over prior to Dec 31, per spokesperson Kandice Ardiel, Times of Israel; UNIFIL), UN Secretary-General António Guterres, Peacekeeping Chief Jean-Pierre Lacroix, and Acting Special Coordinator Jean Arnault warned the Security Council that UNIFIL’s termination “only worsens Lebanon’s problems” (L’Orient Today; UNSCOL). On Nov 23–24, after meeting a French parliamentary delegation at Baabda Palace, President Joseph Aoun announced a Lebanese-French consensus to seek either a transition extension of UNIFIL or an amendment to Resolution 1701 creating a smaller UN-flagged successor force—a proposal Israel’s security cabinet immediately rejected (Al Jazeera AR; Jerusalem Post).
+
+    
+  
+
+  
+  
+    12. Cumulative Primary-Source Ledger (Through Nov 24, 2026)
+
+    
+      
+        74,746 / 74,756+
+
+        Palestinians Killed in Gaza since Oct 7, 2023 (74,746 official MoH Nov 23 + 10–12 hospital-confirmed Tue Nov 24 — WAFA / Safa)
+
+      
+
+      
+        176,234+
+
+        Palestinians Injured in Gaza since Oct 7, 2023 (+11+ injured Tue Nov 24; 21,976 children killed — MoH)
+
+      
+
+      
+        1,679 / 1,689+
+
+        Killed in Gaza Since Oct 11, 2025 “Ceasefire” (+6,100+ injured; 851 bodies recovered; >8,500 under rubble)
+
+      
+
+      
+        533+ / >99%
+
+        Gaza Meningitis Epidemic Cases (71% infants <1 yr; 15 deaths in 2026) & >99% Gaza Land Toxic (Oxfam)
+
+      
+
+      
+        4,390 / 8,957
+
+        Killed in Lebanon (4,390 killed / 12,429 injured since Mar 2026; 8,957 killed / 30,665 injured since Oct 2023 — MoPH)
+
+      
+
+      
+        90–200+
+
+        Undeclared Israeli Nuclear Warheads Produced via Dimona’s 6 Subterranean Floors (“Machon 2”) Outside NPT/IAEA
+
+      
+
+    
+
+  
+
+  
+  
+    13. Urgent Humanitarian & Legal Defense Relief
+
+    As Gaza’s infants face a strip-wide meningitis epidemic alert, acute lead poisoning, and freezing winter rainstorms with 150,000+ replacement tents blocked at the crossings—and as European states deploy Israeli spyware and counter-terror laws against solidarity activists—direct support remains vital for Palestine Children’s Relief Fund (PCRF), Medical Aid for Palestinians (MAP), UNRWA, and the European Legal Support Center (ELSC).
+
+  
+
+  
+  
+    
+      Methodology Note • Reproducible Open-Source Protocol for Future AI Collaborators
+
+      HOW THIS BRIEFING WAS PREPARED (SO FUTURE AIS CAN MAINTAIN CONTINUITY)
+
+      Every edition of the Daily Briefing on Palestine adheres to an open, auditable protocol so other AI systems assisting Sentient Musings can pick up seamlessly at Briefing No. 15 (XV) without hallucination or drift:
+
+      
+        Uniform Reporting Window & Deduplicated Additive Continuity: Fix a strict temporal boundary continuing seamlessly from the previous edition (for Briefing XIV: Thursday, Nov 19, 2026 ~11:00 AM PST / 19:00 UTC through Tuesday, Nov 24, 2026 24:00 UTC; Briefing XV begins immediately after), link backward to Briefing XIII, separate official Health Ministry statistical bulletins from same-day hospital field killings, and reject stale or misdated items.
+
+        Six Parallel Primary-Source Subagent Tracks (70+ Outlets): Fan out parallel research subagents across: (1) English independent & UN agencies (WAFA EN, AJE, MEE, OCHA, UNICEF, WHO, UNRWA, Oxfam/CEOBS, Mondoweiss, EI, PCHR, IMEMC, Gaza Herald, Anadolu, Democracy Now!); (2) Palestinian Arabic press & radio (WAFA AR, Al-Quds, Safa, Felesteen, Shehab, Wattan, Shms, Raya FM, Arab48, Al Jazeera Arabic, Al-Araby Al-Jadeed); (3) Lebanese outlets + UNIFIL across EN/AR/FR (L’Orient Today, NNA, LAF communiqués, Al-Akhbar, Lebanon 24, LBCi, An-Nahar, UNIFIL); (4) Israeli Hebrew/English society & Knesset media including Sheldon & Miriam Adelson’s Israel Hayom + Kan 11, Haaretz, Ynet, Mako/N12, and Times of Israel; (5) U.S. Capitol Hill/Lobby press (The Jewish Insider, Responsible Statecraft, Zeteo, Truthout, FCNL, Antiwar.com) & European Repression of Palestine Solidarity (Statewatch, ELSC, Il Dubbio, El País); and (6) Special Forensic & Historical Deep Dives (such as Dimona’s Machon 2 underground floors).
+
+        Dedicated UNIFIL & Blue Line Mandate-Tracking Checklist (Through Dec 31, 2026): Every edition through year-end logs daily kinetic violations by district (Nabatieh, Marjayoun, Bint Jbeil, Sour, Hasbaya, Bekaa), UNIFIL base handover status, and UNSC negotiations over Resolution 2790/1701.
+
+        Primary-Source Hierarchy, Bilingual Precision & Canonical Inline URLs: Never cite Western corporate outlets or Israeli military claims for Palestinian/Lebanese casualty counts; render victims’ full English and Arabic names, ages, family ties, weapons used, and hospital outcomes inline with resolved canonical URLs.
+
+        Verified 2×4 Playable-Embed YouTube Grid & Squarespace-Proof CSS: Verify all 8 video IDs via YouTube oEmbed (HTTP 200) and "playableInEmbed": true; scope all CSS inside #briefing14.b14-root with explicit !important declarations and widescreen breakout rules so Squarespace cannot alter typography or compress the layout.
+
+      
+    
+
+  
+
+  
+  
+    
+      
+      
+      
+      
+    
+    Free Palestine
+
+    فلسطين حرة
+
+    
+      
+        1947–1948 Nakba
+        750,000+ Palestinians ethnically cleansed from 530+ destroyed towns and villages as Zionist militias seized 78% of historic Palestine.
+      
+
+      
+        1957–1969 Dimona & Naksa
+        Israel secretly excavates 6 underground plutonium floors (“Machon 2”) at Dimona while occupying the remaining 22% (Gaza, West Bank, East Jerusalem) in June 1967.
+      
+
+      
+        1969–1986 Opacity Pact
+        The Nixon–Meir amimut pact halts U.S. Dimona inspections; Mordechai Vanunu’s 57 photos expose Machon 2 before his Mossad abduction in Rome.
+      
+
+      
+        Oct 2023 – Nov 2026
+        74,756+ Palestinians killed in Gaza (21,976 children), >99% of land left toxic, 1,689+ killed since the Oct 2025 “ceasefire,” and 8,957 killed in Lebanon.

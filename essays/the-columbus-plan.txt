@@ -1,0 +1,511 @@
+TITLE: The Columbus Plan.
+CANONICAL URL: https://www.sentientmusings.com/essays/the-columbus-plan
+
+PUBLISHER’S NOTE:
+You could say this essay was created by YouTube, or at least the inspiration for it was provided via a video that showed up. That triggered a series of thoughts about prior musings and I took that to Google. Google provided only a select subsection of essays and ‘What’s the Plan, Stan’ was NOT in the list. I went to Gemini, where I’ve created most of the real structural discussions. Gemini offered to create the essay, I took only the code to Antigravity for her approval and embellishment. I didn’t much like her entertainment suite suggestions and inspiration arrived from Liberty Station. I took the new code to Mistral and then returned it to Antigravity (Mistral had some sort of an error). This is what emerged. It’s a stark contrast to food lines in San Diego where the overheard comment while picking up Thanksgiving Turkeys was ‘The middle class is gone. Now its just rich and poor.’ 
+
+  
+
+  
+    
+
+    
+      
+        Sentient Musings • Policy & Urban Infrastructure Blueprint
+        Columbus Model v2
+        Vibe Edition · Keeper-Killer Imagery
+      
+
+      The Columbus Housing Template: Mixed-Income Luxury & National Scaling
+
+      
+        How a $9 billion non-speculative building program can eliminate homelessness and housing scarcity in Columbus, Ohio—and scale nationwide without an exogenous shock to the federal budget.
+      
+
+      
+        
+          Prior Essay I: “What’s the plan, Stan?” (July 4, 2026) ↗
+        
+        
+          Prior Essay II: “Fixing housing. And ‘good legislation to support the troops’” (July 15, 2026) ↗
+        
+      
+
+      
+        1. Synthesis
+        2. Anti-Ghetto Luxury
+        3. Columbus Corridors
+        4. Shenzhen Contrast
+        5. National Scaling & Calculator
+        6. Real-Life American Proof
+      
+    
+
+    
+      
+      
+        Rendering the thesis, not the abstraction: this is the finished product the Columbus Template sells—mid-rise luxury surrounded by parks, identical lobbies, identical finishes, market-rate and deeply affordable homes sharing one walkable district. The image is the argument: nobody can point at this and call it a “project.”
+      
+    
+
+    
+      01Synthesis of Prior Sentient Musings Essays
+
+      
+        This blueprint folds together the urban housing calculations first introduced across two July 2026 Sentient Musings essays—“What’s the plan, Stan?” and “Fixing housing. And ‘good legislation to support the troops’”—with the broader 5/10/20-year non-speculative housing framework (“The House That Must Not Fall”).
+      
+
+      
+        
+          The Core Premise: In “What’s the plan, Stan?”, we established that $9 billion builds 58,000 homes in Columbus, Ohio—meaning a single $100 billion war outlay (such as the 2026 Iran conflict) equals 11 Columbus-sized cities (638,000 homes). In “Fixing housing. And ‘good legislation to support the troops’”, we connected that capital efficiency to a structural shift away from speculative scarcity toward permanent, mixed-income civic infrastructure.
+        
+
+      
+
+      
+        
+          $9.0B – $9.6B
+
+          Total Columbus Capital Outlay (Baseline to Full-Buffer)
+
+        
+
+        
+          58,000 Units
+
+          Mixed-Income Luxury & Supportive Homes
+
+        
+
+        
+          ~$155,172
+
+          All-In Blended Cost Per Unit (Prefab Baseline)
+
+        
+
+        
+          5 / 10 / 20 Yrs
+
+          Zero Unsheltered / 10% / 20% Non-Speculative Stock
+
+        
+
+      
+
+    
+
+    
+      02Anti-Ghetto Luxury Mixed-Income Architecture
+
+      
+        Traditional American public housing failed because it isolated low-income households in visibly under-resourced “projects,” concentrating poverty and triggering fierce neighborhood opposition. Conversely, Section 8 vouchers inflate demand on a fixed supply without creating new stock. The Columbus Template eliminates both failure modes:
+      
+
+      
+        Luxury Mid-Rise Complexes Surrounded by Parks: Rather than austerity blocks, complexes are designed as high-amenity, architecturally inviting mid-rise communities integrated with public parks, greenways, and walkable neighborhood retail.
+
+        In-Building Income Mixing: Every building blends retail and market-rate apartments (sold or leased at market prices to cross-subsidize operations and anchor neighborhood stability) alongside deeply affordable and supportive low-income units inside the exact same structure—sharing identical lobbies, finishes, parks, and transit access.
+
+        The Vienna / Singapore HDB Hybrid + 300-Mile Prefab Zones: Regional prefabrication factories serving 300-mile manufacturing radii—combining Japanese modular precision, German financial discipline, and Vienna/HDB cost-based rents—compress all-in delivery costs from ~$275,000–$300,000+ (conventional stick-built at ~$335/sq ft) down to ~$155,172–$165,500 per unit.
+
+      
+
+      
+        
+        
+          How the $155,172 unit actually arrives: a precision-built module leaving a 300-mile regional prefab plant and being crane-set into a mid-rise frame at sunrise. The factory, not the weather-exposed job site, controls cost and quality—that is the entire arbitrage versus ~$275,000–$300,000+ conventional stick-built delivery.
+        
+      
+
+      
+        Video Context: Malcolm Gladwell on Exclusionary Zoning & Mixed-Income Walkability
+
+        
+          
+            
+            
+          
+
+        
+
+        
+          In “Malcolm Gladwell on the Dark Side of Housing in America”, Gladwell diagnoses exclusionary minimum-lot zoning as “Jim Crow with another face on it” and argues that thriving neighborhoods require walkable streets with a mix of expensive and affordable housing side by side—the exact spatial principle engineered into the Columbus mixed-income complex model.
+        
+
+        Watch on YouTube ↗
+      
+
+    
+
+    
+      03Why Columbus Is Ideal & Target Infill Corridors
+
+      
+        Columbus pairs rapid demographic and job growth with abundant, assembleable urban infill land—avoiding the parcel fragmentation and multi-year permitting freezes of coastal cities. The Community Shelter Board’s January 2026 Point-in-Time count recorded 2,587 unhoused residents (including 651 unsheltered), while COHHIO and NLIHC report an acute deficit of 53,000 affordable rental units.
+      
+
+      
+        Commercial & Transit Infill Corridors: Underutilized surface parking lots, dead strip malls, and vacant commercial parcels along West & East Broad Street, North High Street, Cleveland Avenue, and Parsons Avenue.
+
+        Neighborhood Revitalization & Land-Bank Zones: City and county land-bank parcels and former industrial sites across Franklinton (west of downtown), the South Side, Near East Side, Linden, and Hilltop—placing mixed-income luxury communities directly along COTA bus-rapid-transit spines and minutes from downtown and Ohio State University employment centers.
+
+        Midwest Industrial Logistics: Central Ohio sits within a single-day freight haul (under 300 miles) of steel, mass timber, and modular-assembly capacity across Ohio, Indiana, Michigan, and Pennsylvania.
+
+      
+
+      
+        
+          Columbus Capital Stack & Intervention Tiers (58,000-Unit Target)
+          
+            
+              Intervention Tier
+              Target Volume
+              Unit Cost Assumption
+              Total Outlay
+              Policy & Structural Role
+            
+          
+          
+            
+              1. Permanent Supportive Housing (PSH)
+              3,000 units
+              ~$185k/unit modular + $115k/unit capitalized 10-yr care endowment
+              $0.90B
+              Eliminates the entire 2,587 PIT homeless count (and 651 unsheltered) with a 15% buffer within 5 years.
+            
+            
+              2. Mixed-Income Luxury & Affordable Stock
+              55,000 units
+              ~$139k–$150k/unit net (prefab mid-rise + ground-floor retail cross-subsidy)
+              $7.65B – $8.25B
+              Closes the full 53,000-unit Columbus deficit (+2,000 growth buffer) and locks in permanent non-speculative stock.
+            
+            
+              3. Regional Prefab Plants & Land Bank
+              1–2 plants (300-mi zone) + land assembly
+              ~$250M factory tooling + ~$200M revolving site acquisition
+              $0.45B
+              Anchors Central Ohio manufacturing jobs and eliminates speculative land markups.
+            
+            
+              Total Columbus Outlay
+              58,000 units
+              ~$155,172 – $165,517 blended/unit
+              $9.00B – $9.60B
+              Versus ~$15.9B–$17.4B under conventional stick-built construction (~$275k–$300k/unit).
+            
+          
+        
+      
+
+      
+        Note: The $9.00B baseline reflects 58,000 units at a blended all-in cost of $155,172/unit (factoring in retail/market-rate cross-subsidy). The $9.60B upper bound adds a $600M construction-cost contingency buffer ($165,517/unit blended).
+      
+
+    
+
+    
+      04The Civic Infrastructure Contrast: Shenzhen vs. U.S. Cities
+
+      
+        The urgency of rebuilding American urban housing and civic infrastructure was underscored following President Donald Trump’s November 2026 return from the APEC summit in Shenzhen, China. At a November 20, 2026 White House news conference, Trump contrasted Shenzhen’s rapid, spotless 40-year transformation from a fishing village into a modern metropolis with the deteriorating streets, infrastructure, and disorder in major American cities.
+      
+
+      
+        News Conference Video: Trump Compares Shenzhen and U.S. Cities (Nov. 20, 2026)
+
+        
+          
+          
+        
+
+        
+          White House press briefing (November 20, 2026) following President Trump’s return from the APEC summit in Shenzhen, China.
+        
+
+        Watch on YouTube ↗
+      
+
+      
+        Verbatim Transcript Excerpt — White House News Conference (Nov. 20, 2026)
+
+        
+          “...energy, the people, even the city—that what a job President Xi has done. It’s clean, it’s immaculate. It’s been built in a short period of time. It’s 40 years—it was a fishing village, but really it’s over the last 20 years. He’s done a fantastic job for the country. And when I look at our cities—where they’re dirty, not... I must say mostly blue—where the roads are dirty and they have potholes all over the place, and railings are falling down, everything’s rusty and disgusting, and the crime is through the roof, although we do have the best crime stats in the history of our country because of us. But when I look at the condition of our beautiful—our once beautiful cities—and then you look at what I rode through... I studied it very carefully. I looked at those guard rails, I looked at those roads. They didn’t not only have potholes—they didn’t have any potholes where they were fixed, because you know when you fix a pothole—I don’t want to bore you, they’ll say, ‘Oh he rambled, he rambled terribly.’ I don’t ramble, I don’t ramble at all—but when you fix a pothole you have brand new asphalt against old white asphalt, that doesn’t look good, but at least you don’t ruin your car. But these roads were flawless. Everything was flawless. I mean, I have great respect for the job they’ve done. Then you come back to this country and you look at Chicago and the horrible incompetent mayor, and you look at Los Angeles and the horrible incompetent governor where he lets almost 600 people out—some of them are serial killers, if you ever take a look, some of them are serial killers—but you look at the condition of where they can’t build a railroad, a short-term railroad, they’re up at billions and billions of dollars over, and they haven’t even laid a track, and he wants to be president, right? It’s terrible. But when I look at our cities and how sad—some of them are doing great, but some of them are so embarrassing, and they were some of the great ones. I don’t want to mention New York because I actually get along very well with Mayor Mamdani, but I could if I wanted to, but I won’t do that because I like relationships...”
+        
+        
+          Source: President Donald J. Trump, White House Press Briefing, November 20, 2026 (via Forbes Breaking News broadcast transcript).
+        
+
+      
+
+    
+
+    
+      05National Scaling vs. Federal Outlays & GAO Fraud Losses
+
+      
+        At the Columbus benchmark of $155,172 per unit ($9B per 58,000 homes), fixing housing and eliminating homelessness across the entire United States is a fraction of routine federal fraud leakage and military-industrial / foreign-conflict outlays—not an exogenous shock to the federal budget:
+      
+
+      
+      
+        
+          Interactive Scaling Simulator ($155,172 / Unit Benchmark)
+
+          $100B
+
+        
+
+        Capital Outlay in Billions of Dollars
+        
+        
+          Columbus Full Fix ($9B)
+          2026 Iran War ($100B)
+          GAO Fraud Low ($233B/yr)
+          GAO Fraud High ($521B/yr)
+          Annual DoD (~$900B)
+          Full U.S. Deficit ($1.1T)
+        
+
+        
+          
+            644,444
+
+            Mixed-Income Luxury Homes Built
+
+          
+
+          
+            11.1×
+
+            Columbus-Sized Cities Transformed
+
+          
+
+          
+            1.42M
+
+            Estimated Residents Housed (~2.2/unit)
+
+          
+
+          
+            22 plants
+
+            300-Mile Regional Prefab Zones
+
+          
+
+        
+
+      
+
+      
+        
+          National Housing Buildout Compared to Federal Outlays & Fraud Benchmarks
+          
+            
+              Benchmark / Federal Line Item
+              Dollar Outlay
+              Columbus-Template Equivalent ($155.2k/unit)
+              Macroeconomic & Fiscal Takeaway
+            
+          
+          
+            
+              Columbus, OH Full Fix
+              
+                $9B (one-time)
+                
+              
+              58,000 units
+              Eliminates homelessness & acute housing deficit in a ~1M-person metro.
+            
+            
+              U.S. Homelessness & Acute Crisis Elimination
+              
+                ~$233B – $310B (one-time)
+                
+              
+              1.5M – 2.0M units
+              Houses every unhoused American (~770k+) plus highest-risk rent-burdened families.
+            
+            
+              Entire U.S. Extremely Low-Income Deficit
+              
+                ~$1.10T (~$55B–$110B/yr over 10–20 yrs)
+                
+              
+              7.1M units
+              Closes 100% of the NLIHC national affordable rental gap.
+            
+            
+              GAO Estimated Annual Federal Fraud
+              
+                $233B – $521B / year (GAO-24-105833; up to $304B/yr tax fraud per Oct 2026 GAO)
+                
+              
+              1.50M – 3.36M units / year
+              One single year of stolen/fraudulent federal funds covers the entire national homelessness and acute housing buildout.
+            
+            
+              2026 Iran War Outlays
+              
+                ~$100B+
+                
+              
+              638,000+ units (11 Columbus-sized cities)
+              Unbudgeted emergency war spending equals 11 full city buildouts.
+            
+            
+              Ukraine & Israel Aid + Annual Pentagon Budget
+              
+                ~$175B+ Ukraine / ~$20B+ Israel wartime / ~$900B+ DoD/yr
+                
+              
+              5.8M+ units / year (at DoD annual baseline)
+              Reallocating 8%–10% of annual defense/foreign-aid outlays funds the 10-year national buildout without raising taxes or net deficits.
+            
+          
+        
+      
+
+      
+        
+          Why It Is Not an Exogenous Shock: Unlike pure transfer payments that inflate rents on a fixed housing stock, capital outlays into modular factories and mixed-income complexes expand real physical supply, create domestic manufacturing jobs, recycle retail unit revenues back into a revolving municipal housing fund, and save $30,000–$50,000 per person/year in emergency healthcare, shelter, and policing costs.
+        
+
+      
+
+    
+
+    
+      06Real-Life Proof Across America: What This Vision Actually Looks Like
+
+      
+        For most of the past 100 years, Americans were taught to equate “low-income housing” with bleak, isolated projects—a framing that kept neighborhoods divided by class and race and made density politically toxic. Today, as economic pressure squeezes households across the country (captured in recent Sentient Musings coverage of lengthening food-pantry lines and the blunt reality that “it’s no longer middle class—now it’s just rich and poor”), millions of Americans are far more ready to hear a positive, tangible alternative.
+      
+
+      
+        
+          Show, Don’t Lecture: You don’t need Hollywood fiction or nostalgic songs to sell mixed-income luxury surrounded by parks. Walkable, sunlit, mixed-use districts are already thriving across every region of the United States—from San Diego to Central Ohio. The Columbus Template simply takes the exact physical energy people already love visiting and scales it into permanent, non-speculative housing where ordinary families can actually afford to live.
+        
+
+      
+
+      
+        All Across America (6)
+        Adaptive Reuse (3)
+        Ground-Up Infill & Waterfront (3)
+      
+
+      
+        
+        
+          West Coast • Adaptive Reuse
+          Liberty Station — San Diego, California
+
+          
+            
+            
+          
+
+          
+            A former Naval Training Center reborn as a sunlit, walkable, park-laced district blending public food halls, arts, open lawns, and waterfront community life—living proof of how inviting reclaimed civic land can feel.
+          
+
+          Watch on YouTube ↗
+        
+
+        
+        
+          Midwest • Central Ohio Infill
+          Bridge Park — Dublin / Columbus Metro, Ohio
+
+          
+            
+            
+          
+
+          
+            Proof right inside the Columbus metro: walkable mid-rise residential complexes over ground-floor restaurants, North Market food hall, riverfront parkland, and a pedestrian bridge—showing Central Ohio already embraces this built form.
+          
+
+          Watch on YouTube ↗
+        
+
+        
+        
+          Southwest • Adaptive Reuse
+          The Pearl District — San Antonio, Texas
+
+          
+            
+            
+          
+
+          
+            A former 19th-century brewery transformed into a riverfront, mixed-use neighborhood with mid-rise apartments, shaded public plazas, weekend farmers markets, and parks—the Texas twin of Liberty Station.
+          
+
+          Watch on YouTube ↗
+        
+
+        
+        
+          Southeast • Linear Park & Reuse
+          Ponce City Market & The BeltLine — Atlanta, Georgia
+
+          
+            
+            
+          
+
+          
+            An abandoned rail corridor and historic warehouse converted into a tree-lined pedestrian greenway linking apartments, public markets, and parks—demonstrating how transit and greenways turn forgotten infill corridors into magnetic neighborhoods.
+          
+
+          Watch on YouTube ↗
+        
+
+        
+        
+          Desert Southwest • Ground-Up Walkable
+          Culdesac — Tempe, Arizona
+
+          
+            
+            
+          
+
+          
+            Built from scratch on former infill land along a light-rail line: shaded courtyards, ground-floor shops, plazas, and human-scale mid-rise homes—proving you don’t need a historic landmark to create warm, walkable neighborhood energy.
+          
+
+          Watch on YouTube ↗
+        
+
+        
+        
+          East Coast • Mixed-Income Waterfront
+          The Wharf — Washington, D.C.
+
+          
+            
+            
+          
+
+          
+            A once-neglected urban waterfront rebuilt as a lively, walkable promenade combining market-rate and income-restricted apartments, public piers, parks, and transit—showing mixed-income density can elevate an entire city district.
+          
+
+          Watch on YouTube ↗
+        
+      
+
+    
+
+    
+      Compiled for Antigravity • Based on Sentient Musings (“What’s the plan, Stan?” & “Fixing housing. And ‘good legislation to support the troops’”), July 2026.
+      Columbus Benchmark: $9.0B / 58,000 Units ($155,172/unit)
